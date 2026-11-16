@@ -2,21 +2,80 @@ import React, { useState, useEffect } from 'react';
 import { HelpCircle, Loader2, CheckCircle2, XCircle, Lightbulb, RotateCcw } from 'lucide-react';
 import { ai } from '@/services';
 
-// Module-level cache keyed by checkpoint prompt — avoids re-calling the LLM
+// Pop-quiz choices come from the module content (checkpoint.options +
+// checkpoint.explanation in content/modules.json). Only a checkpoint with no
+// written choices falls back to generating them with AI.
+
+// Module-level cache keyed by checkpoint prompt — avoids re-calling the AI
 const cache = new Map();
 
+/** Small stable hash so each quiz gets the same shuffled order every visit. */
+function hashString(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+/**
+ * Check there is exactly one recommended option, then shuffle the options in
+ * an order fixed by the question text (so the right answer isn't always
+ * first, and a saved answer still points at the same option after a reload).
+ */
+function prepareQuiz(prompt, data) {
+  const options = Array.isArray(data?.options)
+    ? data.options.filter((o) => o && typeof o.text === 'string' && o.text.trim())
+    : [];
+  if (options.length < 2 || options.filter((o) => o.is_recommended === true).length !== 1) {
+    throw new Error('Quiz needs at least two options and exactly one recommended answer');
+  }
+  let seed = hashString(prompt) || 1;
+  const random = () => {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 4294967296;
+  };
+  const shuffled = [...options];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return { options: shuffled, explanation: data.explanation || '' };
+}
+
+function writtenQuiz(checkpoint) {
+  if (!Array.isArray(checkpoint.options) || checkpoint.options.length === 0) return null;
+  try {
+    return prepareQuiz(checkpoint.prompt, checkpoint);
+  } catch (err) {
+    console.error(`Pop quiz "${checkpoint.prompt.slice(0, 40)}…" has invalid options:`, err.message);
+    return null;
+  }
+}
+
+async function generateQuiz(checkpoint) {
+  const res = await ai.generateCheckpointOptions({
+    prompt: checkpoint.prompt,
+    model_answer: checkpoint.model_answer,
+  });
+  return prepareQuiz(checkpoint.prompt, res.data);
+}
+
 export default function CheckpointCard({ checkpoint, index = 1, initialSelected = null, onAnswered }) {
-  const [options, setOptions] = useState(null);
-  const [explanation, setExplanation] = useState('');
-  const [loading, setLoading] = useState(!cache.has(checkpoint.prompt));
+  const written = writtenQuiz(checkpoint);
+  const initial = written || cache.get(checkpoint.prompt) || null;
+  const [options, setOptions] = useState(initial?.options || null);
+  const [explanation, setExplanation] = useState(initial?.explanation || '');
+  const [loading, setLoading] = useState(!initial);
   const [selected, setSelected] = useState(initialSelected);
   const [error, setError] = useState(false);
 
   useEffect(() => {
-    const cached = cache.get(checkpoint.prompt);
-    if (cached) {
-      setOptions(cached.options);
-      setExplanation(cached.explanation);
+    const ready = writtenQuiz(checkpoint) || cache.get(checkpoint.prompt);
+    if (ready) {
+      setOptions(ready.options);
+      setExplanation(ready.explanation);
       setLoading(false);
       return;
     }
@@ -24,12 +83,8 @@ export default function CheckpointCard({ checkpoint, index = 1, initialSelected 
     let cancelled = false;
     (async () => {
       try {
-        const res = await ai.generateCheckpointOptions({
-          prompt: checkpoint.prompt,
-          model_answer: checkpoint.model_answer,
-        });
+        const data = await generateQuiz(checkpoint);
         if (cancelled) return;
-        const data = res.data;
         cache.set(checkpoint.prompt, data);
         setOptions(data.options);
         setExplanation(data.explanation);
@@ -44,7 +99,7 @@ export default function CheckpointCard({ checkpoint, index = 1, initialSelected 
     return () => {
       cancelled = true;
     };
-  }, [checkpoint.prompt, checkpoint.model_answer]);
+  }, [checkpoint.prompt, checkpoint.model_answer, checkpoint.options]);
 
   const handleSelect = (i) => {
     if (selected !== null) return;
@@ -63,11 +118,7 @@ export default function CheckpointCard({ checkpoint, index = 1, initialSelected 
     cache.delete(checkpoint.prompt);
     (async () => {
       try {
-        const res = await ai.generateCheckpointOptions({
-          prompt: checkpoint.prompt,
-          model_answer: checkpoint.model_answer,
-        });
-        const data = res.data;
+        const data = await generateQuiz(checkpoint);
         cache.set(checkpoint.prompt, data);
         setOptions(data.options);
         setExplanation(data.explanation);

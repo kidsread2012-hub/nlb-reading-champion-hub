@@ -22,7 +22,22 @@
     "checkpoints": [
       {
         "prompt": "You're about to read to a group of restless 5-year-olds for the first time. What would you do to settle them before you start?",
-        "model_answer": "Get their attention with a low, calm voice and a prop — hold up the book and ask a guessing question about the cover. Make eye contact and wait for quiet before beginning. Don't raise your voice to compete with their noise — lower yours and they'll quiet down to hear you."
+        "model_answer": "Get their attention with a low, calm voice and a prop — hold up the book and ask a guessing question about the cover. Make eye contact and wait for quiet before beginning. Don't raise your voice to compete with their noise — lower yours and they'll quiet down to hear you.",
+        "options": [
+          {
+            "text": "Hold up the book, ask a guessing question about the cover, and wait quietly with a calm, low voice until they settle.",
+            "is_recommended": true
+          },
+          {
+            "text": "Raise your voice so everyone can hear you over the noise, and ask them to stop talking.",
+            "is_recommended": false
+          },
+          {
+            "text": "Start reading straight away; the story will catch their attention once it gets going.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "A prop and a guessing question give restless children something to focus on. Lowering your voice, rather than competing with their noise, makes them quieten down to hear you. Wait for quiet before you begin."
       }
     ],
     "practice_prompt": "You are a small group of restless 5-year-old children at a kidsREAD session. The volunteer is about to read you a story. You're wriggly, you call out, you get easily distracted — but you love a good story when it grabs you. Stay in character as the children the whole time.",
@@ -56,7 +71,22 @@
     "checkpoints": [
       {
         "prompt": "You're reading a story with a big scary bear and a tiny mouse. How would you use the C.A.P Technique and the 3Ps to bring them to life?",
-        "model_answer": "Use characterisation: give the bear a deep, slow voice and the mouse a high, quick voice, and use facial expressions to show their emotions. Use animation: vary your tone, pace and volume, and use gestures to match the action. Apply the 3Ps: pronounce each word clearly, pause at suspenseful moments to build anticipation, and project your voice so every child can hear. Small, consistent shifts are enough — children will tell the characters apart easily."
+        "model_answer": "Use characterisation: give the bear a deep, slow voice and the mouse a high, quick voice, and use facial expressions to show their emotions. Use animation: vary your tone, pace and volume, and use gestures to match the action. Apply the 3Ps: pronounce each word clearly, pause at suspenseful moments to build anticipation, and project your voice so every child can hear. Small, consistent shifts are enough — children will tell the characters apart easily.",
+        "options": [
+          {
+            "text": "Give the bear a deep, slow voice and the mouse a high, quick one, match your expressions and gestures to the action, and pause at suspenseful moments.",
+            "is_recommended": true
+          },
+          {
+            "text": "Read in a clear, even voice for both characters so the children can follow every word.",
+            "is_recommended": false
+          },
+          {
+            "text": "Act out the bear loudly and dramatically to make it as scary and exciting as possible.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Distinct voices and expressions (Characterisation and Animation) help children tell the characters apart, and the 3Ps (clear pronunciation, well-timed pauses and good projection) build suspense so everyone can follow. Small, consistent shifts are enough; there's no need to overdo it."
       }
     ],
     "practice_prompt": "You are a 5-year-old child listening to a read-aloud. The volunteer is going to read a story using the C.A.P Technique and the 3Ps — different character voices, pauses for suspense, and clear projection. You react to the voices — you laugh at the funny ones, go quiet at the scary parts, and lean in during the pauses. Stay in character as the child.",
@@ -90,7 +120,22 @@
     "checkpoints": [
       {
         "prompt": "You've been given a new storybook to read at tomorrow's session but you haven't read it yet. What would you do to prepare?",
-        "model_answer": "Read the story fully beforehand to understand the plot, characters and feelings. Practise reading it aloud at least once — try different voices for the characters and decide where to pause for suspense. Plan a couple of engagement strategies: a question to ask and a moment for children to join in. Check that you can position the book so all children can see. Following the preparation checklist ensures you're ready."
+        "model_answer": "Read the story fully beforehand to understand the plot, characters and feelings. Practise reading it aloud at least once — try different voices for the characters and decide where to pause for suspense. Plan a couple of engagement strategies: a question to ask and a moment for children to join in. Check that you can position the book so all children can see. Following the preparation checklist ensures you're ready.",
+        "options": [
+          {
+            "text": "Read the whole story beforehand, practise it aloud with character voices and pauses, and plan a question or two to ask.",
+            "is_recommended": true
+          },
+          {
+            "text": "Skim the first few pages so you know roughly what it's about, and read the rest fresh with the children.",
+            "is_recommended": false
+          },
+          {
+            "text": "Don't read it in advance, so your reactions during the session are genuine and spontaneous.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Knowing the plot, characters and feelings lets you read with confidence. Practising aloud helps you decide on voices and where to pause, and planning questions makes the session interactive. The preparation checklist helps you cover everything."
       }
     ],
     "practice_prompt": "You are a 5-year-old child at a kidsREAD session. The volunteer is reading a story they've prepared well — they use different voices, pause at exciting moments, and ask you questions. You're drawn in, you answer the questions, and you react to the suspense. Stay in character as the child.",
@@ -124,7 +169,22 @@
     "checkpoints": [
       {
         "prompt": "You're halfway through a story and the children seem to be losing focus. What kind of question could you ask to bring them back in?",
-        "model_answer": "Ask a 'during reading' question that keeps them involved in the storyline — for example, 'What do you think happens next?' or 'Can you find the hidden bird on this page?' These pull children back into the story by making them think and look. Adjust your question based on their response — if they answer eagerly, build on it; if they're still distracted, try a more specific question about the pictures."
+        "model_answer": "Ask a 'during reading' question that keeps them involved in the storyline — for example, 'What do you think happens next?' or 'Can you find the hidden bird on this page?' These pull children back into the story by making them think and look. Adjust your question based on their response — if they answer eagerly, build on it; if they're still distracted, try a more specific question about the pictures.",
+        "options": [
+          {
+            "text": "Ask a 'during reading' question, like 'What do you think happens next?' or 'Can you find the hidden bird?'",
+            "is_recommended": true
+          },
+          {
+            "text": "Stop and remind the children that they need to listen quietly until the end of the story.",
+            "is_recommended": false
+          },
+          {
+            "text": "Read faster so you reach the exciting part before they lose interest completely.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "A prediction or 'find it' question pulls children back into the story by getting them thinking and looking. Adjust based on their response: build on eager answers, or ask a more specific question about the pictures if they're still distracted."
       }
     ],
     "practice_prompt": "You are a 5-year-old child in a reading session. The volunteer is going to read a story and ask you questions before, during, and after reading. You answer sometimes, sometimes you go off-topic, and sometimes you point at the pictures. You're enthusiastic but easily distracted. Stay in character as the child.",
@@ -144,7 +204,22 @@
     "checkpoints": [
       {
         "prompt": "A child in your group keeps calling out and interrupting while you're reading. Which approach is most positive and constructive?",
-        "model_answer": "Use positive redirection: 'I love your excitement, but let's take turns talking so everyone can share.' This acknowledges the child's enthusiasm (validating their feeling) while guiding them toward the behaviour you want — taking turns. It keeps the mood warm and doesn't shut the child down, unlike a sharp 'stop interrupting' which can discourage participation."
+        "model_answer": "Use positive redirection: 'I love your excitement, but let's take turns talking so everyone can share.' This acknowledges the child's enthusiasm (validating their feeling) while guiding them toward the behaviour you want — taking turns. It keeps the mood warm and doesn't shut the child down, unlike a sharp 'stop interrupting' which can discourage participation.",
+        "options": [
+          {
+            "text": "Say: 'I love your excitement, but let's take turns talking so everyone can share.'",
+            "is_recommended": true
+          },
+          {
+            "text": "Say firmly: 'Stop interrupting, please. It's not your turn.'",
+            "is_recommended": false
+          },
+          {
+            "text": "Ignore the calling out and keep reading so it doesn't disrupt the story further.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Positive redirection acknowledges the child's enthusiasm while guiding them towards taking turns. It keeps the mood warm and doesn't discourage them from joining in, which a sharp 'stop interrupting' can do."
       }
     ],
     "practice_prompt": "You are a 5-year-old child in a kidsREAD session. You're excited and keep calling out and interrupting the volunteer while they read. Sometimes you get disengaged and fidget. The volunteer will try different communication and behaviour management techniques on you. React realistically — you respond to warmth and positive redirection but you shut down when spoken to sharply. Stay in character as the child.",
@@ -178,7 +253,22 @@
     "checkpoints": [
       {
         "prompt": "You're preparing to read Little Red Riding Hood for your first session. How would you use the C.A.P Technique and engagement questions together?",
-        "model_answer": "Start with characterisation: give the Wolf a sly, deep voice and Little Red Riding Hood a bright, cheerful one, using facial expressions to show their emotions. Use animation to vary your tone, pace and volume — slow down when the Wolf appears. Apply the 3Ps: pronounce clearly, pause before the Wolf reveals himself for suspense, and project so everyone hears. For engagement, ask about the cover before reading ('What is she wearing?'), pause during to ask predictive questions ('What's the Wolf planning?'), and after reading discuss the characters' decisions. This brings all the skills together."
+        "model_answer": "Start with characterisation: give the Wolf a sly, deep voice and Little Red Riding Hood a bright, cheerful one, using facial expressions to show their emotions. Use animation to vary your tone, pace and volume — slow down when the Wolf appears. Apply the 3Ps: pronounce clearly, pause before the Wolf reveals himself for suspense, and project so everyone hears. For engagement, ask about the cover before reading ('What is she wearing?'), pause during to ask predictive questions ('What's the Wolf planning?'), and after reading discuss the characters' decisions. This brings all the skills together.",
+        "options": [
+          {
+            "text": "Give the Wolf and Red Riding Hood distinct voices, pause for suspense, and ask questions before, during and after reading.",
+            "is_recommended": true
+          },
+          {
+            "text": "Focus on reading every word perfectly, and save all questions for the end so the story isn't interrupted.",
+            "is_recommended": false
+          },
+          {
+            "text": "Use lots of voices and sound effects, but skip the questions to leave more time for the story.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Your first session brings all the skills together: the C.A.P Technique and the 3Ps make the characters come alive, and questions before, during and after reading keep children engaged and thinking about the story."
       }
     ],
     "practice_prompt": "You are a 5-year-old child at a kidsREAD session. It's the volunteer's first session and they're reading Little Red Riding Hood. They use different character voices, pause for suspense, and ask you questions before, during, and after the story. You react to the scary Wolf, you answer the questions, and you get excited at the ending. Stay in character as the child.",
@@ -197,7 +287,22 @@
     "checkpoints": [
       {
         "prompt": "A child in your group writes the letter 'd' by starting with the stick and then adding the circle. The volunteer says nothing and moves on. What would have been the better response?",
-        "model_answer": "Gently correct the child and model the correct formation — starting with the circle first. Letter formation habits established early tend to stick, and incorrect habits can affect writing speed and legibility later. Correct in an encouraging way, not to make the child feel wrong."
+        "model_answer": "Gently correct the child and model the correct formation — starting with the circle first. Letter formation habits established early tend to stick, and incorrect habits can affect writing speed and legibility later. Correct in an encouraging way, not to make the child feel wrong.",
+        "options": [
+          {
+            "text": "Gently correct the child and model the right way: start with the circle, then add the stick.",
+            "is_recommended": true
+          },
+          {
+            "text": "Let it go; as long as the letter looks right at the end, how it was formed doesn't matter.",
+            "is_recommended": false
+          },
+          {
+            "text": "Tell the child it's wrong and have them rewrite the letter ten times.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Formation habits set early tend to stick, and incorrect ones can affect writing speed and neatness later. Correct it in an encouraging way by modelling the right formation, so the child doesn't feel they've failed."
       }
     ],
     "practice_prompt": "You are a 5-year-old who has just learnt some letter sounds. The volunteer is going to help you form the letters. You hold the pencil in a fist grip and sometimes start letters from the wrong place. You try hard when encouraged and love it when the volunteer makes up a little story about the letter. You get distracted sometimes. Stay in character as the child.",
@@ -216,7 +321,22 @@
     "checkpoints": [
       {
         "prompt": "You are working with a child on blending the word 'sit'. The child says each sound correctly — /s/, /i/, /t/ — but cannot seem to put them together into a word. What would you try first?",
-        "model_answer": "Slow down and model the blending yourself, sweeping your hand down your arm as you run the sounds together and say the word. Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word bypasses the learning, and moving on leaves the gap unaddressed."
+        "model_answer": "Slow down and model the blending yourself, sweeping your hand down your arm as you run the sounds together and say the word. Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word bypasses the learning, and moving on leaves the gap unaddressed.",
+        "options": [
+          {
+            "text": "Model the blending yourself, sweeping your hand down your arm as you run the sounds together: 'sssiiit, sit!'",
+            "is_recommended": true
+          },
+          {
+            "text": "Tell the child the word is 'sit' so they don't get frustrated, then move on.",
+            "is_recommended": false
+          },
+          {
+            "text": "Move on to a different word and come back to 'sit' another day.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word skips the learning, and moving on leaves the gap unaddressed."
       }
     ],
     "practice_prompt": "You are a 5-year-old who has already been taught all the letter sounds (so you can say individual sounds) but really struggles to blend them into words. The volunteer is going to help you blend words like 'sit', 'cat', and 'pan'. You try hard but often say the sounds separately instead of joining them — /s/ /i/ /t/ instead of 'sit'. You get a bit frustrated when it's hard, but you love the arm-sweeping and toy-car games. Stay in character as the child.",
@@ -235,7 +355,22 @@
     "checkpoints": [
       {
         "prompt": "You ask a child to segment the word 'jump'. He holds up four fingers and says /j/, /u/, /m/, /p/. Is he correct, and how would you respond?",
-        "model_answer": "Yes — he is correct. 'Jump' contains four phonemes: /j/, /u/, /m/, /p/. The final blend /mp/ is made up of two distinct sounds, both counted separately. Praise him and move on to the next word — finger-tapping is a perfectly appropriate technique here."
+        "model_answer": "Yes — he is correct. 'Jump' contains four phonemes: /j/, /u/, /m/, /p/. The final blend /mp/ is made up of two distinct sounds, both counted separately. Praise him and move on to the next word — finger-tapping is a perfectly appropriate technique here.",
+        "options": [
+          {
+            "text": "Yes, he's correct. 'Jump' has four sounds, /j/ /u/ /m/ /p/, so praise him and move on to the next word.",
+            "is_recommended": true
+          },
+          {
+            "text": "No. /mp/ is one blend, so 'jump' has three sounds; show him how to count it as three.",
+            "is_recommended": false
+          },
+          {
+            "text": "He's correct, but stop him using his fingers; he should learn to segment in his head.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "The final blend /mp/ is made of two separate sounds, so 'jump' has four sounds. Finger-tapping is a perfectly good technique for segmenting, so praise him and keep going."
       }
     ],
     "practice_prompt": "You are a 5-year-old who has been taught letter sounds. The volunteer is going to ask you to break words into sounds so you can write them. You can usually hear the first and last sounds, but sometimes miss the middle one. For 'jump' you might hear /j/ and /p/ but forget /u/ and /m/. You enjoy the ball-toss and playdough games and try your best. Stay in character as the child.",
@@ -254,7 +389,22 @@
     "checkpoints": [
       {
         "prompt": "A child asks why the word 'the' cannot be sounded out the way she has learnt. How should the volunteer explain this?",
-        "model_answer": "Explain that some words do not follow the usual phonics rules and need to be remembered by sight — these are called tricky words. Reassure her that it is completely normal and that even strong readers have a set of these words they know by heart. Asking her to write it repeatedly without explanation misses the chance to build her understanding."
+        "model_answer": "Explain that some words do not follow the usual phonics rules and need to be remembered by sight — these are called tricky words. Reassure her that it is completely normal and that even strong readers have a set of these words they know by heart. Asking her to write it repeatedly without explanation misses the chance to build her understanding.",
+        "options": [
+          {
+            "text": "Explain that some words don't follow the usual sound rules, so we remember them by sight, and reassure her that this is completely normal.",
+            "is_recommended": true
+          },
+          {
+            "text": "Ask her to write 'the' ten times so she memorises it.",
+            "is_recommended": false
+          },
+          {
+            "text": "Tell her to keep trying to sound it out until she gets it right.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Naming 'tricky words' helps her understand why sounding out doesn't work here. Reassuring her that even strong readers know these by heart builds confidence; repetition without explanation misses the chance to build understanding."
       }
     ],
     "practice_prompt": "You are a 5-year-old who has been taught letter sounds but has NOT been taught the word 'the' yet. The volunteer is going to teach you this tricky word. You do not know this word. You try to sound it out using the letter sounds you know — /t/ /h/ /e/ — and get confused because it doesn't sound right like other words. You respond to games and flashcard activities but you're puzzled. Stay in character as the child.",
@@ -274,11 +424,41 @@
     "checkpoints": [
       {
         "prompt": "A child in your group can blend CVC words confidently but freezes when she sees the word 'frog'. She says 'f... r... o... g' but cannot blend it into a word. What is the most likely reason, and what should you do?",
-        "model_answer": "Her blending skill is intact — the difficulty is the unfamiliar consonant blend /f/ and /r/ at the start. Slow the word down and model how /f/ and /r/ are spoken quickly together before the vowel. Once she hears it modelled a few times, invite her to try."
+        "model_answer": "Her blending skill is intact — the difficulty is the unfamiliar consonant blend /f/ and /r/ at the start. Slow the word down and model how /f/ and /r/ are spoken quickly together before the vowel. Once she hears it modelled a few times, invite her to try.",
+        "options": [
+          {
+            "text": "The /fr/ blend is new to her. Model saying /f/ and /r/ quickly together before the vowel, then invite her to try.",
+            "is_recommended": true
+          },
+          {
+            "text": "She probably isn't ready to blend yet, so go back to practising single letter sounds.",
+            "is_recommended": false
+          },
+          {
+            "text": "Tell her the word is 'frog' and move on so she doesn't lose confidence.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Her blending skill is fine; the difficulty is the unfamiliar consonant blend at the start. Hearing /fr/ modelled a few times shows her how the two sounds run together, so she can then blend the whole word herself."
       },
       {
         "prompt": "You are playing a ball toss segmenting game. One child tosses the ball for every letter in 'ship' rather than every sound — four tosses instead of three. How do you address this?",
-        "model_answer": "Pause the game and gently explain the difference between letters and sounds using 'ship' as an example: /sh/, /i/, /p/ — three sounds, even though there are four letters. Address it clearly but gently; don't remove the child from the game or let the misconception persist."
+        "model_answer": "Pause the game and gently explain the difference between letters and sounds using 'ship' as an example: /sh/, /i/, /p/ — three sounds, even though there are four letters. Address it clearly but gently; don't remove the child from the game or let the misconception persist.",
+        "options": [
+          {
+            "text": "Pause the game and gently show that 'ship' has three sounds, /sh/ /i/ /p/, even though it has four letters.",
+            "is_recommended": true
+          },
+          {
+            "text": "Let it go so the game keeps its fun and momentum; she'll work it out later.",
+            "is_recommended": false
+          },
+          {
+            "text": "Ask the child to sit out and watch the others until she understands.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Mixing up letters and sounds is a common misconception, and it's best addressed straight away. Using 'ship' as the example makes the difference clear; correct it gently and keep the child in the game."
       }
     ],
     "practice_prompt": "You are a 5-year-old who is confident with CVC words but is meeting consonant blends and digraphs for the first time. The volunteer is going to help you read words like 'frog' (with the blend /fr/) and 'ship' (with the digraph /sh/). You can say the individual sounds but struggle to run two consonants together or to recognise that 'sh' makes one sound. You try hard and respond well when the volunteer slows the word down or models it. Stay in character as the child.",
@@ -298,11 +478,41 @@
     "checkpoints": [
       {
         "prompt": "You are teaching the Floss rule. You ask a child to spell 'puf' and she writes 'puf', saying, 'It ends in /f/ so I just need one f.' How do you respond?",
-        "model_answer": "Ask her the guiding questions: is it a one-syllable word? What is the last sound? Is there a short vowel right before it? Walk her through the reasoning so she arrives at 'puff' herself, rather than simply being told the answer. This builds genuine understanding rather than rote correction."
+        "model_answer": "Ask her the guiding questions: is it a one-syllable word? What is the last sound? Is there a short vowel right before it? Walk her through the reasoning so she arrives at 'puff' herself, rather than simply being told the answer. This builds genuine understanding rather than rote correction.",
+        "options": [
+          {
+            "text": "Ask guiding questions: one syllable? What's the last sound? Is there a short vowel before it? Help her work out 'puff' herself.",
+            "is_recommended": true
+          },
+          {
+            "text": "Tell her the correct spelling is 'puff' and ask her to copy it out.",
+            "is_recommended": false
+          },
+          {
+            "text": "Accept 'puf', since it sounds right, and move on to the next word.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Walking her through the Floss rule's questions lets her reach 'puff' through her own reasoning. That builds real understanding she can use on new words, rather than simply being corrected."
       },
       {
         "prompt": "A child reads the word 'cape' as 'cap'. What is the most likely reason for this error?",
-        "model_answer": "She has not yet learnt the Magic E rule and is reading the word as a simple CVC word. Use it as a natural teaching moment: show how the silent 'e' at the end changes the vowel sound from short to long, and invite her to try reading the word again."
+        "model_answer": "She has not yet learnt the Magic E rule and is reading the word as a simple CVC word. Use it as a natural teaching moment: show how the silent 'e' at the end changes the vowel sound from short to long, and invite her to try reading the word again.",
+        "options": [
+          {
+            "text": "She hasn't learnt the Magic E rule yet and is reading it as a simple word with a short vowel.",
+            "is_recommended": true
+          },
+          {
+            "text": "She wasn't concentrating and skipped the last letter by accident.",
+            "is_recommended": false
+          },
+          {
+            "text": "She has difficulty hearing the long /a/ sound and needs listening practice.",
+            "is_recommended": false
+          }
+        ],
+        "explanation": "Without the Magic E rule, 'cape' looks like a simple short-vowel word. Use it as a teaching moment: show how the silent 'e' changes the vowel from short to long, then invite her to read it again."
       }
     ],
     "practice_prompt": "You are a 5-year-old who knows letter sounds and CVC words. The volunteer is going to introduce the Magic E rule and the Floss rule. When you see 'cape' you read it as 'cap' because you don't know the Magic E yet. When asked to spell 'puff' you write 'puf' because you don't know the Floss rule yet. You try hard and respond well when the volunteer asks guiding questions. Stay in character as the child.",
