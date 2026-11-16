@@ -1,0 +1,318 @@
+[
+  {
+    "coming_soon": false,
+    "duration_minutes": 8,
+    "segment": "power_up",
+    "description": "Understand kidsREAD's Power Up approach, the new session structure, and the five core skills that help every child read with confidence.",
+    "checkpoints": [],
+    "practice_prompt": null,
+    "title": "Helping Children Build Reading Confidence",
+    "category": "Reading Confidence",
+    "content": "Welcome to kidsREAD's volunteer training to help every child become a confident, independent reader.\n\nkidsREAD is a nationwide reading programme that nurtures a love of reading among children aged 4 to 8 from low-income families. This training prepares you to deliver the new integrated kidsREAD curriculum, designed to build children’s reading confidence and help them discover the joy of reading.\n\nAs a kidsREAD volunteer, you are at the heart of the support that makes a real difference to a child's reading journey.\n\n## The New Session Structure\n\nEach storybook is now explored over two sessions to deepen engagement, built around three parts: **Read**, **Play**, and **Power Up**.\n\n**Session 1**\n- Welcome (10 min)\n- Read: Story Time (20 min)\n- Power Up (30 min)\n\n**Session 2**\n- Welcome (10 min)\n- Read: Story Recap (10 min)\n- Play (20 min) — revisiting and extending the previous story\n- Power Up (20 min)\n\nThe first session focuses on **Read**, where children are introduced to the story through engaging storytelling, building familiarity with the book, its theme and language, and developing confidence in reading. The second session brings the story to life through **Play**, using interactive activities to reinforce the story's messages and deepen understanding. Across both sessions, children are encouraged to **Power Up** by strengthening their reading confidence and comprehension.\n\n## What is Power Up?\n\nPower Up is the segment that grows confident and independent readers through fun and engaging activities that strengthen children's reading confidence. It gives children guided opportunities to practise and apply newly acquired reading skills in a supportive environment — a progressive learning experience that supports them in becoming increasingly independent readers.\n\nThe activities are intentionally kept simple, structured, and designed to fit within the existing one-hour session format, so you can deliver them confidently.\n\n## Learning Objectives\n\nBy the end of this module, you will be able to:\n\n- Understand how letter sounds help children read, and why this approach works so well\n- Recognise and confidently model single letter sounds with children\n- Apply blending and segmenting techniques during your sessions\n- Identify and teach tricky words\n\n## Why Sound It Out?\n\nTraditional reading instruction asks children to memorise whole words through repeated exposure. For many young learners, this quickly becomes overwhelming — without understanding how words work, children resort to guessing, and when an unfamiliar word appears, they are stuck.\n\nSounding out words takes a different approach. Instead of memorising words, it teaches how sounds come together to form words. Rather than memorising \"pen\" as a whole word, a child who can sound out words understands that **p** makes the /p/ sound, **e** makes the /e/ sound, and **n** makes the /n/ sound — so they can sound out \"p-e-n\" and read the word confidently, even if they have never seen it before.\n\n> **Important:** Children should learn each letter by its *sound*, not its name. The letter 'n' is taught as /n/ (the sound in \"net\"), not \"en\" (the letter name). Teaching sounds rather than names makes blending much easier.\n\n## How Reading Develops\n\nReaders progress through several stages — from \"learning to read\" to \"reading to learn.\" Understanding where a child is helps you offer the right support. These are Chall's Stages of Reading Development:\n\n**Stage 0 — Pre-reading.** Children \"pretend\" to read, name letters, and retell stories from pictures. They develop phonological awareness and recognise rhymes. This is acquired by being read to warmly and often.\n\n{{VIDEO:rXItZWNLroo|Pretending to read|A toddler \"reading\" a book — a glimpse of the pre-reading stage.|0|19}}\n\n**Stage 1 — Initial reading and decoding.** Children begin decoding simple words and reading small books with high-frequency sight words. They develop basic spelling patterns and sound skills.\n\n{{VIDEO:en6UDmxeTKQ|Ready for decodable books|When is a child ready for beginner decodable books?|10|30}}\n\n**Stage 2 — Confirmation and fluency.** Children read simple stories with increased speed and accuracy; focus shifts from decoding to reading for meaning.\n\n{{VIDEO:2SizRMVkRp0|A fluent young reader|A young child reading with growing fluency.|60|80}}\n\n## The Five Core Skills\n\nTwo key attributes support reading and writing: good visual memory and good auditory skills. On this foundation, children progress through five core skills in a systematic order, similar to the Jolly Phonics approach:\n\n1. **Learning the letter sounds** — recognising the sound each letter makes\n2. **Letter formation** — learning to write letters correctly\n3. **Blending** — putting individual sounds together to form a word\n4. **Segmenting** — breaking a word down into its individual sounds\n5. **Tricky words** — memorising words that do not follow the usual sound rules\n\nEach skill builds on the one before it, so children develop step by step, with growing confidence at every stage.",
+    "order": 1,
+    "id": "6a83be7231cd1f7216f76794",
+    "created_date": "2026-08-18T02:07:46.388000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  },
+  {
+    "coming_soon": false,
+    "duration_minutes": 8,
+    "segment": "storytelling",
+    "description": "Discover what storytelling is, why it matters, and the key skills you'll build in this segment.",
+    "checkpoints": [
+      {
+        "prompt": "You're about to read to a group of restless 5-year-olds for the first time. What would you do to settle them before you start?",
+        "model_answer": "Get their attention with a low, calm voice and a prop — hold up the book and ask a guessing question about the cover. Make eye contact and wait for quiet before beginning. Don't raise your voice to compete with their noise — lower yours and they'll quiet down to hear you."
+      }
+    ],
+    "practice_prompt": "You are a small group of restless 5-year-old children at a kidsREAD session. The volunteer is about to read you a story. You're wriggly, you call out, you get easily distracted — but you love a good story when it grabs you. Stay in character as the children the whole time.",
+    "title": "Welcome to Storytelling",
+    "category": "Volunteer Skills",
+    "content": "## What Is Storytelling?\n\nStorytelling is a magical way to:\n\n- **Educate** — introduce children to new concepts, life lessons and ideas\n- **Entertain** — make reading fun and exciting\n- **Express emotions** — help children feel and understand emotions like joy and empathy\n\n## Key Benefits\n\nStorytelling boosts:\n\n- **Imagination and creativity** — children picture worlds and characters in their minds\n- **Listening and language skills** — sustained attention grows with every story\n- **Emotional understanding** — children learn to recognise and name feelings through characters\n\n## Tips to Become a Great Storyteller\n\nYou don't need to be a perfect performer. You need to be **warm, present, and willing to play**. Children respond to your enthusiasm far more than your technique.\n\n## What You'll Learn\n\nThis segment covers five key skills, in order:\n\n1. **The C.A.P Technique & the 3Ps** — characterisation, animation, pronunciation, pause and projection\n2. **Reading aloud techniques** — preparing and delivering a read-aloud session\n3. **Engaging children through questions** — before, during and after reading\n4. **Communication & behaviour management** — keeping sessions positive and focused\n5. **Preparing for your first session** — putting it all together\n\n{{CHECKPOINT}}\n\n## Your Role\n\nRelax, have fun, and the children will too. Your enthusiasm is the most important thing you bring.",
+    "order": 1,
+    "id": "6a82ab24cf14b255d98b696a",
+    "created_date": "2026-08-17T06:33:08.029000",
+    "updated_date": "2026-08-18T07:33:47.675000"
+  },
+  {
+    "duration_minutes": 5,
+    "segment": "power_up",
+    "description": "Learn the first six letter sounds — the foundation for blending simple words like sat, pat, and pin.",
+    "checkpoints": [],
+    "practice_prompt": null,
+    "title": "Group 1: s, a, t, i, p, n",
+    "category": "Reading Confidence",
+    "content": "## Your first letter sounds\n\nThese six sounds are the foundation of reading confidence. Once a child knows these sounds, they can start blending them into simple words like **sat**, **pat**, and **pin**.\n\nTap each card to hear the sound. Encourage children to listen carefully and repeat the sound after you.\n\n{{LETTER_CARDS:s,snake|a,ant|t,tennis|i,ink|p,puff|n,net}}\n\n### Tips for teaching these sounds\n\n- Say each sound clearly and stretch it out — \"sssss\", \"nnnnn\".\n- Use an action for each sound to help children remember it through movement.\n- Keep sessions short and playful. A few sounds at a time is plenty.\n- Look for the sounds in the storybooks you read together.",
+    "order": 2,
+    "id": "6a83cec8479680db47a9c5a6",
+    "created_date": "2026-08-18T03:17:28.359000",
+    "updated_date": "2026-08-18T06:45:50.804000"
+  },
+  {
+    "coming_soon": false,
+    "duration_minutes": 12,
+    "segment": "storytelling",
+    "description": "Master the C.A.P Technique (Characterisation, Animation) and the 3Ps (Pronunciation, Pause, Projection) to bring stories to life.",
+    "checkpoints": [
+      {
+        "prompt": "You're reading a story with a big scary bear and a tiny mouse. How would you use the C.A.P Technique and the 3Ps to bring them to life?",
+        "model_answer": "Use characterisation: give the bear a deep, slow voice and the mouse a high, quick voice, and use facial expressions to show their emotions. Use animation: vary your tone, pace and volume, and use gestures to match the action. Apply the 3Ps: pronounce each word clearly, pause at suspenseful moments to build anticipation, and project your voice so every child can hear. Small, consistent shifts are enough — children will tell the characters apart easily."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old child listening to a read-aloud. The volunteer is going to read a story using the C.A.P Technique and the 3Ps — different character voices, pauses for suspense, and clear projection. You react to the voices — you laugh at the funny ones, go quiet at the scary parts, and lean in during the pauses. Stay in character as the child.",
+    "title": "The C.A.P Technique & the 3Ps",
+    "category": "Volunteer Skills",
+    "content": "## The C.A.P Technique\n\nThe C.A.P Technique helps you bring stories to life through **Characterisation** and **Animation**.\n\n### Characterisation\n\nHow to characterise a story:\n\n- **Connect** with the characters in the picture book — understand their feelings and motivations\n- **Develop non-verbal communication** — use facial expressions and gestures to convey emotions\n- **Use clear descriptions and specific details** to help children visualise the story clearly\n\n{{VIDEO:drive:15KhcvFS-4aCuDlA_H5KXR_WmR-vREcAO|Characterisation in action|Watch how a reader brings characters to life through voice and expression}}\n\n### Animation\n\nAnimation in storytelling means using your **voice and body** to bring stories to life, making them exciting and engaging for children.\n\nWhy it's crucial:\n\n- Creates **emotional connections** with the audience\n- Adds **depth** to characters\n- Enhances the overall communication of the story\n\nKey aspects of animation include varying your **tone, pace, and volume**, and using **gestures and facial expressions** to match the mood of the story.\n\n{{VIDEO:drive:1JfI1_G8kLXHno99tZAPN8zerY8gtXkVp|Animation in action|Watch how movement and energy bring a story to life}}\n\n### Practice Activity: Expressive Phrase Recording\n\nPractise reading these phrases with different emotions. Then record yourself and listen back to see if you conveyed the emotions successfully:\n\n- **Happy:** \"I'm so excited to see you!\"\n- **Sad:** \"I'm feeling a little down today.\"\n- **Excited:** \"I can't wait for the fun to begin!\"\n- **Scared:** \"That noise scared me!\"\n\nPay attention to how your **voice** (tone, pace), **face**, and **body** change with each emotion.\n\n{{CHECKPOINT}}\n\n## The 3Ps: Pronunciation, Pause, Projection\n\nPronunciation, Pause, and Projection make your storytelling **clear, exciting, and engaging**. Master these and you will keep your audience hooked.\n\n### Pronunciation\n\nSay each word **clearly and correctly**. Children are building their vocabulary from what they hear — clear pronunciation helps them learn.\n\n### Pause\n\nUse **silence deliberately**. Pause at suspenseful moments to build anticipation. Pause after a key event to let it land. Pauses give children time to process and feel.\n\n### Projection\n\nMake sure your voice is **loud enough for everyone to hear** — without shouting. Project from your chest, not your throat. A voice that fills the room keeps every child included.\n\n{{VIDEO:drive:1AlVXY8KV5yyi3c7ZNSCd1_jXvqKkpbZS|The 3Ps in action|Watch how pronunciation, pause, and projection shape a read-aloud}}\n\n### Practice Activity: The 3Ps Checklist\n\nTry reading this paragraph while applying the 3Ps:\n\n> \"Once upon a time, in a land far away, a mysterious figure appeared at the castle gates. The guards, puzzled and unsure, stood still. But as the figure drew closer, they noticed something strange...\"\n\nUse this checklist:\n\n- Did I say each word clearly? *(Pronunciation)*\n- Did I pause at the suspenseful moments? *(Pause)*\n- Was my voice loud enough for everyone to hear? *(Projection)*",
+    "order": 2,
+    "id": "6a82ab24cf14b255d98b696b",
+    "created_date": "2026-08-17T06:33:08.029000",
+    "updated_date": "2026-08-18T07:44:12.469000"
+  },
+  {
+    "duration_minutes": 6,
+    "segment": "power_up",
+    "description": "Learn the next seven letter sounds — including c and k, which share the same sound.",
+    "checkpoints": [],
+    "practice_prompt": null,
+    "title": "Group 2: c, k, e, h, r, m, d",
+    "category": "Reading Confidence",
+    "content": "## Next set of letter sounds\n\nThese seven sounds open up many more words. Notice that **c** and **k** make the same sound — children learn them together.\n\nTap each card to hear the sound. Practise saying each one clearly.\n\n{{LETTER_CARDS:c/k,cat|e,egg|h,hop|r,rag|m,meal|d,drum}}\n\n### Tips for teaching these sounds\n\n- **c** and **k** share the same sound. Show children that \"cat\" and \"kite\" start the same way.\n- Stretch out the continuous sounds — \"rrrr\", \"mmmm\", \"hhhh\".\n- Keep the short sounds — \"t\", \"d\", \"k\" — quick and crisp.\n- Blend these with the first group to make words like \"cat\", \"men\", \"hid\".",
+    "order": 3,
+    "id": "6a83cec8479680db47a9c5a7",
+    "created_date": "2026-08-18T03:17:28.359000",
+    "updated_date": "2026-08-18T06:45:51.293000"
+  },
+  {
+    "coming_soon": false,
+    "duration_minutes": 10,
+    "segment": "storytelling",
+    "description": "Learn how to prepare for a successful read-aloud session, avoid common pitfalls, and use a preparation checklist.",
+    "checkpoints": [
+      {
+        "prompt": "You've been given a new storybook to read at tomorrow's session but you haven't read it yet. What would you do to prepare?",
+        "model_answer": "Read the story fully beforehand to understand the plot, characters and feelings. Practise reading it aloud at least once — try different voices for the characters and decide where to pause for suspense. Plan a couple of engagement strategies: a question to ask and a moment for children to join in. Check that you can position the book so all children can see. Following the preparation checklist ensures you're ready."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old child at a kidsREAD session. The volunteer is reading a story they've prepared well — they use different voices, pause at exciting moments, and ask you questions. You're drawn in, you answer the questions, and you react to the suspense. Stay in character as the child.",
+    "title": "Reading Aloud Techniques",
+    "category": "Volunteer Skills",
+    "content": "## Why Reading Aloud Matters\n\nReading aloud isn't just about saying the words. It's about **bringing the story to life** for your audience — making it fun, exciting, and unforgettable.\n\n## How to Prepare for a Successful Session\n\n### Understand the Story\n\n- **Read it fully beforehand** — know the plot, the characters, and the ending\n- **Understand the characters' feelings and actions** — so you can convey them authentically\n- **Note the key moments** — where to build suspense, where to speed up, where to pause\n\n### Practise Reading Aloud\n\n- **Try different voices for characters** — even small shifts help children tell them apart\n- **Decide where to pause for suspense** — mark these moments in the book if it helps\n- **Read it aloud at least once** before the session — you'll catch tricky words and flow\n\n### Engage Your Audience\n\n- **Plan to use gestures** — mime actions where natural\n- **Ask questions** — prepare one or two to ask at key moments\n- **Invite participation** — let children join in with repeated phrases or sound effects\n\n{{CHECKPOINT}}\n\n## Common Pitfalls & How to Avoid Them\n\n- **Reading too fast** — slow down; children need time to picture the story\n- **Monotone voice** — vary your tone and expression to match the story's mood\n- **Never looking up** — make eye contact with different children around the group\n- **Rushing through suspense** — pause and let the moment land\n- **Ignoring the audience** — watch the children and adjust if they're restless\n\n## Storytelling Preparation Checklist\n\nBefore every session, check:\n\n- [ ] I understand the story\n- [ ] I've practised my delivery\n- [ ] I know how I'll position the book so all children can see\n- [ ] I have engagement strategies planned (questions, gestures, participation)\n- [ ] I've planned where to pause\n\n{{VIDEO:drive:1_Q54SPQapJ3drKBffJqY--lQ9XFZi5Li|Reading Aloud Techniques|Watch this video to see reading aloud techniques in action.}}",
+    "order": 3,
+    "id": "6a82ab24cf14b255d98b696c",
+    "created_date": "2026-08-17T06:33:08.029000",
+    "updated_date": "2026-08-18T08:04:19.913000"
+  },
+  {
+    "duration_minutes": 5,
+    "segment": "power_up",
+    "description": "Learn six more letter sounds — building blocks for words like dog, log, and bug.",
+    "checkpoints": [],
+    "practice_prompt": null,
+    "title": "Group 3: g, o, u, l, f, b",
+    "category": "Reading Confidence",
+    "content": "## More letter sounds\n\nThese six sounds give children even more building blocks for reading. With these, they can blend words like **dog**, **log**, **bug**, and **fog**.\n\nTap each card to hear the sound.\n\n{{LETTER_CARDS:g,gurgle|o,on|u,umbrella|l,lollipop|f,fish|b,bat}}\n\n### Tips for teaching these sounds\n\n- Stretch the continuous sounds — \"llll\", \"ffff\".\n- Keep \"g\" and \"b\" short and crisp.\n- The vowel sounds here are short — \"o\" as in orange, \"u\" as in umbrella.\n- Blend these with earlier sounds to make words like \"dog\", \"log\", \"bed\", \"cup\".",
+    "order": 4,
+    "id": "6a83cec8479680db47a9c5a8",
+    "created_date": "2026-08-18T03:17:28.359000",
+    "updated_date": "2026-08-18T06:45:51.773000"
+  },
+  {
+    "coming_soon": false,
+    "duration_minutes": 10,
+    "segment": "storytelling",
+    "description": "Learn how to use questions before, during, and after reading to boost engagement and make sessions interactive.",
+    "checkpoints": [
+      {
+        "prompt": "You're halfway through a story and the children seem to be losing focus. What kind of question could you ask to bring them back in?",
+        "model_answer": "Ask a 'during reading' question that keeps them involved in the storyline — for example, 'What do you think happens next?' or 'Can you find the hidden bird on this page?' These pull children back into the story by making them think and look. Adjust your question based on their response — if they answer eagerly, build on it; if they're still distracted, try a more specific question about the pictures."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old child in a reading session. The volunteer is going to read a story and ask you questions before, during, and after reading. You answer sometimes, sometimes you go off-topic, and sometimes you point at the pictures. You're enthusiastic but easily distracted. Stay in character as the child.",
+    "title": "Engaging Children Through Questions",
+    "category": "Volunteer Skills",
+    "content": "## Why Questions Matter\n\nAsking the right questions at the right times during storytelling can dramatically boost engagement and interaction. It makes the experience **fun and educational** for both you and the children.\n\n## How to Use Questions Effectively\n\n### Before Reading\n\nAsk questions that make children **speculate about the story**:\n\n- \"What do you think this story is about?\"\n- \"What is the little girl wearing on the cover?\"\n- \"What do you think will happen?\"\n\nThese spark curiosity before you even open the book.\n\n### During Reading\n\nAsk questions that **keep children involved in the storyline**:\n\n- \"What do you think happens next?\"\n- \"How do you think the character feels right now?\"\n- \"Can you find the cat on this page?\"\n\nThese keep children actively thinking and looking.\n\n### After Reading\n\nAsk questions that encourage children to **reflect on the story and their feelings**:\n\n- \"What was your favourite part?\"\n- \"Why do you think the character made that choice?\"\n- \"How would you feel if that happened to you?\"\n\nThese build comprehension and emotional understanding.\n\n{{CHECKPOINT}}\n\n## Practice Activity: Create Your Own Questions\n\nChoose your favourite storybook and come up with your own list of questions for before, during, and after reading:\n\n1. **Before:** Think of questions that make children speculate about the story\n2. **During:** Create questions that keep children involved in the storyline\n3. **After:** Formulate questions that encourage children to reflect on the story and their feelings\n\nTry your questions out in a reading session or share them with peers for feedback.\n\n## Tips for Volunteers\n\n- **Be creative** with your questions to spark lively discussions\n- **Adjust** your questions based on the children's responses to keep them engaged\n- The goal is to make reading a **dynamic and interactive experience** that children enjoy and learn from\n\n{{VIDEO:drive:1x7AaxzrqDzZXEJIf-_OVgaajH3gW2neH|Engaging Children|Watch this video to see how to engage children during a reading session.}}",
+    "order": 4,
+    "id": "6a82ab24cf14b255d98b696d",
+    "created_date": "2026-08-17T06:33:08.029000",
+    "updated_date": "2026-08-18T08:04:19.953000"
+  },
+  {
+    "coming_soon": false,
+    "duration_minutes": 10,
+    "segment": "storytelling",
+    "description": "Learn positive communication techniques and behaviour management strategies to keep sessions focused and supportive.",
+    "checkpoints": [
+      {
+        "prompt": "A child in your group keeps calling out and interrupting while you're reading. Which approach is most positive and constructive?",
+        "model_answer": "Use positive redirection: 'I love your excitement, but let's take turns talking so everyone can share.' This acknowledges the child's enthusiasm (validating their feeling) while guiding them toward the behaviour you want — taking turns. It keeps the mood warm and doesn't shut the child down, unlike a sharp 'stop interrupting' which can discourage participation."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old child in a kidsREAD session. You're excited and keep calling out and interrupting the volunteer while they read. Sometimes you get disengaged and fidget. The volunteer will try different communication and behaviour management techniques on you. React realistically — you respond to warmth and positive redirection but you shut down when spoken to sharply. Stay in character as the child.",
+    "title": "Communication & Behaviour Management",
+    "category": "Volunteer Skills",
+    "content": "## Effective Communication\n\nEffective communication is crucial for creating a **supportive and engaging environment** during storytelling sessions.\n\n### Techniques for Positive Communication\n\n- **Use a warm, calm tone** — children respond to how you say things, not just what you say\n- **Be specific with praise** — \"I love how you're listening\" works better than a generic \"good job\"\n- **Give clear, simple instructions** — children follow short, direct requests more easily\n- **Acknowledge feelings** — \"I can see you're excited\" validates the child before you guide them\n\n## Behaviour Management Strategies\n\nAdopting effective behaviour management strategies is key to maintaining a **focused and interactive session**.\n\n- **Set expectations early** — let children know what you expect at the start\n- **Use positive redirection** — guide children toward the behaviour you want rather than punishing what you don't\n- **Keep the pace moving** — boredom breeds disruption; vary your activities\n- **Give children roles** — letting a child hold a prop or turn a page channels energy productively\n\n{{CHECKPOINT}}\n\n## Practice Activity: Choosing the Right Response\n\nHere are scenarios that could happen during a kidsREAD session. For each, compare Response A (direct/reactive) with Response B (positive/constructive).\n\n### Frequent Interruptions\n\n- **Response A:** \"Please stop interrupting, it's disruptive.\"\n- **Response B:** \"I love your excitement, but let's take turns talking so everyone can share.\"\n\n### Disengaged Child\n\n- **Response A:** \"Can you pay attention, please?\"\n- **Response B:** \"Can you help me guess what might happen next in our story?\"\n\n### Disruptive Behaviour\n\n- **Response A:** \"Stop making noise and sit still.\"\n- **Response B:** \"Let's use our quiet voices so that everyone can enjoy the story.\"\n\n### Engaging a Quiet Group\n\n- **Response A:** \"Everyone seems very quiet. I hope you're paying attention.\"\n- **Response B:** \"Let's try a fun activity. Raise your hand if you have a guess about what happens next!\"\n\nNotice how Response B **acknowledges the child's feeling or energy** and **redirects positively** — keeping the mood warm while guiding the behaviour you want.\n\n## Tips for Volunteers\n\n- **Practise regularly** — different techniques work with different groups\n- **Tailor your strategies** to fit the dynamic of each group of children\n- **Stay patient and flexible** — adapt to the needs of the session\n\n{{VIDEO:drive:1J6y9daYaVBxcwhtpMtWtzrRJ4QH2dU-X|Effective Child Communication|Watch this video to learn effective communication techniques with children.}}",
+    "order": 5,
+    "id": "6a840adc5043bd6b675fb1ce",
+    "created_date": "2026-08-18T07:33:48.581000",
+    "updated_date": "2026-08-18T08:04:19.975000"
+  },
+  {
+    "duration_minutes": 6,
+    "segment": "power_up",
+    "description": "Learn the final seven letter sounds to complete the full alphabet.",
+    "checkpoints": [],
+    "practice_prompt": null,
+    "title": "The rest of the letters: j, v, w, x, y, z",
+    "category": "Reading Confidence",
+    "content": "## The final letter sounds\n\nThese last six sounds complete the full alphabet. After this, children know all 26 letter sounds and are ready to read independently.\n\nTap each card to hear each sound.\n\n{{LETTER_CARDS:j,jam|v,van|w,wind|x,fox|y,yoghurt|z,buzz}}\n\n### Tips for teaching these sounds\n\n- **q** is not included here because its sound is technically a digraph — **qu** makes a \"kw\" sound together. It will be taught alongside other digraphs in a later module.\n- **x** makes a \"ks\" sound, as at the end of \"fox\".\n- **y** can be a consonant sound (as in \"yes\") or a vowel sound (as in \"my\"). Here we use the consonant sound.\n- Stretch the continuous sounds — \"vvv\", \"www\", \"zzz\".\n- Celebrate! Once children know all these sounds, they have the full toolkit for reading confidence.",
+    "order": 5,
+    "id": "6a83cec8479680db47a9c5a9",
+    "created_date": "2026-08-18T03:17:28.359000",
+    "updated_date": "2026-08-18T07:04:29.313000"
+  },
+  {
+    "coming_soon": false,
+    "duration_minutes": 8,
+    "segment": "storytelling",
+    "description": "Put all your skills together using a worked example to prepare for your first kidsREAD storytelling session.",
+    "checkpoints": [
+      {
+        "prompt": "You're preparing to read Little Red Riding Hood for your first session. How would you use the C.A.P Technique and engagement questions together?",
+        "model_answer": "Start with characterisation: give the Wolf a sly, deep voice and Little Red Riding Hood a bright, cheerful one, using facial expressions to show their emotions. Use animation to vary your tone, pace and volume — slow down when the Wolf appears. Apply the 3Ps: pronounce clearly, pause before the Wolf reveals himself for suspense, and project so everyone hears. For engagement, ask about the cover before reading ('What is she wearing?'), pause during to ask predictive questions ('What's the Wolf planning?'), and after reading discuss the characters' decisions. This brings all the skills together."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old child at a kidsREAD session. It's the volunteer's first session and they're reading Little Red Riding Hood. They use different character voices, pause for suspense, and ask you questions before, during, and after the story. You react to the scary Wolf, you answer the questions, and you get excited at the ending. Stay in character as the child.",
+    "title": "Preparing for Your First Session",
+    "category": "Volunteer Skills",
+    "content": "## Putting It All Together\n\nYou are ready to start your journey as a kidsREAD volunteer! Let's use the example of **Little Red Riding Hood** to see how to prepare for a storytelling session.\n\n## Steps to Prepare\n\n### 1. Understand the Story\n\nRead the story fully beforehand. Know the characters — Little Red Riding Hood, the Wolf, the Grandmother, the Woodcutter. Understand their feelings and actions.\n\n### 2. Apply the C.A.P Technique\n\n- **Characterisation:** Give the Wolf a sly, deep voice. Give Little Red Riding Hood a bright, cheerful voice. Use facial expressions to show the Wolf's cunning and Red's surprise.\n- **Animation:** Vary your tone, pace and volume. Slow down and lower your voice when the Wolf appears. Speed up when the Woodcutter rushes in.\n\n### 3. Apply the 3Ps\n\n- **Pronunciation:** Say each word clearly so children can follow\n- **Pause:** Pause just before the Wolf reveals himself — let the suspense build\n- **Projection:** Make sure your voice reaches the back of the room\n\n{{CHECKPOINT}}\n\n## Engagement Activities\n\n### Before Reading\n\nAsk questions about the cover: \"What is the little girl wearing? Where do you think she's going?\" to spark curiosity.\n\n### During Reading\n\nPause to ask predictive and reflective questions: \"What do you think the Wolf is planning? Should she go into the house?\" to keep children engaged.\n\n### After Reading\n\nDiscuss characters' decisions and story outcomes: \"Why did the Wolf dress up? What would you do if a stranger talked to you?\" to enhance comprehension and reflection.\n\n## Final Tips for Volunteers\n\n- **Practise multiple times** to get comfortable with the story and characters\n- **Use your recordings** to refine your storytelling techniques\n- Your **enthusiasm and expressiveness** are key to captivating your audience\n\nBy following these steps and mastering the art of storytelling with C.A.P., you will ensure your first storytelling session as a kidsREAD volunteer is a success. Enjoy the journey and the joy of bringing stories to life for children!\n\n{{VIDEO:drive:1yYOmB20pPvWUKrxwFwDXbse4zpemNzu0|Preparing Your First Session|Watch this video to see how to prepare for your first kidsREAD session.}}",
+    "order": 6,
+    "id": "6a840adc5043bd6b675fb1cf",
+    "created_date": "2026-08-18T07:33:48.581000",
+    "updated_date": "2026-08-18T08:04:20"
+  },
+  {
+    "duration_minutes": 6,
+    "segment": "power_up",
+    "description": "Power Up skill 2: help children form letters confidently, linking each letter to its sound — building the muscle memory that supports independent writing.",
+    "checkpoints": [
+      {
+        "prompt": "A child in your group writes the letter 'd' by starting with the stick and then adding the circle. The volunteer says nothing and moves on. What would have been the better response?",
+        "model_answer": "Gently correct the child and model the correct formation — starting with the circle first. Letter formation habits established early tend to stick, and incorrect habits can affect writing speed and legibility later. Correct in an encouraging way, not to make the child feel wrong."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old who has just learnt some letter sounds. The volunteer is going to help you form the letters. You hold the pencil in a fist grip and sometimes start letters from the wrong place. You try hard when encouraged and love it when the volunteer makes up a little story about the letter. You get distracted sometimes. Stay in character as the child.",
+    "title": "Letter Formation",
+    "category": "Reading Confidence",
+    "content": "# Letter Formation\n\nIn **Power Up**, forming letters is about more than neat handwriting — it links each letter to its sound and builds the muscle memory children need to write on their own. This module shows you how to support correct pencil grip and help children form letters confidently.\n\nBefore children pick up a pencil, take a moment to make sure they are holding it correctly — good habits formed early make a real difference. The recommended grip is the **tripod grip**: the pencil is held between the thumb and first two fingers, with the hand resting comfortably on the table.\n\n## Tips for Teaching Letter Formation\n\n**Timing matters.** Encourage children to practise writing a letter as soon as they have learnt its sound — linking the written form to the sound they already know reinforces both skills at once and helps the learning stick.\n\n**Short, memorable stories** make each letter feel less abstract. For 'd': \"Here comes a donut beside the door.\" For 'c': \"A caterpillar curls up.\" These little narratives give children a mental picture to hold onto as they write.\n\n**Keep practice varied and playful.** Children can write letters in the air with a finger, trace with their foot, ankle, or head, form letters in sand or with playdough, or use whiteboards and coloured paper to keep things fresh and visually engaging.\n\n*Reflection:* Be creative! What other fun ways can you think of to help children practise forming their letters? The more imaginative, the better!\n\n{{CHECKPOINT}}",
+    "order": 6,
+    "id": "6a82b9aa26fedd9b980cf7ed",
+    "created_date": "2026-08-17T07:35:06.979000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  },
+  {
+    "duration_minutes": 8,
+    "segment": "power_up",
+    "description": "Power Up skill 3: help children blend sounds into words — the moment sounding out turns into real reading and growing confidence.",
+    "checkpoints": [
+      {
+        "prompt": "You are working with a child on blending the word 'sit'. The child says each sound correctly — /s/, /i/, /t/ — but cannot seem to put them together into a word. What would you try first?",
+        "model_answer": "Slow down and model the blending yourself, sweeping your hand down your arm as you run the sounds together and say the word. Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word bypasses the learning, and moving on leaves the gap unaddressed."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old who has already been taught all the letter sounds (so you can say individual sounds) but really struggles to blend them into words. The volunteer is going to help you blend words like 'sit', 'cat', and 'pan'. You try hard but often say the sounds separately instead of joining them — /s/ /i/ /t/ instead of 'sit'. You get a bit frustrated when it's hard, but you love the arm-sweeping and toy-car games. Stay in character as the child.",
+    "title": "Blending",
+    "category": "Reading Confidence",
+    "content": "# Blending\n\nIn **Power Up**, blending is the moment it all comes together — children hear individual sounds run into a real word they've read on their own. It's a key step toward independent reading, and you can start it as soon as children know their first sounds.\n\nBlending is the process of saying individual sounds and running them together smoothly to form a word. It develops with practice — and you do not need to wait until children know all their letter sounds to start. Blending can be introduced right from the beginning, as soon as children start learning their first sounds.\n\n{{VIDEO:C2Mqg_ABP-U|A 3-year-old blending|A young child blending sounds into a word.}}\n\n### Auditory Blending\n\nA great place to start. Rather than asking children to read a word, you say the individual sounds aloud and ask them to identify the word — for example, \"Where is the c-a-t?\" This helps children hear how sounds come together before they attempt to blend independently.\n\n{{VIDEO:zdzR9LrUsks|Auditory blending demonstration|Listen for the word when the sounds are spoken separately.|39|60}}\n\n### Arm Blending\n\nChildren tap each sound onto a different part of their arm — shoulder, elbow, wrist — and then sweep their hand all the way down to \"blend\" the sounds into a complete word. The physical movement makes the abstract process feel tangible and fun.\n\n{{VIDEO:PUbSngVC92Y|Arm blending — Beginning Reader Tip|A reading idea for kindergarten: blending words and sounds on the arm.}}\n\n### Drive-Through Blending\n\nUse a toy car to bring the process to life. Children move the car along as they say each sound, then drive it all the way through to blend the word together. It works brilliantly for keeping younger children engaged and focused.\n\n{{VIDEO:0cHVWMPuBYY|Drive-through blending|Drive-Thru Blending in Kindergarten — practising early decoding skills with a toy car.|0|23}}\n\n### Nonsense Words\n\nOnce children are growing in confidence, test their blending with nonsense words — made-up words like \"zem\", \"bix\", or \"nuf\". Because these can't be guessed from memory, children must rely purely on sounding out skills to decode them. It's a brilliant way to check whether a child has truly grasped blending.\n\n*Reflection:* Be creative! What other fun ways can you think of to help children practise blending? The best ideas often come from knowing your learners well.\n\n{{CHECKPOINT}}",
+    "order": 7,
+    "id": "6a82b9aa26fedd9b980cf7ee",
+    "created_date": "2026-08-17T07:35:06.979000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  },
+  {
+    "duration_minutes": 7,
+    "segment": "power_up",
+    "description": "Power Up skill 4: help children break words into sounds — building the listening skills that make confident, independent spellers.",
+    "checkpoints": [
+      {
+        "prompt": "You ask a child to segment the word 'jump'. He holds up four fingers and says /j/, /u/, /m/, /p/. Is he correct, and how would you respond?",
+        "model_answer": "Yes — he is correct. 'Jump' contains four phonemes: /j/, /u/, /m/, /p/. The final blend /mp/ is made up of two distinct sounds, both counted separately. Praise him and move on to the next word — finger-tapping is a perfectly appropriate technique here."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old who has been taught letter sounds. The volunteer is going to ask you to break words into sounds so you can write them. You can usually hear the first and last sounds, but sometimes miss the middle one. For 'jump' you might hear /j/ and /p/ but forget /u/ and /m/. You enjoy the ball-toss and playdough games and try your best. Stay in character as the child.",
+    "title": "Segmenting",
+    "category": "Reading Confidence",
+    "content": "# Segmenting\n\nIn **Power Up**, segmenting is blending in reverse — and it's what helps children hear every sound in a word so they can write it on their own. It builds the careful listening that confident readers and writers rely on.\n\nSegmenting is essentially blending in reverse. Instead of putting sounds together to form a word, children break a word apart into its individual sounds. The word \"run\", for example, segments into /r/ + /u/ + /n/. Developing this skill helps children become significantly better spellers, because they learn to listen carefully for each sound within a word before writing it down.\n\n### Finger Counting\n\nOne of the simplest and most effective techniques. As you say each sound in a word, hold up one finger at a time — /c/ + /a/ + /t/ uses three fingers. It gives children a clear, visual way to count and track the sounds they hear. For four-sound words, tap through head, shoulders, knees, and toes — one sound per body part.\n\n{{VIDEO:|Arm segmenting — onset and rime|A demonstration of segmenting sounds using arm tapping. (Video coming soon)}}\n\n### Ball Toss Segmenting\n\nChildren toss a ball back and forth for each sound in a word, making the activity feel more like a game than a lesson. The rhythm of the toss naturally encourages children to slow down and isolate each sound carefully.\n\n### Playdough Segmenting\n\nChildren pinch off or shape a piece of playdough for each sound they hear in a word, giving them something physical to represent each segment. It is particularly effective for children who learn best through hands-on activities.\n\n{{VIDEO:|Playdough segmenting|Phonological awareness with playdough — one piece per sound. (Video coming soon)}}\n\nOnce children are comfortable segmenting simple words, gradually introduce longer and more complex words to keep stretching their skills. The more varied and playful the practice, the more naturally segmenting becomes second nature.\n\n*Reflection:* Be creative! What other fun ways can you think of to help children practise segmenting? Think about the children you work with — what kinds of activities do they respond to best?\n\n{{CHECKPOINT}}",
+    "order": 8,
+    "id": "6a82b9aa26fedd9b980cf7ef",
+    "created_date": "2026-08-17T07:35:06.979000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  },
+  {
+    "duration_minutes": 6,
+    "segment": "power_up",
+    "description": "Power Up skill 5: help children recognise common irregular words on sight — so reading stays fluent and confidence keeps building.",
+    "checkpoints": [
+      {
+        "prompt": "A child asks why the word 'the' cannot be sounded out the way she has learnt. How should the volunteer explain this?",
+        "model_answer": "Explain that some words do not follow the usual phonics rules and need to be remembered by sight — these are called tricky words. Reassure her that it is completely normal and that even strong readers have a set of these words they know by heart. Asking her to write it repeatedly without explanation misses the chance to build her understanding."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old who has been taught letter sounds but has NOT been taught the word 'the' yet. The volunteer is going to teach you this tricky word. You do not know this word. You try to sound it out using the letter sounds you know — /t/ /h/ /e/ — and get confused because it doesn't sound right like other words. You respond to games and flashcard activities but you're puzzled. Stay in character as the child.",
+    "title": "Tricky Words",
+    "category": "Reading Confidence",
+    "content": "# Tricky Words\n\nIn **Power Up**, some words just don't follow the sound rules — and that's okay. Helping children recognise these tricky words on sight keeps their reading fluent and their confidence intact when sounding out won't work.\n\nNot every word in English plays by the rules. **Tricky words** are irregular words that cannot be sounded out using the usual letter-sound rules — they simply need to be memorised. Common examples include \"the\", \"said\", \"was\", and \"I\". Because these words appear so frequently in everyday texts, the faster a child can recognise them on sight, the more fluently they will read.\n\nThink of tricky words as the exceptions to the rule. While sounding out gives children a reliable system for decoding most words, tricky words require a different approach — one built on familiarity and repeated exposure rather than sounding out.\n\n## Tips for Teaching Tricky Words\n\n**Introduce them gradually**, weaving them into reading sessions rather than presenting them all at once. A child who encounters a new tricky word in context — within a sentence or story they are already engaged with — is far more likely to remember it than one handed a long list to memorise.\n\n**Flashcard games** are a tried-and-tested favourite, building quick recognition through repeated, low-pressure practice. **Word hunts** — where children search for a target tricky word throughout a book or passage — add excitement and a sense of achievement. The more a child encounters a tricky word in different contexts, the more naturally it sticks.\n\n*Reflection:* Be creative! What other fun ways can you think of to help children learn and remember tricky words? Sometimes the silliest ideas are the most memorable — don't be afraid to experiment!\n\n{{CHECKPOINT}}",
+    "order": 9,
+    "coming_soon": true,
+    "id": "6a82b9aa26fedd9b980cf7f0",
+    "created_date": "2026-08-17T07:35:06.979000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  },
+  {
+    "duration_minutes": 9,
+    "segment": "power_up",
+    "description": "Power Up skill 6: help children read consonant blends and digraphs — the next step toward fluent, independent reading.",
+    "checkpoints": [
+      {
+        "prompt": "A child in your group can blend CVC words confidently but freezes when she sees the word 'frog'. She says 'f... r... o... g' but cannot blend it into a word. What is the most likely reason, and what should you do?",
+        "model_answer": "Her blending skill is intact — the difficulty is the unfamiliar consonant blend /f/ and /r/ at the start. Slow the word down and model how /f/ and /r/ are spoken quickly together before the vowel. Once she hears it modelled a few times, invite her to try."
+      },
+      {
+        "prompt": "You are playing a ball toss segmenting game. One child tosses the ball for every letter in 'ship' rather than every sound — four tosses instead of three. How do you address this?",
+        "model_answer": "Pause the game and gently explain the difference between letters and sounds using 'ship' as an example: /sh/, /i/, /p/ — three sounds, even though there are four letters. Address it clearly but gently; don't remove the child from the game or let the misconception persist."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old who is confident with CVC words but is meeting consonant blends and digraphs for the first time. The volunteer is going to help you read words like 'frog' (with the blend /fr/) and 'ship' (with the digraph /sh/). You can say the individual sounds but struggle to run two consonants together or to recognise that 'sh' makes one sound. You try hard and respond well when the volunteer slows the word down or models it. Stay in character as the child.",
+    "title": "Blends and Digraphs",
+    "category": "Reading Confidence",
+    "content": "# Blends and Digraphs\n\nIn **Power Up**, once children know their single letter sounds, the next step is blends and digraphs — two letters working together to make one sound. Mastering these helps children read more fluently and tackle new words on their own.\n\n## Developing Automaticity\n\nA key obstacle to reading fluency is the absence of **automaticity** — the ability to instantly and accurately recall the sound a letter makes as soon as it is seen. Think of learning to ride a bike: at first every movement takes concentration, but with practice it becomes second nature. Reading works the same way. When a child can recall letter sounds quickly and confidently, they can hold all the sounds in mind long enough to blend them into a word.\n\nRevising letter sounds regularly — with flashcards, whiteboards, and games — is one of the best ways to build automaticity.\n\n## Consonant Blends\n\nOnce children are comfortable blending simple three-letter CVC words, they are ready for **consonant blends** — combinations of two or three consonants where each individual sound is still heard separately. In \"flag\", you can hear both /f/ and /l/ spoken quickly one after the other.\n\n- **Initial blends** appear at the beginning, before the vowel — \"flag\", \"stop\", \"crab\"\n- **Final blends** appear at the end, after the vowel — \"belt\", \"jump\", \"hand\"\n\n**Slow the word down.** When a word is stretched out, each consonant sound becomes easier to hear and isolate. If a four-letter word feels overwhelming, try covering the last two letters and blending just the first two sounds first, then reveal the rest.\n\n**Scaffolding** is powerful here — follow the **\"I do, we do, you do\"** approach: model the blending yourself, then work through a word together, then let the child try one independently.\n\n{{CHECKPOINT}}\n\n## Digraphs\n\nAfter learning single letter sounds, children learn **digraphs** — two letters that make one sound, such as /sh/, /ch/, /th/, and /ng/.\n\n### Tips for Teaching Digraphs\n\n**Flash cards and magnetic letters** introduce digraphs visually. Pair these with listening activities where children identify the digraph sound in spoken words to build phonemic awareness.\n\n**Multisensory practice** makes a real difference — trace letters in the air, write them in sand, form them with playdough, or learn them through songs and chants.\n\n**Games** keep children engaged: digraph hopscotch, digraph FREEZE (children freeze when they hear a word with the focus digraph), or \"Digraph Heads and Toes\" (hands on heads for a beginning digraph, on toes for an ending digraph).\n\n{{CHECKPOINT}}",
+    "order": 10,
+    "coming_soon": true,
+    "id": "6a82b9aa26fedd9b980cf7f1",
+    "created_date": "2026-08-17T07:35:06.979000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  },
+  {
+    "duration_minutes": 10,
+    "segment": "power_up",
+    "description": "Power Up skill 7: help children navigate spelling patterns like the Floss, ck, and Magic E rules — so they read and spell with growing independence.",
+    "checkpoints": [
+      {
+        "prompt": "You are teaching the Floss rule. You ask a child to spell 'puf' and she writes 'puf', saying, 'It ends in /f/ so I just need one f.' How do you respond?",
+        "model_answer": "Ask her the guiding questions: is it a one-syllable word? What is the last sound? Is there a short vowel right before it? Walk her through the reasoning so she arrives at 'puff' herself, rather than simply being told the answer. This builds genuine understanding rather than rote correction."
+      },
+      {
+        "prompt": "A child reads the word 'cape' as 'cap'. What is the most likely reason for this error?",
+        "model_answer": "She has not yet learnt the Magic E rule and is reading the word as a simple CVC word. Use it as a natural teaching moment: show how the silent 'e' at the end changes the vowel sound from short to long, and invite her to try reading the word again."
+      }
+    ],
+    "practice_prompt": "You are a 5-year-old who knows letter sounds and CVC words. The volunteer is going to introduce the Magic E rule and the Floss rule. When you see 'cape' you read it as 'cap' because you don't know the Magic E yet. When asked to spell 'puff' you write 'puf' because you don't know the Floss rule yet. You try hard and respond well when the volunteer asks guiding questions. Stay in character as the child.",
+    "title": "Advanced Sound & Spelling Rules",
+    "category": "Reading Confidence",
+    "content": "# Advanced Sound & Spelling Rules\n\nIn **Power Up**, some words follow patterns that children can learn to recognise — the Floss rule, the ck rule, the Magic E. Knowing these gives children the confidence to read and spell words they've never seen before.\n\n## The \"Floss\" Spelling Rule\n\nThe \"Floss\" rule helps determine when to double the final consonant in short, one-syllable words: **f, l, s, and z** are doubled after a short vowel sound in one-syllable words — for example, cliff, bell, moss, jazz. The name comes from the word \"floss\" itself, which contains the letters f, l, s, and z and demonstrates the doubling pattern.\n\n### Tips for Teaching the Floss Rule\n\nAsk guiding questions:\n- Is this a one-syllable word?\n- What sound do you hear as the last sound? Is it f, l, s, or z?\n- Is there a short vowel sound right before it?\n- If yes, double the consonant!\n\nMake it fun — create a \"floss container\" craft and \"feed\" it words that follow the rule.\n\n## The \"ck\" Spelling Rule\n\nThe \"ck\" rule helps decide when to use \"ck\" or \"k\" in one-syllable words ending with the /k/ sound: **\"ck\" is used only after a short vowel sound** in one-syllable words.\n\n### Tips for Teaching the \"ck\" Rule\n\nAsk guiding questions:\n- Is this a one-syllable word?\n- What sound do you hear as the last sound?\n- Is there a short vowel sound right before the /k/ sound?\n- If yes, the /k/ sound is spelled \"ck\".\n\nMake it fun with visuals like the \"milk truck\", posters and charts, and interactive sorting games.\n\n{{CHECKPOINT}}\n\n## The Magic E\n\nThe Magic E — also known as the Silent E or VCE (Vowel-Consonant-E) rule — is one of those satisfying moments in learning to read. When a silent 'e' appears at the end of a word, it reaches back over the consonant before it and changes the vowel sound from short to long — the vowel \"says its name.\" For example, \"cap\" becomes \"cape\", and \"hop\" becomes \"hope\".\n\n{{VIDEO:c3oA4wfUBak|Nessy Reading Strategy: Magic E|Learn how the Magic E changes the vowel sound from short to long.}}\n\n### Tips for Teaching Magic E\n\nTell a short, memorable story: Magic E is shy — so shy it never makes a sound — but incredibly powerful. It jumps over the consonant and zaps the vowel, giving it the power to say its own name. A **Magic E wand** is a firm favourite for hands-on practice, along with word hunts and bingo games using Magic E word cards.\n\n{{CHECKPOINT}}\n\n## Alternative Spellings\n\nOne of the trickier aspects of English is that the same sound can be spelled several ways. In the sentence \"Tommy went to the beach with his puppy and baby\", there are four /ee/ sounds spelled three different ways (y, ea, y, y). As children progress, they encounter these alternative spellings more. Children do not need to learn them all at once — they are introduced gradually, building on what children already know. Your role is to help children recognise these patterns when they appear and reassure them that it is normal to find this tricky.",
+    "order": 11,
+    "coming_soon": true,
+    "id": "6a82b9aa26fedd9b980cf7f2",
+    "created_date": "2026-08-17T07:35:06.979000",
+    "updated_date": "2026-08-19T03:04:33.162000"
+  }
+]

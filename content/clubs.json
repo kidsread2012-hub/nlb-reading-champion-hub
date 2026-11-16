@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Ang Mo Kio Club",
+    "description": "Ang Mo Kio kidsREAD reading club",
+    "id": "6a82880c82389fbff8334be4",
+    "created_date": "2026-08-17T04:03:24.492000",
+    "updated_date": "2026-08-17T04:03:24.492000"
+  },
+  {
+    "name": "Woodlands Club",
+    "description": "Woodlands kidsREAD reading club",
+    "id": "6a82880c82389fbff8334be3",
+    "created_date": "2026-08-17T04:03:24.492000",
+    "updated_date": "2026-08-17T04:03:24.492000"
+  },
+  {
+    "name": "Tampines Club",
+    "description": "Tampines kidsREAD reading club",
+    "id": "6a82880c82389fbff8334be2",
+    "created_date": "2026-08-17T04:03:24.492000",
+    "updated_date": "2026-08-17T04:03:24.492000"
+  },
+  {
+    "name": "Jurong Club",
+    "description": "Jurong kidsREAD reading club",
+    "id": "6a82880c82389fbff8334be1",
+    "created_date": "2026-08-17T04:03:24.491000",
+    "updated_date": "2026-08-17T04:03:24.491000"
+  },
+  {
+    "name": "Bedok Club",
+    "description": "Bedok kidsREAD reading club",
+    "id": "6a82880c82389fbff8334be0",
+    "created_date": "2026-08-17T04:03:24.491000",
+    "updated_date": "2026-08-17T04:03:24.491000"
+  }
+]

@@ -1,6 +1,6 @@
 // Assessment section definitions used by the client-side AssessmentRunner.
-// The scoring logic itself lives in base44/shared/assessmentConfig.ts (used by
-// the processAssessment backend function) so client and server stay in sync.
+// The scoring logic itself lives in shared/assessmentScoring.js (it keeps its own
+// copy of the section items, so update both files together).
 
 export const ASSESSMENT_SECTIONS = [
   { id: "group1_letters", name: "Group 1 Letters", subtitle: "Letter Sounds", items: ["s", "a", "t", "i", "p", "n"], order: 1 },

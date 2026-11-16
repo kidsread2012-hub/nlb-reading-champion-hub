@@ -3,141 +3,99 @@
 An all-in-one training platform for NLB kidsREAD reading volunteers: self-paced
 learning modules, a student assessment tool, and a personalised AI coach.
 
-Built on [Base44](https://base44.com) (React + Tailwind + Vite). The codebase is
-structured so the app can be exported and deployed on another platform with
-minimal changes — all Base44-specific code is isolated behind a service adapter.
+React + Tailwind + Vite, with two small server routes for the AI features. It
+no longer depends on Base44: all content lives in this repository, and the site
+can be hosted on Vercel or on any host that runs Node.js.
 
 ---
 
-## Directory structure
+## Where things live
+
+| What                              | Where                                   |
+| --------------------------------- | --------------------------------------- |
+| Learning modules (text, quizzes)  | `content/modules.json`                  |
+| Clubs (assessment club picker)    | `content/clubs.json`                    |
+| AI Coach knowledge base           | `content/coach-knowledge.json`          |
+| Letter-sound audio clips          | `public/audio/*.mp3` (mapped in `src/data/letterSounds.js`) |
+| Resource library                  | `src/data/resources.js`                 |
+| Assessment sections               | `src/data/assessmentConfig.js` (display) and `shared/assessmentScoring.js` (scoring) |
+| AI Coach and pop-quiz prompts     | `shared/coachPrompts.js`, `shared/checkpointPrompts.js` |
+| AI server code                    | `server/ai.js`                          |
+| Volunteer progress, chat history  | Stored in each volunteer's browser (`src/services/localProgress.js`) |
+
+To change a module, edit `content/modules.json` and push to GitHub; the host
+rebuilds the site automatically. Modules are shown in `order`; `content` is
+Markdown, and `checkpoints` become the pop quizzes.
+
+---
+
+## How the app is put together
 
 ```
-src/
-  api/
-    base44Client.js        # Base44 SDK instance (used only by the service adapter)
-  data/                    # All programme CONTENT as plain, serialisable files
-    letterSounds.js        #   letter → phoneme + audio clip mapping
-    resources.js           #   resource library (links, videos, placeholders)
-    assessmentConfig.js     #   assessment section definitions (client-side)
-    namePool.js             #   child names for guided-practice scenarios
-    segments.js             #   learning segment visual/metadata config
-  services/                # Data-access & integration layer (the abstraction)
-    index.js                #   public API — pages import from here
-    base44Adapter.js        #   Base44 implementation (the ONLY file using the SDK)
-    localProgress.js        #   device-local progress store (localStorage)
-  lib/                     # Framework utilities (auth, routing, query client)
-  hooks/                   # React hooks (gamification, accessibility)
-  components/              # Reusable UI components
-    ui/                     #   shadcn/ui primitives
-    learning/               #   module reader, checkpoints, letter sounds
-    coach/                  #   coach conversation history
-    resources/              #   resource cards
-  pages/                   # Route-level page components
-
-base44/
-  entities/                # Database entity schemas (JSON)
-  functions/               # Backend functions (HTTP handlers)
-    chatWithCoach/          #   AI coach conversation
-    generateCheckpointOptions/  # pop-quiz option generator
-    ingestCoachKnowledge/  #   admin: ingest a document into the knowledge base
-    processAssessment/      #   score a completed assessment
-  shared/                  # Framework-agnostic logic shared across functions
-    assessmentConfig.ts     #   assessment sections + scoring logic
-    coachPrompts.ts         #   coach system-prompt builder (pure function)
-    checkpointPrompts.ts    #   checkpoint prompt builder (pure function)
-  workflows/               # Automated workflows (JSON)
-  agents/                  # In-app AI agent configs (JSON)
+src/            the website (React)
+  services/     data access: appAdapter.js (content + AI calls), localProgress.js
+content/        programme content as JSON files
+shared/         logic used by both the website and the server (scoring, prompts)
+server/
+  ai.js         AI Coach + pop-quiz options (calls the Claude API)
+  node-handler.js  connects ai.js to Node's HTTP server
+  standalone.js    full Node server: serves the site + /api (for non-Vercel hosts)
+api/            Vercel wrappers around server/ai.js
 ```
 
----
+The website only talks to its own routes:
 
-## Where content lives
+- `POST /api/chat-with-coach` → `{ message, conversation_history, assessment_context, practice_context }` → `{ response }`
+- `POST /api/checkpoint-options` → `{ prompt, model_answer }` → `{ options, explanation }`
 
-| Content                 | Location                          | Notes                                  |
-| ----------------------- | --------------------------------- | -------------------------------------- |
-| Letter sounds & audio   | `src/data/letterSounds.js`        | Audio clips hosted on Base44 storage   |
-| Resource links/videos   | `src/data/resources.js`           | Edit here to add/remove resources      |
-| Assessment sections     | `src/data/assessmentConfig.js`   | Client display; scoring in `shared/`   |
-| Learning modules        | `LearningModule` entity (DB)      | Created/edited as database records     |
-| Coach knowledge base    | `CoachKnowledge` entity (DB)      | Ingested via `ingestCoachKnowledge`    |
-| Volunteer progress      | `src/services/localProgress.js`   | localStorage (prototype, device-local)|
-| Coach conversations     | `src/services/localProgress.js`   | localStorage (prototype, device-local)|
+Assessment scoring runs in the browser; there is no login and no database.
 
 ---
 
-## The service layer (how the app stays portable)
+## Settings (environment variables)
 
-Pages and components **never** import the Base44 SDK directly. They import from
-`@/services`, which re-exports a small, stable surface:
+| Name                | Required | What it does |
+| ------------------- | -------- | ------------ |
+| `ANTHROPIC_API_KEY` | Yes, for AI features | Key from [console.anthropic.com](https://console.anthropic.com). Without it, everything except the AI Coach and pop quizzes still works. |
+| `ANTHROPIC_MODEL`   | No       | Claude model to use. Default `claude-opus-5-5`. |
 
-```js
-import { content, ai, assessment, getModuleCompletions } from '@/services';
-
-const modules = await content.listModules('order', 50);
-const coachReply = await ai.chatWithCoach({ message, conversation_history });
-const result = await assessment.process({ test_type, child_name, answers });
-```
-
-The surface is:
-
-- **`content`** — `listModules`, `listClubs`, `listAssessments`
-- **`ai`** — `chatWithCoach`, `generateCheckpointOptions`
-- **`assessment`** — `process`
-- **`files`** — `upload`, `uploadPrivate`, `signedUrl`
-- **progress** — `getModuleCompletions`, `setModuleStatus`, `getModuleProgressMap`,
-  `getQuizStats`, `setQuizStats`, `getAssessments`, `addAssessment`,
-  `getCoachSessions`, `addCoachSession`, `deleteCoachSession`,
-  `getCoachConversation`, `addCoachMessage`, `clearAllProgress`
-
-### Swapping the backend
-
-`src/services/index.js` re-exports from `./base44Adapter`. To deploy elsewhere:
-
-1. Write a new adapter (e.g. `src/services/customAdapter.js`) implementing the
-   same surface (`content`, `ai`, `assessment`, `files`) against your backend.
-2. Point `src/services/index.js` at it. No page code changes.
-
-The progress store (`localProgress.js`) is similarly swappable — replace the
-re-export in `index.js` with a server-backed store implementing the same
-function signatures.
+Never put the key in the code. Set it in the host's settings, or in a local
+`.env.local` file (copy `.env.example`), which git ignores.
 
 ---
 
-## Backend function portability
+## Running it on your computer
 
-Each backend function's **core logic** lives in `base44/shared/` as a pure
-function with no SDK or HTTP dependencies:
-
-- `shared/coachPrompts.ts` → `buildCoachSystemPrompt()`
-- `shared/checkpointPrompts.ts` → `buildCheckpointPrompt()` + response schema
-- `shared/assessmentConfig.ts` → `calculateAssessmentResults()`
-
-The `entry.ts` in each function folder is a **thin Base44 wrapper** that parses
-the request, calls the shared logic, invokes the LLM/entity via the SDK, and
-returns a `Response`. To run the same logic on another platform (Express,
-Vercel, etc.), write a new thin wrapper that calls the shared module — the
-logic itself moves unchanged.
-
----
-
-## Auth
-
-Authentication runs through `src/lib/AuthContext.jsx`, which uses the Base44
-SDK directly (`base44.auth.me()`, `logout`, `redirectToLogin`). This is the one
-remaining Base44-coupled module. The app currently runs in prototype mode with
-no auth gate; to use a different auth provider, replace `AuthContext` with an
-implementation exposing the same context shape (`user`, `isAuthenticated`,
-`isLoadingAuth`, `isLoadingPublicSettings`, `authError`, `logout`,
-`navigateToLogin`).
-
----
-
-## Running locally
+Needs Node.js 20.11 or newer.
 
 ```bash
 npm install
-npm run dev
+npm run dev        # development, with live reload, on http://localhost:5173
 ```
 
-The app expects Base44 environment variables (`VITE_BASE44_APP_ID`, etc.) to be
-present, injected by the Base44 platform at build time.
+```bash
+npm run preview    # production build served by server/standalone.js on http://localhost:3000
+```
+
+---
+
+## Deploying
+
+### Vercel (recommended)
+
+1. On [vercel.com](https://vercel.com), choose **Add New → Project** and import
+   this GitHub repository. Vercel reads `vercel.json`, so no build settings
+   need changing.
+2. Under **Settings → Environment Variables**, add `ANTHROPIC_API_KEY`.
+3. Deploy. Every push to the connected branch redeploys automatically.
+
+### Any other Node.js host (e.g. RabbitDeploy, Render, Railway, a VPS)
+
+- Build command: `npm install && npm run build`
+- Start command: `npm start` (listens on `$PORT`, default 3000)
+- Environment variable: `ANTHROPIC_API_KEY`
+
+### A static-only host (pages only, no server code)
+
+Upload the `dist/` folder after `npm run build`. Everything works except the
+AI Coach and pop quizzes, which need the `/api` routes running somewhere.
