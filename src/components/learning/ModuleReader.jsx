@@ -182,8 +182,8 @@ export default function ModuleReader({
   const { stats, recordAnswer, awardBadge } = useGamification();
   const checkpoints = useMemo(() => module.checkpoints || [], [module.checkpoints]);
   const hasLetterCards = !!module.content?.includes('{{LETTER_CARDS');
-  const isIntro = checkpoints.length === 0 && !module.practice_prompt && !hasLetterCards;
-  const isReference = checkpoints.length === 0 && !module.practice_prompt && hasLetterCards;
+  const isIntro = checkpoints.length === 0 && !module.practice && !hasLetterCards;
+  const isReference = checkpoints.length === 0 && !module.practice && hasLetterCards;
   const [saved, setSaved] = useState(() => loadProgress(module.id));
   const completedRef = useRef(false);
 
@@ -258,7 +258,7 @@ export default function ModuleReader({
         practiceContext: {
           mode: 'guided_roleplay',
           title: module.title,
-          scenario_prompt: module.practice_prompt,
+          exercise: module.practice,
           module_id: module.id,
           segment: module.segment,
         },
@@ -460,14 +460,25 @@ export default function ModuleReader({
                     )}
                   </div>
                   <p className="text-sm text-muted-foreground mt-0.5">
-                    Build confidence by practising this scenario — the AI will describe how a child
-                    might respond, so you can rehearse your approach before your real session.
+                    Rehearse this exercise step by step. The AI Coach describes how the children
+                    respond and gives you feedback on each step.
                   </p>
                 </div>
               </div>
+              {module.practice && (
+                <div className="mb-4 rounded-xl bg-card border border-border/60 p-4 text-sm">
+                  <p className="font-semibold text-foreground">Exercise: {module.practice.goal}</p>
+                  <p className="text-muted-foreground mt-1.5 leading-relaxed">{module.practice.setting}</p>
+                  <ol className="mt-3 space-y-1.5 list-decimal pl-5 text-foreground leading-relaxed">
+                    {module.practice.steps.map((step, i) => (
+                      <li key={i}>{step}</li>
+                    ))}
+                  </ol>
+                </div>
+              )}
               <Button size="lg" className="w-full h-11" onClick={handlePractice}>
                 <Sparkles className="w-4 h-4 mr-2" />
-                {saved.practiceLaunched ? 'Practise again' : 'Practise this scenario'}
+                {saved.practiceLaunched ? 'Practise again' : 'Start this exercise'}
               </Button>
             </div>
 

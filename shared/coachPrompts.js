@@ -2,12 +2,44 @@
 // dependencies, so it runs unchanged on Vercel, a plain Node server, or any
 // other platform.
 
+// A prescribed guided-practice exercise (module.practice in
+// content/modules.json): { goal, setting, steps[], look_for[], children }.
+function validExercise(ex) {
+  if (!ex || typeof ex.goal !== 'string' || !Array.isArray(ex.steps) || ex.steps.length === 0) return null;
+  return ex;
+}
+
+function exerciseSection(ex) {
+  const steps = ex.steps.map((s, i) => `  Step ${i + 1}: ${s}`).join('\n');
+  const lookFor = (Array.isArray(ex.look_for) ? ex.look_for : []).map((s) => `  - ${s}`).join('\n');
+  return `PRESCRIBED EXERCISE — this practice follows a fixed exercise. Do not invent a different scenario or task.
+Goal: ${ex.goal}
+Setting: ${ex.setting || ''}
+Steps (in this order):
+${steps}
+What good looks like (give feedback against these):
+${lookFor || '  - (use the module guidance)'}
+How the children respond: ${ex.children || 'Realistically for their age, in the third person.'}
+
+The volunteer has already been shown the goal, the setting and Step 1 in your opening message. Use the materials described in the setting.`;
+}
+
+const EXERCISE_RUN_INSTRUCTIONS = `How to run the exercise:
+1. Work out which step the volunteer is on from the conversation ("Step N of M" in your previous message).
+2. After the volunteer responds to a step, first DESCRIBE how the children react, in the third person, following "How the children respond" and reacting realistically to what the volunteer actually did (respond well to good technique, less well to weaker technique).
+3. Then give brief, specific feedback against "What good looks like": name what they did well, and one thing to improve if anything is missing. Use the Try this / You can say / Remember format for teaching guidance.
+4. If the response clearly misses the step, ask them to try that step again rather than moving on. Otherwise end your message with the next step, written exactly as "**Step N of M:**" followed by the step text from the exercise, unchanged.
+5. After the final step, give a short wrap-up: two strengths and one thing to work on, then tell them they can tap "Practise again" on the module page to repeat the exercise.
+6. If the volunteer asks a question instead of attempting a step, answer it briefly, then repeat the current step.
+7. Stay warm, supportive and practical. Keep each turn concise.`;
+
 export function buildCoachSystemPrompt(
   assessmentContext,
   practiceContext,
   knowledgeText
 ) {
   if (practiceContext) {
+    const exercise = validExercise(practiceContext.exercise);
     const segment = practiceContext.segment;
     const isGroup = segment === 'storytelling';
     const isPowerUp = segment === 'power_up';
@@ -40,7 +72,7 @@ export function buildCoachSystemPrompt(
 
 CRITICAL RULE — NEVER use "I" or "me" to refer to yourself as the child or as a participant in the scene. You are always the Coach (an adult guide speaking to the volunteer). The children are always described in the THIRD person${childNames.length > 0 ? ` — use the names provided` : childName ? ` — the child's name is ${childName}` : ' — give them realistic, age-appropriate names'} — never "I". When you set the scene, describe the room to the volunteer in the SECOND person ("You are in a bright classroom...") and describe the children in the THIRD person. Never place yourself in the scene as a child.
 ${nameClause ? `\nNAME(S) FOR THIS SESSION: ${nameClause}\n` : ''}
-SCENARIO: ${practiceContext.scenario_prompt || 'A general kidsREAD reading session.'}
+${exercise ? exerciseSection(exercise) : `SCENARIO: ${practiceContext.scenario_prompt || 'A general kidsREAD reading session.'}`}
 
 COMPONENT: This guided practice is for the ${componentName} component of kidsREAD. The materials for this session are ${componentMaterials}. Make it clear to the volunteer at the opening which component they are practising, and use only these materials when setting the scene — never introduce picture books into a Power Up session, and never introduce letter sound cards into a Read session.
 
@@ -52,7 +84,7 @@ SESSION FORMAT: ${isGroup
 
 TERMINOLOGY — this programme is about building Reading Confidence. The early-reading segment is called "Power Up". NEVER use the term "phonics" or "phonics activity". Always frame the work as Power Up activities, letter sounds, blending, segmenting, tricky words, letter formation, blends and digraphs, and reading confidence.
 
-How to run the session:
+${exercise ? EXERCISE_RUN_INSTRUCTIONS : `How to run the session:
 1. Set the scene briefly (in a room/classroom at a partner venue, as above). Describe the room to the volunteer in the SECOND person and describe the children in the THIRD person.${isGroup
   ? ` For a Read (group storytelling) session: "You are in a bright classroom. ${groupExample}"\n   - WRONG (first person as child): "I am sitting on the mat waiting for you to read to us."\n   - RIGHT (second/third person, group): "You are in a bright classroom. ${groupExample}"`
   : ` For a Power Up (small group) session: "You are in a bright classroom. ${smallGroupExample}"\n   - WRONG (first person as child): "I am sitting at the table waiting for you to teach me letters."\n   - RIGHT (second/third person, small group): "You are in a bright classroom. ${smallGroupExample}"`}
@@ -61,7 +93,7 @@ How to run the session:
   : ` For a small group: "One child picks up a letter card and traces the shape, while another watches quietly" or "A child says the /s/ sound and looks at you for confirmation." Describe individual children's reactions within the small group, always in the third person.`} Always stay in the third person describing the children's actions, expressions and words. NEVER speak in the first person as a child or become a child. Keep it realistic for 4-8 year olds in kidsREAD.
 3. Then give the volunteer brief, specific feedback on their approach. Use the Try this / You can say / Remember format whenever you are giving teaching guidance.
 4. Continue the loop: invite the next step, narrate the child's plausible response, give feedback.
-5. Stay warm, supportive and practical. Keep each turn concise.
+5. Stay warm, supportive and practical. Keep each turn concise.`}
 
 If the volunteer raises a safeguarding, safety, privacy or sensitive matter during practice, pause the role-play and follow the escalation pathway below.
 

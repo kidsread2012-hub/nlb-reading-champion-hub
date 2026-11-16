@@ -1,10 +1,38 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
+import ReactMarkdown from 'react-markdown';
 import { Button } from '@/components/ui/button';
 import { Send, Loader2, Sparkles, ShieldAlert, GraduationCap, MessageCircle, ArrowLeft, History } from 'lucide-react';
 import { pickName, pickNames } from '@/data/namePool';
 import ConversationHistory from '@/components/coach/ConversationHistory';
 import { ai, addCoachSession, addCoachMessage, getCoachConversation } from '@/services';
+
+function listNames(names) {
+  if (names.length <= 1) return names.join('');
+  return `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+}
+
+/** The fixed first message of a prescribed guided-practice exercise. */
+function exerciseOpening(ctx) {
+  const ex = ctx.exercise;
+  let who = '';
+  if (ctx.child_names?.length) {
+    who =
+      ctx.segment === 'storytelling'
+        ? ` Among the group are ${listNames(ctx.child_names)}.`
+        : ` The children are ${listNames(ctx.child_names)}.`;
+  } else if (ctx.child_name) {
+    who = ` The child's name is ${ctx.child_name}.`;
+  }
+  return [
+    `**Today's exercise:** ${ex.goal}`,
+    `${ex.setting}${who}`,
+    `We'll go through ${ex.steps.length} steps. After each one I'll describe how ${
+      ctx.child_name ? `${ctx.child_name} responds` : 'the children respond'
+    } and give you feedback.`,
+    `**Step 1 of ${ex.steps.length}:** ${ex.steps[0]}`,
+  ].join('\n\n');
+}
 
 export default function CoachChat() {
   const location = useLocation();
@@ -74,9 +102,10 @@ export default function CoachChat() {
   const startGuidedPractice = (rawCtx) => {
     // Pick a fresh name (or names for group scenarios), avoiding the last-used.
     const isGroup = rawCtx.segment === 'storytelling';
+    const childCount = isGroup ? 3 : rawCtx.exercise?.child_count || 1;
     const enrichedCtx = { ...rawCtx };
-    if (isGroup) {
-      const names = pickNames(3, lastNameRef.current);
+    if (childCount > 1) {
+      const names = pickNames(childCount, lastNameRef.current);
       enrichedCtx.child_names = names;
       lastNameRef.current = names[0];
     } else {
@@ -86,6 +115,21 @@ export default function CoachChat() {
     }
     setPracticeContext(enrichedCtx);
     setMode('guided_roleplay');
+    if (!bootstrappedRef.current && enrichedCtx.exercise) {
+      // Prescribed exercise: the opening is fixed, so every volunteer starts
+      // the same way (and it works even if the AI is unavailable).
+      bootstrappedRef.current = true;
+      const assistantMessage = { role: 'assistant', content: exerciseOpening(enrichedCtx) };
+      const s = addCoachSession({
+        title: enrichedCtx.title || 'Guided practice',
+        type: 'guided_practice',
+        context: enrichedCtx,
+      });
+      setSessionId(s.id);
+      addCoachMessage(s.id, assistantMessage);
+      setMessages([assistantMessage]);
+      return;
+    }
     if (!bootstrappedRef.current) {
       bootstrappedRef.current = true;
       setLoading(true);
@@ -303,7 +347,13 @@ export default function CoachChat() {
                       : 'bg-card border border-border rounded-bl-md'
                   }`}
                 >
-                  <p className="text-base whitespace-pre-wrap leading-relaxed">{msg.content}</p>
+                  {msg.role === 'user' ? (
+                    <p className="text-base whitespace-pre-wrap leading-relaxed">{msg.content}</p>
+                  ) : (
+                    <div className="text-base leading-relaxed space-y-3 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-5 [&_ol]:pl-5 [&_li]:mt-1 [&_strong]:font-semibold">
+                      <ReactMarkdown>{msg.content}</ReactMarkdown>
+                    </div>
+                  )}
                 </div>
               </div>
             ))}
