@@ -85,7 +85,7 @@ export function ResourceLinkCard({ item }) {
             </span>
           </div>
           {item.description && (
-            <p className="text-xs text-muted-foreground/80 mt-0.5 line-clamp-2">{item.description}</p>
+            <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2">{item.description}</p>
           )}
         </div>
       </div>
