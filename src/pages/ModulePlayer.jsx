@@ -252,7 +252,7 @@ function Player({ module, screen }) {
         </h1>
         <ProgressBar value={done.length} max={module.screens.length} label="Screens completed" />
       </div>
-      <div className="grid lg:grid-cols-[15rem_minmax(0,1fr)] gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-6 items-start">
         <nav aria-label="Screens in this module" className={`${CARD} hidden lg:block p-3 sticky top-6`}>
           <Outline module={module} screen={screen} done={done} />
         </nav>
@@ -264,7 +264,7 @@ function Player({ module, screen }) {
             <Outline module={module} screen={screen} done={done} />
           </nav>
         </details>
-        <article className={`${CARD} p-5 md:p-8`}>
+        <article className={`${CARD} p-4 sm:p-5 md:p-8`}>
           <h2 ref={heading} tabIndex={-1} className="text-2xl mb-4 focus-visible:outline-none">
             {screen.title}
           </h2>
@@ -274,7 +274,7 @@ function Player({ module, screen }) {
             </div>
           )}
           <Screen module={module} screen={screen} />
-          <div className="flex justify-between gap-3 mt-10 pt-6 border-t border-border">
+          <div className="flex flex-wrap justify-between gap-3 mt-10 pt-6 border-t border-border">
             {previous ? (
               <Button asChild variant="outline" className="h-11 px-5">
                 <Link to={`/learning/${module.id}/${previous.id}`}>

@@ -19,7 +19,7 @@ function MagicPair({ pair: { base, withE, vowel } }) {
   const [hasE, setHasE] = useState(false);
   const word = hasE ? withE : base;
   const vowelAt = base.lastIndexOf(vowel);
-  const tile = 'w-14 sm:w-16 py-3 rounded-xl border-2 font-literacy text-4xl font-bold';
+  const tile = 'w-12 sm:w-16 py-3 rounded-xl border-2 font-literacy text-4xl font-bold';
 
   return (
     <div className="text-center">
