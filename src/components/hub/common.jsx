@@ -89,9 +89,9 @@ export function Feedback({ correct, title, children }) {
 export function Stepper({ index, count, onChange, noun = 'word' }) {
   if (count < 2) return null;
   const btn =
-    'min-h-11 px-4 rounded-lg border border-input text-sm font-medium hover:bg-accent disabled:opacity-40 disabled:hover:bg-transparent';
+    'min-h-11 px-2 sm:px-4 rounded-lg border border-input text-sm font-medium hover:bg-accent disabled:opacity-40 disabled:hover:bg-transparent';
   return (
-    <div className="flex items-center justify-between gap-3 pt-5 mt-6 border-t border-border">
+    <div className="flex items-center justify-between gap-2 pt-5 mt-6 border-t border-border">
       <button type="button" className={btn} disabled={index === 0} onClick={() => onChange(index - 1)}>
         Previous {noun}
       </button>
