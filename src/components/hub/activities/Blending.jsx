@@ -21,7 +21,7 @@ function Tile({ grapheme, active }) {
       }`}
     >
       <span className="block font-literacy text-4xl sm:text-5xl font-bold leading-tight text-foreground">{grapheme}</span>
-      <span className="block text-xs text-muted-foreground mt-1">{note}</span>
+      <span className="block text-xs text-muted-foreground mt-3">{note}</span>
     </button>
   );
 }

@@ -38,6 +38,6 @@ export const SEGMENTS = [
     accentHex: '#DC2626',
     leftEdge: 'border-l-4 border-l-red-600',
     iconChipBg: 'bg-red-100 dark:bg-red-950',
-    iconChipColor: 'text-red-600 dark:text-red-400',
+    iconChipColor: 'text-red-700 dark:text-red-400',
   },
 ];
