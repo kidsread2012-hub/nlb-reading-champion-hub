@@ -1,14 +1,20 @@
 import React from 'react';
 import { useHub } from '../HubProvider';
 import { PlaceholderNote } from '../common';
-import Flashcards from './Flashcards';
 import Blending from './Blending';
-import SoundCount from './SoundCount';
+import BuildWord from './BuildWord';
+import Checklist from './Checklist';
+import Flashcards from './Flashcards';
+import FlipCards from './FlipCards';
+import Highlight from './Highlight';
+import ListenPick from './ListenPick';
 import MagicE from './MagicE';
-import WordSort from './WordSort';
+import Match from './Match';
 import Question from './Question';
+import SoundCount from './SoundCount';
+import WordSort from './WordSort';
 
-function Scenario({ activity }) {
+function Questions({ activity }) {
   const { questions } = useHub();
   return (
     <div className="space-y-8">
@@ -20,12 +26,18 @@ function Scenario({ activity }) {
 }
 
 const TYPES = {
-  flashcards: Flashcards,
   blending: Blending,
-  'sound-count': SoundCount,
+  'build-word': BuildWord,
+  checklist: Checklist,
+  flashcards: Flashcards,
+  'flip-cards': FlipCards,
+  highlight: Highlight,
+  'listen-pick': ListenPick,
   'magic-e': MagicE,
+  match: Match,
+  questions: Questions,
+  'sound-count': SoundCount,
   'word-sort': WordSort,
-  scenario: Scenario,
 };
 
 export default function Activity({ id }) {
@@ -35,13 +47,8 @@ export default function Activity({ id }) {
   if (!Component) return <PlaceholderNote>This activity has not been added yet</PlaceholderNote>;
   return (
     <section>
-      <h3 className="text-lg mb-2">{activity.title}</h3>
-      {activity.sample && activity.type !== 'scenario' && (
-        <PlaceholderNote>Sample activity until the approved content is added</PlaceholderNote>
-      )}
-      <div className="mt-6">
-        <Component activity={activity} />
-      </div>
+      <h3 className="text-lg mb-4">{activity.title}</h3>
+      <Component activity={activity} />
     </section>
   );
 }

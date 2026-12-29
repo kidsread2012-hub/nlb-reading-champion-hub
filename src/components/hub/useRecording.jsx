@@ -4,14 +4,13 @@ import { onPlayingChange, playAudio, stopAll } from '@/lib/letterAudioManager';
 import { useHub } from './HubProvider';
 
 /**
- * Plays an approved recording from audio.json. kind is 'sounds' or 'words'.
+ * Plays an approved recording from audio.json.
  * Without a recording `available` is false and nothing plays: pronunciation is
  * never generated.
  */
-export function useRecording(kind, id) {
+export function useRecording(id) {
   const { audio } = useHub();
-  const url = audio[kind][id];
-  const key = `${kind}:${id}`;
+  const url = audio[id];
   const [playing, setPlaying] = useState(false);
   const [played, setPlayed] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -20,21 +19,21 @@ export function useRecording(kind, id) {
     setPlayed(false);
     setFailed(false);
     setPlaying(false);
-    return onPlayingChange((active) => setPlaying(active === key));
-  }, [key]);
+    return onPlayingChange((active) => setPlaying(active === id));
+  }, [id]);
 
   const toggle = () => {
     if (playing) return stopAll();
     setFailed(false);
     setPlayed(true);
-    playAudio(url, key, () => setFailed(true));
+    playAudio(url, id, () => setFailed(true));
   };
 
   return { available: Boolean(url), playing, played, failed, toggle };
 }
 
-export function RecordingButton({ kind, id, label }) {
-  const rec = useRecording(kind, id);
+export function RecordingButton({ id, label }) {
+  const rec = useRecording(id);
   if (!rec.available) {
     return (
       <span className="inline-flex items-center gap-1.5 text-sm text-muted-foreground">

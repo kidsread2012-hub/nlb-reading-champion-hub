@@ -6,16 +6,18 @@ import { useRecording, RecordingButton } from '../useRecording';
 import { Stepper } from '../common';
 
 const STEP_MS = 700;
+const SILENT = 'silent';
 
-function Tile({ grapheme, active }) {
-  const rec = useRecording('sounds', grapheme);
-  const note = rec.failed ? 'Could not play' : rec.available ? 'Hear it' : 'To come';
+function Tile({ grapheme, recordingId, active }) {
+  const rec = useRecording(recordingId);
+  const silent = recordingId === SILENT;
+  const note = silent ? 'Silent' : rec.failed ? 'Could not play' : rec.available ? 'Hear it' : 'To come';
   return (
     <button
       type="button"
       onClick={rec.toggle}
       disabled={!rec.available}
-      aria-label={`${grapheme}: ${rec.available ? 'play sound' : 'recording to come'}`}
+      aria-label={`${grapheme}: ${silent ? 'silent' : rec.available ? 'play sound' : 'recording to come'}`}
       className={`flex-1 min-w-0 max-w-24 px-1 py-4 rounded-xl border-2 text-center transition-colors duration-300 ${
         active || rec.playing ? 'border-primary bg-accent' : 'border-border bg-card enabled:hover:border-primary'
       }`}
@@ -38,7 +40,7 @@ export default function Blending({ activity }) {
 }
 
 function BlendWord({ item }) {
-  const { word, pattern, graphemes } = item;
+  const { word, pattern, graphemes, soundIds, recordingId } = item;
   const [step, setStep] = useState(-1); // -1 separate; 0…n-1 sweeping; n blended
   const blended = step >= graphemes.length;
   const sweeping = step >= 0 && !blended;
@@ -62,7 +64,7 @@ function BlendWord({ item }) {
         className={`flex justify-center mt-6 transition-[gap] duration-700 motion-reduce:transition-none ${step >= 0 ? 'gap-0' : 'gap-2 sm:gap-4'}`}
       >
         {graphemes.map((g, i) => (
-          <Tile key={i} grapheme={g} active={step >= i} />
+          <Tile key={i} grapheme={g} recordingId={soundIds[i]} active={step >= i} />
         ))}
       </div>
       <div className="h-2 max-w-xs mx-auto mt-5 rounded-full bg-muted overflow-hidden" aria-hidden="true">
@@ -83,7 +85,7 @@ function BlendWord({ item }) {
           {blended ? <RotateCcw aria-hidden="true" /> : <MoveRight aria-hidden="true" />}
           {blended ? 'Blend again' : 'Blend the sounds'}
         </Button>
-        {blended && <RecordingButton kind="words" id={word} label={word} />}
+        {blended && <RecordingButton id={recordingId} label={word} />}
       </div>
     </div>
   );

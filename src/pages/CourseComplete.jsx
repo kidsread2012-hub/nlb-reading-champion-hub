@@ -11,17 +11,16 @@ const NEXT = [
 ];
 
 export default function CourseComplete() {
-  const { modules, progress } = useHub();
+  const { course, modules, progress } = useHub();
   if (!isCourseComplete(modules, progress)) return <Navigate to="/learning" replace />;
   return (
     <div className={PAGE}>
       <section className="rounded-3xl border border-border bg-accent text-accent-foreground p-8 md:p-12 text-center">
         <PartyPopper className="w-12 h-12 mx-auto" aria-hidden="true" />
-        <h1 className="text-3xl md:text-4xl font-bold mt-4">Congratulations!</h1>
-        <p className="mt-4 max-w-xl mx-auto md:text-lg">
-          You have completed the kidsREAD Volunteer Learning Hub modules. Thank you for the time you have put into helping
-          children grow as readers.
-        </p>
+        <h1 className="text-2xl md:text-4xl font-bold mt-4 text-balance">{course.completion.title}</h1>
+        {course.completion.body.map((text) => (
+          <p key={text} className="mt-4 max-w-2xl mx-auto md:text-lg">{text}</p>
+        ))}
       </section>
       <h2 className="text-xl mt-10 mb-4">Before your in-person workshop</h2>
       <ul className="grid sm:grid-cols-2 gap-4">

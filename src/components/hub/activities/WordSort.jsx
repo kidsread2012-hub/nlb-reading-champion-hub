@@ -3,6 +3,7 @@ import { DragDropContext, Draggable, Droppable, useMouseSensor, useTouchSensor }
 import { Check, RotateCcw, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Feedback } from '../common';
+import { shuffle } from './shuffle';
 
 const BANK = 'bank';
 
@@ -12,7 +13,7 @@ const BANK = 'bank';
  */
 export default function WordSort({ activity, onSolved }) {
   const { categories, words, instruction } = activity;
-  const start = () => ({ [BANK]: words.map((w) => w.word), ...Object.fromEntries(categories.map((c) => [c.id, []])) });
+  const start = () => ({ [BANK]: shuffle(words.map((w) => w.word)), ...Object.fromEntries(categories.map((c) => [c.id, []])) });
   const [places, setPlaces] = useState(start);
   const [selected, setSelected] = useState(null);
   const [checked, setChecked] = useState(false);
@@ -101,10 +102,10 @@ export default function WordSort({ activity, onSolved }) {
       <p className="text-sm text-muted-foreground mt-1 mb-4">Drag each word, or select a word and then choose where to place it.</p>
       <h4 className="font-semibold mb-2">Words to sort</h4>
       {zone(BANK, 'Words to sort')}
-      <div className="grid sm:grid-cols-3 gap-4 mt-5">
+      <div className={`grid gap-4 mt-5 ${categories.length % 3 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`}>
         {categories.map((c) => (
           <div key={c.id}>
-            <h4 className="font-literacy text-2xl font-bold mb-2">{c.label}</h4>
+            <h4 className={`font-literacy font-bold mb-2 ${c.label.length > 4 ? 'text-lg' : 'text-2xl'}`}>{c.label}</h4>
             {zone(c.id, `Words with ${c.label}`)}
             <button
               type="button"

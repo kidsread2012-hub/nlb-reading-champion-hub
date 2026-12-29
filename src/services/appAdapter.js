@@ -1,14 +1,13 @@
 // Service adapter for the standalone (non-Base44) version of the app.
 //
-// - Content (learning modules, clubs) is read from JSON files in /content,
+// - The club list is read from /content (the Learning Hub loads its own content),
 //   bundled into the site at build time. Edit those files to change content.
-// - AI features call this site's own /api routes (see server/ai.js).
+// - The Coach finds stored answers in the browser (see src/lib/coach.js).
 // - Assessment scoring runs in the browser (shared/assessmentScoring.js).
 //
-// Results of the AI and assessment calls are wrapped as { data } to match the
+// Results of the assessment calls are wrapped as { data } to match the
 // shape the pages already expect.
 
-import modules from '../../content/modules.json';
 import clubs from '../../content/clubs.json';
 import { calculateAssessmentResults } from '../../shared/assessmentScoring.js';
 import { getAssessments } from './localProgress';
@@ -31,31 +30,9 @@ function sortAndLimit(records, sort, limit) {
   return list;
 }
 
-async function postJson(path, payload) {
-  const res = await fetch(path, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload ?? {}),
-  });
-  let body = null;
-  try {
-    body = await res.json();
-  } catch {
-    // non-JSON error page
-  }
-  if (!res.ok) {
-    const err = new Error(body?.error || `Request failed (${res.status})`);
-    err.status = res.status;
-    throw err;
-  }
-  return { data: body };
-}
-
 // --- Content ---
 
 export const content = {
-  /** List learning modules, optionally sorted + limited. */
-  listModules: async (sort, limit) => sortAndLimit(modules, sort, limit),
   /** List all clubs (used by the assessment club selector). */
   listClubs: async () => sortAndLimit(clubs),
   /** Assessments saved on this device (used by the Insights view). */
@@ -63,15 +40,6 @@ export const content = {
     const withDates = getAssessments().map((a) => ({ created_date: a.assessment_date, ...a }));
     return sortAndLimit(withDates, sort, limit);
   },
-};
-
-// --- AI ---
-
-export const ai = {
-  /** Send a message to the AI Coach and receive { data: { response } }. */
-  chatWithCoach: (payload) => postJson('/api/chat-with-coach', payload),
-  /** Generate multiple-choice options for a module checkpoint pop quiz. */
-  generateCheckpointOptions: (payload) => postJson('/api/checkpoint-options', payload),
 };
 
 // --- Assessment processing ---

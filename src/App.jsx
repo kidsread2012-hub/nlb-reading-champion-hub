@@ -14,7 +14,8 @@ import CourseComplete from '@/pages/CourseComplete';
 import SoundLibrary from '@/pages/SoundLibrary';
 import VideoLibrary from '@/pages/VideoLibrary';
 import MyProgress from '@/pages/MyProgress';
-import EarlierModules from '@/pages/EarlierModules';
+import Scenarios from '@/pages/Scenarios';
+import SoundDetail from '@/pages/SoundDetail';
 import Resources from '@/pages/Resources';
 import Assessment from '@/pages/Assessment';
 import Coach from '@/pages/Coach';
@@ -42,13 +43,14 @@ const AuthenticatedApp = () => {
           <Route path="/learning/complete" element={<CourseComplete />} />
           <Route path="/learning/:moduleId/:screenId?" element={<ModulePlayer />} />
           <Route path="/sounds" element={<SoundLibrary />} />
+          <Route path="/sounds/:entryId" element={<SoundDetail />} />
+          <Route path="/scenarios" element={<Scenarios />} />
+          <Route path="/coach" element={<Coach />} />
           <Route path="/videos" element={<VideoLibrary />} />
           <Route path="/progress" element={<MyProgress />} />
         </Route>
-        <Route path="/earlier-modules" element={<EarlierModules />} />
         <Route path="/resources" element={<Resources />} />
         <Route path="/assessment" element={<Assessment />} />
-        <Route path="/coach" element={<Coach />} />
       </Route>
       <Route path="*" element={<PageNotFound />} />
     </Routes>

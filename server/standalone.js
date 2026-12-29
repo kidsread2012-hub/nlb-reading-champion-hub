@@ -2,16 +2,15 @@
 // serverless functions (e.g. RabbitDeploy, Render, Railway, a VPS, Docker).
 //
 //   npm run build   # produces dist/
-//   npm start       # serves dist/ and the /api routes on $PORT (default 3000)
+//   npm start       # serves dist/ on $PORT (default 3000)
 //
-// Vercel does not use this file; it uses the api/ folder instead.
+// Vercel does not use this file.
 
 import http from 'node:http';
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { handleApiRequest } from './node-handler.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 const port = Number(process.env.PORT) || 3000;
@@ -53,8 +52,6 @@ async function fileFor(urlPath) {
 
 const server = http.createServer(async (req, res) => {
   try {
-    if (await handleApiRequest(req, res)) return;
-
     const urlPath = (req.url || '/').split('?')[0];
     // Real files are served as-is; every other path gets index.html so the
     // React router can show the right page (e.g. /learning, /coach).
@@ -79,7 +76,4 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(port, () => {
   console.log(`NLB Reading Champion Hub running on http://localhost:${port}`);
-  if (!process.env.ANTHROPIC_API_KEY) {
-    console.warn('ANTHROPIC_API_KEY is not set: the AI Coach and pop quizzes will not work.');
-  }
 });

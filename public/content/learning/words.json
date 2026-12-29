@@ -1,0 +1,2496 @@
+{
+  "words": [
+    {
+      "id": "word-am",
+      "text": "am",
+      "recordingId": "word-am",
+      "graphemes": [
+        "a",
+        "m"
+      ],
+      "soundIds": [
+        "sound-a",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-an",
+      "text": "an",
+      "recordingId": "word-an",
+      "graphemes": [
+        "a",
+        "n"
+      ],
+      "soundIds": [
+        "sound-a",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-ant",
+      "text": "ant",
+      "recordingId": "word-ant"
+    },
+    {
+      "id": "word-at",
+      "text": "at",
+      "recordingId": "word-at",
+      "graphemes": [
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-back",
+      "text": "back",
+      "recordingId": "word-back",
+      "graphemes": [
+        "b",
+        "a",
+        "ck"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-a",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-bat",
+      "text": "bat",
+      "recordingId": "word-bat",
+      "graphemes": [
+        "b",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-bath",
+      "text": "bath",
+      "recordingId": "word-bath",
+      "graphemes": [
+        "b",
+        "a",
+        "th"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-ar",
+        "sound-th-unvoiced"
+      ]
+    },
+    {
+      "id": "word-bell",
+      "text": "bell",
+      "recordingId": "word-bell",
+      "graphemes": [
+        "b",
+        "e",
+        "ll"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-e",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-belt",
+      "text": "belt",
+      "recordingId": "word-belt",
+      "graphemes": [
+        "b",
+        "e",
+        "l",
+        "t"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-e",
+        "sound-l",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-bird",
+      "text": "bird",
+      "recordingId": "word-bird",
+      "graphemes": [
+        "b",
+        "ir",
+        "d"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-er",
+        "sound-d"
+      ]
+    },
+    {
+      "id": "word-black",
+      "text": "black",
+      "recordingId": "word-black",
+      "graphemes": [
+        "b",
+        "l",
+        "a",
+        "ck"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-l",
+        "sound-a",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-blue",
+      "text": "blue",
+      "recordingId": "word-blue",
+      "graphemes": [
+        "b",
+        "l",
+        "ue"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-l",
+        "sound-ue"
+      ]
+    },
+    {
+      "id": "word-boat",
+      "text": "boat",
+      "recordingId": "word-boat",
+      "graphemes": [
+        "b",
+        "oa",
+        "t"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-oa",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-boil",
+      "text": "boil",
+      "recordingId": "word-boil",
+      "graphemes": [
+        "b",
+        "oi",
+        "l"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-oi",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-book",
+      "text": "book",
+      "recordingId": "word-book",
+      "graphemes": [
+        "b",
+        "oo",
+        "k"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-oo-short",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-box",
+      "text": "box",
+      "recordingId": "word-box",
+      "graphemes": [
+        "b",
+        "o",
+        "x"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-o",
+        "sound-x"
+      ]
+    },
+    {
+      "id": "word-boy",
+      "text": "boy",
+      "recordingId": "word-boy",
+      "graphemes": [
+        "b",
+        "oy"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-oi"
+      ]
+    },
+    {
+      "id": "word-brim",
+      "text": "brim",
+      "recordingId": "word-brim",
+      "graphemes": [
+        "b",
+        "r",
+        "i",
+        "m"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-r",
+        "sound-i",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-brown",
+      "text": "brown",
+      "recordingId": "word-brown",
+      "graphemes": [
+        "b",
+        "r",
+        "ow",
+        "n"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-r",
+        "sound-ow-cow",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-burn",
+      "text": "burn",
+      "recordingId": "word-burn",
+      "graphemes": [
+        "b",
+        "ur",
+        "n"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-er",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-buzz",
+      "text": "buzz",
+      "recordingId": "word-buzz",
+      "graphemes": [
+        "b",
+        "u",
+        "zz"
+      ],
+      "soundIds": [
+        "sound-b",
+        "sound-u",
+        "sound-z"
+      ]
+    },
+    {
+      "id": "word-cap",
+      "text": "cap",
+      "recordingId": "word-cap",
+      "graphemes": [
+        "c",
+        "a",
+        "p"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-a",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-cape",
+      "text": "cape",
+      "recordingId": "word-cape",
+      "graphemes": [
+        "c",
+        "a",
+        "p",
+        "e"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-ai",
+        "sound-p",
+        "silent"
+      ]
+    },
+    {
+      "id": "word-car",
+      "text": "car",
+      "recordingId": "word-car",
+      "graphemes": [
+        "c",
+        "ar"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-ar"
+      ]
+    },
+    {
+      "id": "word-cat",
+      "text": "cat",
+      "recordingId": "word-cat",
+      "graphemes": [
+        "c",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-chew",
+      "text": "chew",
+      "recordingId": "word-chew",
+      "graphemes": [
+        "ch",
+        "ew"
+      ],
+      "soundIds": [
+        "sound-ch",
+        "sound-oo-long"
+      ]
+    },
+    {
+      "id": "word-chip",
+      "text": "chip",
+      "recordingId": "word-chip",
+      "graphemes": [
+        "ch",
+        "i",
+        "p"
+      ],
+      "soundIds": [
+        "sound-ch",
+        "sound-i",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-chop",
+      "text": "chop",
+      "recordingId": "word-chop",
+      "graphemes": [
+        "ch",
+        "o",
+        "p"
+      ],
+      "soundIds": [
+        "sound-ch",
+        "sound-o",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-clap",
+      "text": "clap",
+      "recordingId": "word-clap",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "p"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-l",
+        "sound-a",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-cliff",
+      "text": "cliff",
+      "recordingId": "word-cliff",
+      "graphemes": [
+        "c",
+        "l",
+        "i",
+        "ff"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-l",
+        "sound-i",
+        "sound-f"
+      ]
+    },
+    {
+      "id": "word-coat",
+      "text": "coat",
+      "recordingId": "word-coat",
+      "graphemes": [
+        "c",
+        "oa",
+        "t"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-oa",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-coin",
+      "text": "coin",
+      "recordingId": "word-coin",
+      "graphemes": [
+        "c",
+        "oi",
+        "n"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-oi",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-cold",
+      "text": "cold",
+      "recordingId": "word-cold",
+      "graphemes": [
+        "c",
+        "o",
+        "l",
+        "d"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-oa",
+        "sound-l",
+        "sound-d"
+      ]
+    },
+    {
+      "id": "word-cow",
+      "text": "cow",
+      "recordingId": "word-cow",
+      "graphemes": [
+        "c",
+        "ow"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-ow-cow"
+      ]
+    },
+    {
+      "id": "word-crab",
+      "text": "crab",
+      "recordingId": "word-crab",
+      "graphemes": [
+        "c",
+        "r",
+        "a",
+        "b"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-r",
+        "sound-a",
+        "sound-b"
+      ]
+    },
+    {
+      "id": "word-cub",
+      "text": "cub",
+      "recordingId": "word-cub",
+      "graphemes": [
+        "c",
+        "u",
+        "b"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-u",
+        "sound-b"
+      ]
+    },
+    {
+      "id": "word-cube",
+      "text": "cube",
+      "recordingId": "word-cube",
+      "graphemes": [
+        "c",
+        "u",
+        "b",
+        "e"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-yoo",
+        "sound-b",
+        "silent"
+      ]
+    },
+    {
+      "id": "word-cue",
+      "text": "cue",
+      "recordingId": "word-cue",
+      "graphemes": [
+        "c",
+        "ue"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-ue"
+      ]
+    },
+    {
+      "id": "word-cup",
+      "text": "cup",
+      "recordingId": "word-cup",
+      "graphemes": [
+        "c",
+        "u",
+        "p"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-u",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-day",
+      "text": "day",
+      "recordingId": "word-day",
+      "graphemes": [
+        "d",
+        "ay"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-ai"
+      ]
+    },
+    {
+      "id": "word-desk",
+      "text": "desk",
+      "recordingId": "word-desk",
+      "graphemes": [
+        "d",
+        "e",
+        "s",
+        "k"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-e",
+        "sound-s",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-dog",
+      "text": "dog",
+      "recordingId": "word-dog",
+      "graphemes": [
+        "d",
+        "o",
+        "g"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-o",
+        "sound-g"
+      ]
+    },
+    {
+      "id": "word-draw",
+      "text": "draw",
+      "recordingId": "word-draw",
+      "graphemes": [
+        "d",
+        "r",
+        "aw"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-r",
+        "sound-aw"
+      ]
+    },
+    {
+      "id": "word-dress",
+      "text": "dress",
+      "recordingId": "word-dress",
+      "graphemes": [
+        "d",
+        "r",
+        "e",
+        "ss"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-r",
+        "sound-e",
+        "sound-s"
+      ]
+    },
+    {
+      "id": "word-drum",
+      "text": "drum",
+      "recordingId": "word-drum",
+      "graphemes": [
+        "d",
+        "r",
+        "u",
+        "m"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-r",
+        "sound-u",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-duck",
+      "text": "duck",
+      "recordingId": "word-duck",
+      "graphemes": [
+        "d",
+        "u",
+        "ck"
+      ],
+      "soundIds": [
+        "sound-d",
+        "sound-u",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-egg",
+      "text": "egg",
+      "recordingId": "word-egg"
+    },
+    {
+      "id": "word-fan",
+      "text": "fan",
+      "recordingId": "word-fan",
+      "graphemes": [
+        "f",
+        "a",
+        "n"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-a",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-farm",
+      "text": "farm",
+      "recordingId": "word-farm",
+      "graphemes": [
+        "f",
+        "ar",
+        "m"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-ar",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-feet",
+      "text": "feet",
+      "recordingId": "word-feet",
+      "graphemes": [
+        "f",
+        "ee",
+        "t"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-ee",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-fern",
+      "text": "fern",
+      "recordingId": "word-fern",
+      "graphemes": [
+        "f",
+        "er",
+        "n"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-er",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-few",
+      "text": "few",
+      "recordingId": "word-few",
+      "graphemes": [
+        "f",
+        "ew"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-yoo"
+      ]
+    },
+    {
+      "id": "word-fish",
+      "text": "fish",
+      "recordingId": "word-fish",
+      "graphemes": [
+        "f",
+        "i",
+        "sh"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-i",
+        "sound-sh"
+      ]
+    },
+    {
+      "id": "word-fizz",
+      "text": "fizz",
+      "recordingId": "word-fizz",
+      "graphemes": [
+        "f",
+        "i",
+        "zz"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-i",
+        "sound-z"
+      ]
+    },
+    {
+      "id": "word-flag",
+      "text": "flag",
+      "recordingId": "word-flag",
+      "graphemes": [
+        "f",
+        "l",
+        "a",
+        "g"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-l",
+        "sound-a",
+        "sound-g"
+      ]
+    },
+    {
+      "id": "word-flew",
+      "text": "flew",
+      "recordingId": "word-flew",
+      "graphemes": [
+        "f",
+        "l",
+        "ew"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-l",
+        "sound-oo-long"
+      ]
+    },
+    {
+      "id": "word-fly",
+      "text": "fly",
+      "recordingId": "word-fly",
+      "graphemes": [
+        "f",
+        "l",
+        "y"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-l",
+        "sound-ie"
+      ]
+    },
+    {
+      "id": "word-food",
+      "text": "food",
+      "recordingId": "word-food",
+      "graphemes": [
+        "f",
+        "oo",
+        "d"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-oo-long",
+        "sound-d"
+      ]
+    },
+    {
+      "id": "word-foot",
+      "text": "foot",
+      "recordingId": "word-foot",
+      "graphemes": [
+        "f",
+        "oo",
+        "t"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-oo-short",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-fork",
+      "text": "fork",
+      "recordingId": "word-fork",
+      "graphemes": [
+        "f",
+        "or",
+        "k"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-or",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-frog",
+      "text": "frog",
+      "recordingId": "word-frog",
+      "graphemes": [
+        "f",
+        "r",
+        "o",
+        "g"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-r",
+        "sound-o",
+        "sound-g"
+      ]
+    },
+    {
+      "id": "word-funny",
+      "text": "funny",
+      "recordingId": "word-funny",
+      "graphemes": [
+        "f",
+        "u",
+        "nn",
+        "y"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-u",
+        "sound-n",
+        "sound-ee"
+      ]
+    },
+    {
+      "id": "word-girl",
+      "text": "girl",
+      "recordingId": "word-girl",
+      "graphemes": [
+        "g",
+        "ir",
+        "l"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-er",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-glad",
+      "text": "glad",
+      "recordingId": "word-glad",
+      "graphemes": [
+        "g",
+        "l",
+        "a",
+        "d"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-l",
+        "sound-a",
+        "sound-d"
+      ]
+    },
+    {
+      "id": "word-goat",
+      "text": "goat",
+      "recordingId": "word-goat"
+    },
+    {
+      "id": "word-graph",
+      "text": "graph",
+      "recordingId": "word-graph",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "ph"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-r",
+        "sound-ar",
+        "sound-f"
+      ]
+    },
+    {
+      "id": "word-grew",
+      "text": "grew",
+      "recordingId": "word-grew",
+      "graphemes": [
+        "g",
+        "r",
+        "ew"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-r",
+        "sound-oo-long"
+      ]
+    },
+    {
+      "id": "word-grin",
+      "text": "grin",
+      "recordingId": "word-grin",
+      "graphemes": [
+        "g",
+        "r",
+        "i",
+        "n"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-r",
+        "sound-i",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-grow",
+      "text": "grow",
+      "recordingId": "word-grow",
+      "graphemes": [
+        "g",
+        "r",
+        "ow"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-r",
+        "sound-oa"
+      ]
+    },
+    {
+      "id": "word-gym",
+      "text": "gym",
+      "recordingId": "word-gym",
+      "graphemes": [
+        "g",
+        "y",
+        "m"
+      ],
+      "soundIds": [
+        "sound-g",
+        "sound-i",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-hand",
+      "text": "hand",
+      "recordingId": "word-hand",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-a",
+        "sound-n",
+        "sound-d"
+      ]
+    },
+    {
+      "id": "word-happy",
+      "text": "happy",
+      "recordingId": "word-happy",
+      "graphemes": [
+        "h",
+        "a",
+        "pp",
+        "y"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-a",
+        "sound-p",
+        "sound-ee"
+      ]
+    },
+    {
+      "id": "word-hat",
+      "text": "hat",
+      "recordingId": "word-hat",
+      "graphemes": [
+        "h",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-haul",
+      "text": "haul",
+      "recordingId": "word-haul",
+      "graphemes": [
+        "h",
+        "au",
+        "l"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-au",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-help",
+      "text": "help",
+      "recordingId": "word-help",
+      "graphemes": [
+        "h",
+        "e",
+        "l",
+        "p"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-e",
+        "sound-l",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-hen",
+      "text": "hen",
+      "recordingId": "word-hen",
+      "graphemes": [
+        "h",
+        "e",
+        "n"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-e",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-her",
+      "text": "her",
+      "recordingId": "word-her",
+      "graphemes": [
+        "h",
+        "er"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-er"
+      ]
+    },
+    {
+      "id": "word-hill",
+      "text": "hill",
+      "recordingId": "word-hill",
+      "graphemes": [
+        "h",
+        "i",
+        "ll"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-i",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-hop",
+      "text": "hop",
+      "recordingId": "word-hop",
+      "graphemes": [
+        "h",
+        "o",
+        "p"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-o",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-hope",
+      "text": "hope",
+      "recordingId": "word-hope",
+      "graphemes": [
+        "h",
+        "o",
+        "p",
+        "e"
+      ],
+      "soundIds": [
+        "sound-h",
+        "sound-oa",
+        "sound-p",
+        "silent"
+      ]
+    },
+    {
+      "id": "word-in",
+      "text": "in",
+      "recordingId": "word-in",
+      "graphemes": [
+        "i",
+        "n"
+      ],
+      "soundIds": [
+        "sound-i",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-ink",
+      "text": "ink",
+      "recordingId": "word-ink"
+    },
+    {
+      "id": "word-it",
+      "text": "it",
+      "recordingId": "word-it",
+      "graphemes": [
+        "i",
+        "t"
+      ],
+      "soundIds": [
+        "sound-i",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-jam",
+      "text": "jam",
+      "recordingId": "word-jam",
+      "graphemes": [
+        "j",
+        "a",
+        "m"
+      ],
+      "soundIds": [
+        "sound-j",
+        "sound-a",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-joy",
+      "text": "joy",
+      "recordingId": "word-joy",
+      "graphemes": [
+        "j",
+        "oy"
+      ],
+      "soundIds": [
+        "sound-j",
+        "sound-oi"
+      ]
+    },
+    {
+      "id": "word-kit",
+      "text": "kit",
+      "recordingId": "word-kit",
+      "graphemes": [
+        "k",
+        "i",
+        "t"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-i",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-kite",
+      "text": "kite",
+      "recordingId": "word-kite",
+      "graphemes": [
+        "k",
+        "i",
+        "t",
+        "e"
+      ],
+      "soundIds": [
+        "sound-k",
+        "sound-ie",
+        "sound-t",
+        "silent"
+      ]
+    },
+    {
+      "id": "word-lamp",
+      "text": "lamp",
+      "recordingId": "word-lamp",
+      "graphemes": [
+        "l",
+        "a",
+        "m",
+        "p"
+      ],
+      "soundIds": [
+        "sound-l",
+        "sound-a",
+        "sound-m",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-leaf",
+      "text": "leaf",
+      "recordingId": "word-leaf",
+      "graphemes": [
+        "l",
+        "ea",
+        "f"
+      ],
+      "soundIds": [
+        "sound-l",
+        "sound-ee",
+        "sound-f"
+      ]
+    },
+    {
+      "id": "word-leg",
+      "text": "leg",
+      "recordingId": "word-leg",
+      "graphemes": [
+        "l",
+        "e",
+        "g"
+      ],
+      "soundIds": [
+        "sound-l",
+        "sound-e",
+        "sound-g"
+      ]
+    },
+    {
+      "id": "word-lift",
+      "text": "lift",
+      "recordingId": "word-lift",
+      "graphemes": [
+        "l",
+        "i",
+        "f",
+        "t"
+      ],
+      "soundIds": [
+        "sound-l",
+        "sound-i",
+        "sound-f",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-light",
+      "text": "light",
+      "recordingId": "word-light",
+      "graphemes": [
+        "l",
+        "igh",
+        "t"
+      ],
+      "soundIds": [
+        "sound-l",
+        "sound-ie",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-mat",
+      "text": "mat",
+      "recordingId": "word-mat",
+      "graphemes": [
+        "m",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-meat",
+      "text": "meat",
+      "recordingId": "word-meat",
+      "graphemes": [
+        "m",
+        "ea",
+        "t"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-ee",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-milk",
+      "text": "milk",
+      "recordingId": "word-milk",
+      "graphemes": [
+        "m",
+        "i",
+        "l",
+        "k"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-i",
+        "sound-l",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-miss",
+      "text": "miss",
+      "recordingId": "word-miss",
+      "graphemes": [
+        "m",
+        "i",
+        "ss"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-i",
+        "sound-s"
+      ]
+    },
+    {
+      "id": "word-moon",
+      "text": "moon",
+      "recordingId": "word-moon",
+      "graphemes": [
+        "m",
+        "oo",
+        "n"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-oo-long",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-my",
+      "text": "my",
+      "recordingId": "word-my",
+      "graphemes": [
+        "m",
+        "y"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-ie"
+      ]
+    },
+    {
+      "id": "word-myth",
+      "text": "myth",
+      "recordingId": "word-myth",
+      "graphemes": [
+        "m",
+        "y",
+        "th"
+      ],
+      "soundIds": [
+        "sound-m",
+        "sound-i",
+        "sound-th-unvoiced"
+      ]
+    },
+    {
+      "id": "word-neck",
+      "text": "neck",
+      "recordingId": "word-neck",
+      "graphemes": [
+        "n",
+        "e",
+        "ck"
+      ],
+      "soundIds": [
+        "sound-n",
+        "sound-e",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-nest",
+      "text": "nest",
+      "recordingId": "word-nest",
+      "graphemes": [
+        "n",
+        "e",
+        "s",
+        "t"
+      ],
+      "soundIds": [
+        "sound-n",
+        "sound-e",
+        "sound-s",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-net",
+      "text": "net",
+      "recordingId": "word-net",
+      "graphemes": [
+        "n",
+        "e",
+        "t"
+      ],
+      "soundIds": [
+        "sound-n",
+        "sound-e",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-night",
+      "text": "night",
+      "recordingId": "word-night",
+      "graphemes": [
+        "n",
+        "igh",
+        "t"
+      ],
+      "soundIds": [
+        "sound-n",
+        "sound-ie",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-now",
+      "text": "now",
+      "recordingId": "word-now",
+      "graphemes": [
+        "n",
+        "ow"
+      ],
+      "soundIds": [
+        "sound-n",
+        "sound-ow-cow"
+      ]
+    },
+    {
+      "id": "word-octopus",
+      "text": "octopus",
+      "recordingId": "word-octopus"
+    },
+    {
+      "id": "word-pan",
+      "text": "pan",
+      "recordingId": "word-pan",
+      "graphemes": [
+        "p",
+        "a",
+        "n"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-a",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-pant",
+      "text": "pant",
+      "recordingId": "word-pant",
+      "graphemes": [
+        "p",
+        "a",
+        "n",
+        "t"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-a",
+        "sound-n",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-paul",
+      "text": "Paul",
+      "recordingId": "word-paul",
+      "graphemes": [
+        "P",
+        "au",
+        "l"
+      ],
+      "soundIds": [
+        "sound-P",
+        "sound-au",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-pew",
+      "text": "pew",
+      "recordingId": "word-pew",
+      "graphemes": [
+        "p",
+        "ew"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-yoo"
+      ]
+    },
+    {
+      "id": "word-phone",
+      "text": "phone",
+      "recordingId": "word-phone",
+      "graphemes": [
+        "ph",
+        "o",
+        "n",
+        "e"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-oa",
+        "sound-n",
+        "silent"
+      ]
+    },
+    {
+      "id": "word-photo",
+      "text": "photo",
+      "recordingId": "word-photo",
+      "graphemes": [
+        "ph",
+        "o",
+        "t",
+        "o"
+      ],
+      "soundIds": [
+        "sound-f",
+        "sound-oa",
+        "sound-t",
+        "sound-oa"
+      ]
+    },
+    {
+      "id": "word-pick",
+      "text": "pick",
+      "recordingId": "word-pick",
+      "graphemes": [
+        "p",
+        "i",
+        "ck"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-i",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-pie",
+      "text": "pie",
+      "recordingId": "word-pie",
+      "graphemes": [
+        "p",
+        "ie"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-ie"
+      ]
+    },
+    {
+      "id": "word-pin",
+      "text": "pin",
+      "recordingId": "word-pin",
+      "graphemes": [
+        "p",
+        "i",
+        "n"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-i",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-play",
+      "text": "play",
+      "recordingId": "word-play",
+      "graphemes": [
+        "p",
+        "l",
+        "ay"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-l",
+        "sound-ai"
+      ]
+    },
+    {
+      "id": "word-plug",
+      "text": "plug",
+      "recordingId": "word-plug",
+      "graphemes": [
+        "p",
+        "l",
+        "u",
+        "g"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-l",
+        "sound-u",
+        "sound-g"
+      ]
+    },
+    {
+      "id": "word-press",
+      "text": "press",
+      "recordingId": "word-press",
+      "graphemes": [
+        "p",
+        "r",
+        "e",
+        "ss"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-r",
+        "sound-e",
+        "sound-s"
+      ]
+    },
+    {
+      "id": "word-puff",
+      "text": "puff",
+      "recordingId": "word-puff",
+      "graphemes": [
+        "p",
+        "u",
+        "ff"
+      ],
+      "soundIds": [
+        "sound-p",
+        "sound-u",
+        "sound-f"
+      ]
+    },
+    {
+      "id": "word-quit",
+      "text": "quit",
+      "recordingId": "word-quit",
+      "graphemes": [
+        "qu",
+        "i",
+        "t"
+      ],
+      "soundIds": [
+        "sound-qu",
+        "sound-i",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-quiz",
+      "text": "quiz",
+      "recordingId": "word-quiz",
+      "graphemes": [
+        "qu",
+        "i",
+        "z"
+      ],
+      "soundIds": [
+        "sound-qu",
+        "sound-i",
+        "sound-z"
+      ]
+    },
+    {
+      "id": "word-rain",
+      "text": "rain",
+      "recordingId": "word-rain",
+      "graphemes": [
+        "r",
+        "ai",
+        "n"
+      ],
+      "soundIds": [
+        "sound-r",
+        "sound-ai",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-rat",
+      "text": "rat",
+      "recordingId": "word-rat",
+      "graphemes": [
+        "r",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-r",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-right",
+      "text": "right",
+      "recordingId": "word-right",
+      "graphemes": [
+        "r",
+        "igh",
+        "t"
+      ],
+      "soundIds": [
+        "sound-r",
+        "sound-ie",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-ring",
+      "text": "ring",
+      "recordingId": "word-ring",
+      "graphemes": [
+        "r",
+        "i",
+        "ng"
+      ],
+      "soundIds": [
+        "sound-r",
+        "sound-i",
+        "sound-ng"
+      ]
+    },
+    {
+      "id": "word-sat",
+      "text": "sat",
+      "recordingId": "word-sat",
+      "graphemes": [
+        "s",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-saw",
+      "text": "saw",
+      "recordingId": "word-saw",
+      "graphemes": [
+        "s",
+        "aw"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-aw"
+      ]
+    },
+    {
+      "id": "word-scan",
+      "text": "scan",
+      "recordingId": "word-scan",
+      "graphemes": [
+        "s",
+        "c",
+        "a",
+        "n"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-k",
+        "sound-a",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-seat",
+      "text": "seat",
+      "recordingId": "word-seat",
+      "graphemes": [
+        "s",
+        "ea",
+        "t"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-ee",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-seed",
+      "text": "seed",
+      "recordingId": "word-seed",
+      "graphemes": [
+        "s",
+        "ee",
+        "d"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-ee",
+        "sound-d"
+      ]
+    },
+    {
+      "id": "word-shell",
+      "text": "shell",
+      "recordingId": "word-shell",
+      "graphemes": [
+        "sh",
+        "e",
+        "ll"
+      ],
+      "soundIds": [
+        "sound-sh",
+        "sound-e",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-ship",
+      "text": "ship",
+      "recordingId": "word-ship",
+      "graphemes": [
+        "sh",
+        "i",
+        "p"
+      ],
+      "soundIds": [
+        "sound-sh",
+        "sound-i",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-shop",
+      "text": "shop",
+      "recordingId": "word-shop",
+      "graphemes": [
+        "sh",
+        "o",
+        "p"
+      ],
+      "soundIds": [
+        "sound-sh",
+        "sound-o",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-short",
+      "text": "short",
+      "recordingId": "word-short",
+      "graphemes": [
+        "sh",
+        "or",
+        "t"
+      ],
+      "soundIds": [
+        "sound-sh",
+        "sound-or",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-show",
+      "text": "show",
+      "recordingId": "word-show",
+      "graphemes": [
+        "sh",
+        "ow"
+      ],
+      "soundIds": [
+        "sound-sh",
+        "sound-oa"
+      ]
+    },
+    {
+      "id": "word-sing",
+      "text": "sing",
+      "recordingId": "word-sing",
+      "graphemes": [
+        "s",
+        "i",
+        "ng"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-i",
+        "sound-ng"
+      ]
+    },
+    {
+      "id": "word-skip",
+      "text": "skip",
+      "recordingId": "word-skip",
+      "graphemes": [
+        "s",
+        "k",
+        "i",
+        "p"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-k",
+        "sound-i",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-slip",
+      "text": "slip",
+      "recordingId": "word-slip",
+      "graphemes": [
+        "s",
+        "l",
+        "i",
+        "p"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-l",
+        "sound-i",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-smell",
+      "text": "smell",
+      "recordingId": "word-smell",
+      "graphemes": [
+        "s",
+        "m",
+        "e",
+        "ll"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-m",
+        "sound-e",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-snap",
+      "text": "snap",
+      "recordingId": "word-snap",
+      "graphemes": [
+        "s",
+        "n",
+        "a",
+        "p"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-n",
+        "sound-a",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-snow",
+      "text": "snow",
+      "recordingId": "word-snow",
+      "graphemes": [
+        "s",
+        "n",
+        "ow"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-n",
+        "sound-oa"
+      ]
+    },
+    {
+      "id": "word-sock",
+      "text": "sock",
+      "recordingId": "word-sock",
+      "graphemes": [
+        "s",
+        "o",
+        "ck"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-o",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-soil",
+      "text": "soil",
+      "recordingId": "word-soil",
+      "graphemes": [
+        "s",
+        "oi",
+        "l"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-oi",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-spin",
+      "text": "spin",
+      "recordingId": "word-spin",
+      "graphemes": [
+        "s",
+        "p",
+        "i",
+        "n"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-p",
+        "sound-i",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-stay",
+      "text": "stay",
+      "recordingId": "word-stay",
+      "graphemes": [
+        "s",
+        "t",
+        "ay"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-t",
+        "sound-ai"
+      ]
+    },
+    {
+      "id": "word-stop",
+      "text": "stop",
+      "recordingId": "word-stop",
+      "graphemes": [
+        "s",
+        "t",
+        "o",
+        "p"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-t",
+        "sound-o",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-sun",
+      "text": "sun",
+      "recordingId": "word-sun",
+      "graphemes": [
+        "s",
+        "u",
+        "n"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-u",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-swim",
+      "text": "swim",
+      "recordingId": "word-swim",
+      "graphemes": [
+        "s",
+        "w",
+        "i",
+        "m"
+      ],
+      "soundIds": [
+        "sound-s",
+        "sound-w",
+        "sound-i",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-tail",
+      "text": "tail",
+      "recordingId": "word-tail",
+      "graphemes": [
+        "t",
+        "ai",
+        "l"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-ai",
+        "sound-l"
+      ]
+    },
+    {
+      "id": "word-talk",
+      "text": "talk",
+      "recordingId": "word-talk",
+      "graphemes": [
+        "t",
+        "al",
+        "k"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-al",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-tap",
+      "text": "tap",
+      "recordingId": "word-tap",
+      "graphemes": [
+        "t",
+        "a",
+        "p"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-a",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-team",
+      "text": "team",
+      "recordingId": "word-team",
+      "graphemes": [
+        "t",
+        "ea",
+        "m"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-ee",
+        "sound-m"
+      ]
+    },
+    {
+      "id": "word-tent",
+      "text": "tent",
+      "recordingId": "word-tent",
+      "graphemes": [
+        "t",
+        "e",
+        "n",
+        "t"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-e",
+        "sound-n",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-that",
+      "text": "that",
+      "recordingId": "word-that",
+      "graphemes": [
+        "th",
+        "a",
+        "t"
+      ],
+      "soundIds": [
+        "sound-th-voiced",
+        "sound-a",
+        "sound-t"
+      ]
+    },
+    {
+      "id": "word-thin",
+      "text": "thin",
+      "recordingId": "word-thin",
+      "graphemes": [
+        "th",
+        "i",
+        "n"
+      ],
+      "soundIds": [
+        "sound-th-unvoiced",
+        "sound-i",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-this",
+      "text": "this",
+      "recordingId": "word-this",
+      "graphemes": [
+        "th",
+        "i",
+        "s"
+      ],
+      "soundIds": [
+        "sound-th-voiced",
+        "sound-i",
+        "sound-s"
+      ]
+    },
+    {
+      "id": "word-tie",
+      "text": "tie",
+      "recordingId": "word-tie",
+      "graphemes": [
+        "t",
+        "ie"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-ie"
+      ]
+    },
+    {
+      "id": "word-toy",
+      "text": "toy",
+      "recordingId": "word-toy",
+      "graphemes": [
+        "t",
+        "oy"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-oi"
+      ]
+    },
+    {
+      "id": "word-train",
+      "text": "train",
+      "recordingId": "word-train",
+      "graphemes": [
+        "t",
+        "r",
+        "ai",
+        "n"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-r",
+        "sound-ai",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-trip",
+      "text": "trip",
+      "recordingId": "word-trip",
+      "graphemes": [
+        "t",
+        "r",
+        "i",
+        "p"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-r",
+        "sound-i",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-turn",
+      "text": "turn",
+      "recordingId": "word-turn",
+      "graphemes": [
+        "t",
+        "ur",
+        "n"
+      ],
+      "soundIds": [
+        "sound-t",
+        "sound-er",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-umbrella",
+      "text": "umbrella",
+      "recordingId": "word-umbrella"
+    },
+    {
+      "id": "word-up",
+      "text": "up",
+      "recordingId": "word-up",
+      "graphemes": [
+        "u",
+        "p"
+      ],
+      "soundIds": [
+        "sound-u",
+        "sound-p"
+      ]
+    },
+    {
+      "id": "word-van",
+      "text": "van",
+      "recordingId": "word-van",
+      "graphemes": [
+        "v",
+        "a",
+        "n"
+      ],
+      "soundIds": [
+        "sound-v",
+        "sound-a",
+        "sound-n"
+      ]
+    },
+    {
+      "id": "word-walk",
+      "text": "walk",
+      "recordingId": "word-walk",
+      "graphemes": [
+        "w",
+        "al",
+        "k"
+      ],
+      "soundIds": [
+        "sound-w",
+        "sound-al",
+        "sound-k"
+      ]
+    },
+    {
+      "id": "word-web",
+      "text": "web",
+      "recordingId": "word-web",
+      "graphemes": [
+        "w",
+        "e",
+        "b"
+      ],
+      "soundIds": [
+        "sound-w",
+        "sound-e",
+        "sound-b"
+      ]
+    },
+    {
+      "id": "word-yellow",
+      "text": "yellow",
+      "recordingId": "word-yellow"
+    },
+    {
+      "id": "word-yes",
+      "text": "yes",
+      "recordingId": "word-yes",
+      "graphemes": [
+        "y",
+        "e",
+        "s"
+      ],
+      "soundIds": [
+        "sound-y",
+        "sound-e",
+        "sound-s"
+      ]
+    },
+    {
+      "id": "word-zip",
+      "text": "zip",
+      "recordingId": "word-zip",
+      "graphemes": [
+        "z",
+        "i",
+        "p"
+      ],
+      "soundIds": [
+        "sound-z",
+        "sound-i",
+        "sound-p"
+      ]
+    }
+  ]
+}

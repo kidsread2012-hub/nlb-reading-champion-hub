@@ -23,8 +23,7 @@ export default function ConversationHistory({ onClose, onSelect }) {
     setSessions(getCoachSessions());
   }, []);
 
-  const handleDelete = (e, session) => {
-    e.stopPropagation();
+  const handleDelete = (session) => {
     deleteCoachSession(session.id);
     setSessions((prev) => prev.filter((s) => s.id !== session.id));
   };
@@ -42,7 +41,7 @@ export default function ConversationHistory({ onClose, onSelect }) {
         </DialogHeader>
         {sessions.length === 0 ? (
           <p className="text-muted-foreground text-center py-8">
-            No past conversations yet. Your coaching chats will appear here.
+            No past conversations yet. Your Coach questions will appear here.
           </p>
         ) : (
           <div className="space-y-2">
@@ -52,9 +51,13 @@ export default function ConversationHistory({ onClose, onSelect }) {
               return (
                 <div
                   key={s.id}
-                  className="flex items-center gap-3 p-3 rounded-xl border border-border hover:bg-accent/50 cursor-pointer transition-colors"
-                  onClick={() => onSelect(s)}
+                  className="flex items-center gap-2 pr-2 rounded-xl border border-border hover:bg-accent/50 transition-colors"
                 >
+                  <button
+                    type="button"
+                    onClick={() => onSelect(s)}
+                    className="flex flex-1 min-w-0 items-center gap-3 p-3 rounded-xl text-left"
+                  >
                   <div className="w-9 h-9 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
                     <Icon className="w-4 h-4 text-primary" />
                   </div>
@@ -64,12 +67,13 @@ export default function ConversationHistory({ onClose, onSelect }) {
                       {meta.label} · {formatDate(s.updated_date || s.created_date)}
                     </p>
                   </div>
+                  </button>
                   <Button
                     variant="ghost"
-                    size="sm"
-                    className="shrink-0 text-muted-foreground hover:text-destructive"
-                    onClick={(e) => handleDelete(e, s)}
-                    aria-label="Delete conversation"
+                    size="icon"
+                    className="h-11 w-11 shrink-0 text-muted-foreground hover:text-destructive"
+                    onClick={() => handleDelete(s)}
+                    aria-label={`Delete conversation: ${s.title}`}
                   >
                     <Trash2 className="w-4 h-4" />
                   </Button>

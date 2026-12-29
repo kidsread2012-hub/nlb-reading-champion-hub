@@ -9,7 +9,8 @@ export default function MagicE({ activity }) {
   const pair = activity.pairs[index];
   return (
     <div>
-      <MagicPair key={pair.base} pair={pair} />
+      <MagicPair key={pair.base.word} pair={pair} />
+      {activity.note && <p className="mt-6 rounded-xl bg-muted p-4">{activity.note}</p>}
       <Stepper index={index} count={activity.pairs.length} onChange={setIndex} noun="pair" />
     </div>
   );
@@ -17,14 +18,14 @@ export default function MagicE({ activity }) {
 
 function MagicPair({ pair: { base, withE, vowel } }) {
   const [hasE, setHasE] = useState(false);
-  const word = hasE ? withE : base;
-  const vowelAt = base.lastIndexOf(vowel);
+  const { word } = hasE ? withE : base;
+  const vowelAt = base.word.lastIndexOf(vowel);
   const tile = 'w-12 sm:w-16 py-3 rounded-xl border-2 font-literacy text-4xl font-bold';
 
   return (
     <div className="text-center">
       <div className="flex justify-center gap-2" aria-hidden="true">
-        {[...base].map((letter, i) => (
+        {[...base.word].map((letter, i) => (
           <span key={i} className={`${tile} ${i === vowelAt ? 'border-primary bg-accent' : 'border-border bg-card'}`}>
             {letter}
           </span>
@@ -42,8 +43,8 @@ function MagicPair({ pair: { base, withE, vowel } }) {
         {hasE ? 'Remove the final e' : 'Add a final e'}
       </Button>
       <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 mt-5">
-        <RecordingButton kind="words" id={base} label={base} />
-        <RecordingButton kind="words" id={withE} label={withE} />
+        <RecordingButton id={base.recordingId} label={base.word} />
+        <RecordingButton id={withE.recordingId} label={withE.word} />
       </div>
     </div>
   );

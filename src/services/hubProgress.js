@@ -2,13 +2,14 @@
 // account, no personal data and nothing sent to a server.
 //
 // Shape: { version, activeModuleId, modules: { [moduleId]: {
-//   done: [screenId], lastScreen: screenId, checks: [screenId], completedDate } } }
+//   done: [screenId], lastScreen: screenId, checks: [screenId], solved: [questionId],
+//   completedDate } } }
 //
 // `version` comes from modules.json. Raising it there starts everyone afresh.
 
 const KEY = 'nlb_hub_progress';
 
-const NEW_MODULE = { done: [], lastScreen: null, checks: [], completedDate: null };
+const NEW_MODULE = { done: [], lastScreen: null, checks: [], solved: [], completedDate: null };
 const add = (list, item) => (list.includes(item) ? list : [...list, item]);
 
 export function loadHubProgress(version) {
@@ -48,6 +49,13 @@ export const finishScreen = (p, moduleId, screenId) =>
 
 export const finishCheck = (p, moduleId, screenId) =>
   change(p, moduleId, (m) => ({ checks: add(m.checks, screenId) }));
+
+export const solveQuestion = (p, moduleId, questionId) =>
+  change(p, moduleId, (m) => ({ solved: add(m.solved, questionId) }));
+
+/** Lets a learner go through a check again. The completed check still counts. */
+export const clearQuestions = (p, moduleId, questionIds) =>
+  change(p, moduleId, (m) => ({ solved: m.solved.filter((id) => !questionIds.includes(id)) }));
 
 export const markModule = (p, moduleId, complete) =>
   change(p, moduleId, () => ({ completedDate: complete ? new Date().toISOString() : null }));

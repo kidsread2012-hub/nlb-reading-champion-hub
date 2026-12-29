@@ -1,13 +1,20 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { useHub } from '@/components/hub/HubProvider';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { PAGE, PageHeader } from '@/components/hub/common';
 
 export default function VideoLibrary() {
-  const { videos } = useHub();
+  const { modules, videos } = useHub();
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash]);
+
   const groups = [
-    { title: 'Available now', list: videos.filter((v) => v.source) },
-    { title: 'Coming soon', list: videos.filter((v) => !v.source) },
+    ...modules.map((m) => ({ title: `Module ${m.number}: ${m.title}`, list: videos.filter((v) => v.moduleId === m.id) })),
+    { title: 'More videos', list: videos.filter((v) => !v.moduleId) },
   ];
   return (
     <div className={PAGE}>

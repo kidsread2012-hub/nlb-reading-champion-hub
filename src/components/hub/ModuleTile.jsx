@@ -7,6 +7,7 @@ import { CARD, StatusLabel } from './common';
 
 const TONES = {
   foundational: 'bg-teal-100 text-teal-900 dark:bg-teal-900 dark:text-teal-50',
+  practice: 'bg-amber-100 text-amber-900 dark:bg-amber-900 dark:text-amber-50',
   senior: 'bg-blue-100 text-blue-900 dark:bg-blue-900 dark:text-blue-50',
 };
 

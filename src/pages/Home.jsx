@@ -1,8 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BarChart3, BookOpen, ChevronRight, ClipboardCheck, Layers, Library, MessageCircle, PlaySquare, Volume2 } from 'lucide-react';
+import { BarChart3, BookOpen, ChevronRight, ClipboardCheck, Library, MessageCircle, MessagesSquare, PlaySquare, Volume2 } from 'lucide-react';
 import { getAssessments } from '@/services';
 import CourseProgress from '@/components/hub/CourseProgress';
+import { useHub } from '@/components/hub/HubProvider';
 import { CARD, PAGE } from '@/components/hub/common';
 
 const SECTIONS = [
@@ -32,11 +33,12 @@ function OpenBook() {
 }
 
 export default function Home() {
+  const { course } = useHub();
   const assessments = getAssessments().length;
   const tools = [
-    { to: '/earlier-modules', icon: Layers, title: 'Earlier modules', text: 'The training modules from the first version of this hub.' },
+    { to: '/scenarios', icon: MessagesSquare, title: 'Scenario Practice', text: 'Decide what you would do, then rehearse a session.' },
     { to: '/resources', icon: Library, title: 'Resources', text: 'Guides, links and activity materials.' },
-    { to: '/coach', icon: MessageCircle, title: 'AI Coach', text: 'Ask questions and rehearse a session.' },
+    { to: '/coach', icon: MessageCircle, title: 'Coach', text: 'Ask questions about reading and kidsREAD sessions.' },
     {
       to: '/assessment',
       icon: ClipboardCheck,
@@ -49,11 +51,10 @@ export default function Home() {
     <div className={PAGE}>
       <section className="grid md:grid-cols-[1.5fr_1fr] gap-8 items-center rounded-3xl bg-teal-50 dark:bg-teal-950/40 border border-border p-6 md:p-10">
         <div>
-          <h1 className="text-3xl md:text-4xl font-bold text-balance">kidsREAD Volunteer Learning Hub</h1>
-          <p className="mt-4 md:text-lg">
-            Learn at your own pace how to help children aged 4 to 8 become confident, independent readers. You do not need any
-            teaching experience.
-          </p>
+          <h1 className="text-3xl md:text-4xl font-bold text-balance">{course.welcome}</h1>
+          {course.introduction.map((text) => (
+            <p key={text} className="mt-4">{text}</p>
+          ))}
         </div>
         <OpenBook />
       </section>

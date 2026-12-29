@@ -1,13 +1,14 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
-import { ArrowLeft, ArrowRight, Check, CheckCircle2, Image as ImageIcon, RotateCcw, Target } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, CheckCircle2, RotateCcw, Target } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { getLastScreen, getModuleState, isCourseComplete, markModule } from '@/services';
 import { stopAll } from '@/lib/letterAudioManager';
 import { useHub } from '@/components/hub/HubProvider';
 import Activity from '@/components/hub/activities';
-import Question from '@/components/hub/activities/Question';
+import Question, { isAnswerable } from '@/components/hub/activities/Question';
+import Visual from '@/components/hub/Visual';
 import VideoPlayerCard from '@/components/hub/VideoPlayerCard';
 import { CARD, Feedback, PlaceholderNote, ProgressBar } from '@/components/hub/common';
 
@@ -22,53 +23,43 @@ const markdown = {
 
 const Body = ({ children }) => <ReactMarkdown components={markdown}>{children || ''}</ReactMarkdown>;
 
-function Visual({ screen }) {
-  return (
-    <figure>
-      {screen.image ? (
-        <img src={screen.image.src} alt={screen.image.alt} className="w-full rounded-xl" />
-      ) : (
-        <div className="aspect-video rounded-xl border-2 border-dashed border-input bg-muted flex flex-col items-center justify-center gap-3 p-4">
-          <ImageIcon className="w-9 h-9 text-muted-foreground" aria-hidden="true" />
-          <PlaceholderNote>Placeholder: visual to be supplied</PlaceholderNote>
-        </div>
-      )}
-      <figcaption className="mt-4">
-        <Body>{screen.body}</Body>
-      </figcaption>
-    </figure>
-  );
-}
-
 function KnowledgeCheck({ module, screen }) {
-  const { audio, questions, progress, passCheck, finish } = useHub();
-  const [solved, setSolved] = useState([]);
-  const passed = progress.modules[module.id]?.checks.includes(screen.id);
+  const { audio, questions, progress, passCheck, finish, solve, retry } = useHub();
+  const [attempt, setAttempt] = useState(0);
+  const saved = progress.modules[module.id];
+  const solved = saved?.solved ?? [];
+  const passed = saved?.checks.includes(screen.id);
   // A question that is still waiting for its recording cannot hold anyone back.
-  const answerable = screen.questionIds.filter(
-    (id) => questions[id] && (questions[id].type !== 'audio-match' || audio.sounds[questions[id].sound])
-  );
-  const remaining = answerable.filter((id) => !solved.includes(id)).length;
+  const answerable = screen.questionIds.filter((id) => questions[id] && isAnswerable(questions[id], audio));
+  const answered = answerable.filter((id) => solved.includes(id)).length;
+  const allAnswered = answered === answerable.length;
 
   useEffect(() => {
-    if (remaining === 0) {
+    if (allAnswered) {
       passCheck(module.id, screen.id);
       finish(module.id, screen.id);
     }
     // The hub actions only wrap a state setter, so they are left out here.
-  }, [remaining, module.id, screen.id]);
+  }, [allAnswered, module.id, screen.id]);
+
+  const again = () => {
+    retry(module.id, screen.questionIds);
+    setAttempt(attempt + 1);
+    window.scrollTo({ top: 0 });
+  };
 
   return (
     <div>
-      <p>You can change your answer as many times as you like.</p>
-      <ol className="mt-6 space-y-10">
+      <p className="mb-5">You can change your answer as many times as you like. Your correct answers are saved.</p>
+      <ProgressBar value={answered} max={answerable.length} label="Questions answered correctly" />
+      <ol className="mt-8 space-y-10">
         {screen.questionIds.map((id, i) => (
-          <li key={id}>
+          <li key={`${id}-${attempt}`}>
             <h3 className="text-sm font-medium text-muted-foreground mb-2">
               Question {i + 1} of {screen.questionIds.length}
             </h3>
             {questions[id] ? (
-              <Question question={questions[id]} onSolved={() => setSolved((s) => (s.includes(id) ? s : [...s, id]))} />
+              <Question question={questions[id]} solvedBefore={solved.includes(id)} onSolved={() => solve(module.id, id)} />
             ) : (
               <PlaceholderNote>This question has not been added yet</PlaceholderNote>
             )}
@@ -77,11 +68,16 @@ function KnowledgeCheck({ module, screen }) {
       </ol>
       <div className="mt-8" aria-live="polite">
         {passed && (
-          <Feedback correct title="Knowledge check completed">
+          <Feedback correct title={`${screen.title} completed`}>
             <p>Your progress is saved. You can go through the questions again at any time.</p>
           </Feedback>
         )}
       </div>
+      {answered > 0 && (
+        <Button variant="outline" className="h-11 px-5 mt-4" onClick={again}>
+          <RotateCcw aria-hidden="true" /> Start the questions again
+        </Button>
+      )}
     </div>
   );
 }
@@ -149,11 +145,18 @@ function Summary({ module, screen }) {
   );
 }
 
+// Every screen can hold text, a worked example, videos and activities, in that order.
 function Screen({ module, screen }) {
-  const { videos } = useHub();
-  switch (screen.type) {
-    case 'objectives':
-      return (
+  const { videos, library, activities } = useHub();
+  // Sounds introduced here. Flashcards already carry their own link.
+  const onCards = (screen.activityIds ?? []).flatMap((id) => activities[id]?.entryIds ?? []);
+  const introduced = library.entries.filter(
+    (e) => e.lesson.moduleId === module.id && e.lesson.screenId === screen.id && !onCards.includes(e.id)
+  );
+  return (
+    <>
+      {screen.type !== 'summary' && screen.body && <Body>{screen.body}</Body>}
+      {screen.type === 'objectives' && (
         <>
           <p className="mb-4">By the end of this module, you will be able to:</p>
           <ul className="space-y-3">
@@ -165,22 +168,44 @@ function Screen({ module, screen }) {
             ))}
           </ul>
         </>
-      );
-    case 'visual':
-      return <Visual screen={screen} />;
-    case 'video': {
-      const video = videos.find((v) => v.id === screen.videoId);
-      return video ? <VideoPlayerCard video={video} /> : <PlaceholderNote>This video has not been added yet</PlaceholderNote>;
-    }
-    case 'practice':
-      return <Activity id={screen.activityId} />;
-    case 'check':
-      return <KnowledgeCheck module={module} screen={screen} />;
-    case 'summary':
-      return <Summary module={module} screen={screen} />;
-    default:
-      return <Body>{screen.body}</Body>;
-  }
+      )}
+      {screen.visual && <Visual visual={screen.visual} />}
+      {screen.videoIds?.map((id) => {
+        const video = videos.find((v) => v.id === id);
+        return video && (
+          <div key={id} className="my-6">
+            <VideoPlayerCard video={video} />
+          </div>
+        );
+      })}
+      {screen.activityIds?.map((id) => (
+        <div key={id} className="mt-8 pt-8 border-t border-border first:mt-0 first:pt-0 first:border-0">
+          <Activity id={id} />
+        </div>
+      ))}
+      {introduced.length > 0 && (
+        <div className="mt-8 rounded-xl bg-secondary p-4">
+          <p className="font-medium">View in Sound Library</p>
+          <ul className="flex flex-wrap gap-2 mt-2">
+            {introduced.map((e) => (
+              <li key={e.id}>
+                <Link
+                  to={`/sounds/${e.id}`}
+                  state={{ from: { path: `/learning/${module.id}/${screen.id}`, label: 'your lesson' } }}
+                  aria-label={`View in Sound Library: ${e.title}`}
+                  className="inline-flex items-center justify-center min-w-11 min-h-11 px-3 rounded-lg border border-input bg-card font-literacy text-lg hover:border-primary"
+                >
+                  {e.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {screen.type === 'check' && <KnowledgeCheck module={module} screen={screen} />}
+      {screen.type === 'summary' && <Summary module={module} screen={screen} />}
+    </>
+  );
 }
 
 function Outline({ module, screen, done }) {
@@ -247,8 +272,7 @@ function Player({ module, screen }) {
       <div className="mt-2 mb-6">
         <p className="text-sm text-muted-foreground">{tracks.find((t) => t.id === module.track)?.title}</p>
         <h1 className="text-2xl md:text-3xl font-bold mb-4">
-          Module {module.number}
-          {module.placeholder ? '' : `: ${module.title}`}
+          Module {module.number}: {module.title}
         </h1>
         <ProgressBar value={done.length} max={module.screens.length} label="Screens completed" />
       </div>
@@ -268,11 +292,6 @@ function Player({ module, screen }) {
           <h2 ref={heading} tabIndex={-1} className="text-2xl mb-4 focus-visible:outline-none">
             {screen.title}
           </h2>
-          {module.placeholder && (screen.body || screen.items) && (
-            <div className="mb-5">
-              <PlaceholderNote />
-            </div>
-          )}
           <Screen module={module} screen={screen} />
           <div className="flex flex-wrap justify-between gap-3 mt-10 pt-6 border-t border-border">
             {previous ? (

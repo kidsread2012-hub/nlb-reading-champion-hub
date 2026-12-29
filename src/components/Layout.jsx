@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Outlet, NavLink } from 'react-router-dom';
-import { BarChart3, BookOpen, ClipboardCheck, Home, Layers, Library, Menu, MessageCircle, PlaySquare, Volume2, X } from 'lucide-react';
+import { BarChart3, BookOpen, ClipboardCheck, Home, Library, Menu, MessageCircle, MessagesSquare, PlaySquare, Volume2, X } from 'lucide-react';
 import AccessibilityControl from '@/components/AccessibilityControl';
 
 const NAV_ITEMS = [
@@ -12,9 +12,9 @@ const NAV_ITEMS = [
 ];
 
 const TOOL_ITEMS = [
-  { to: '/earlier-modules', label: 'Earlier modules', icon: Layers },
+  { to: '/scenarios', label: 'Scenario Practice', icon: MessagesSquare },
   { to: '/resources', label: 'Resources', icon: Library },
-  { to: '/coach', label: 'AI Coach', icon: MessageCircle },
+  { to: '/coach', label: 'Coach', icon: MessageCircle },
   { to: '/assessment', label: 'Assessment', icon: ClipboardCheck },
 ];
 

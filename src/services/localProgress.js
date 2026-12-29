@@ -5,8 +5,6 @@
 // same exported function signatures.
 
 const KEYS = {
-  COMPLETIONS: 'nlb_module_completions',
-  QUIZ_STATS: 'nlb_quiz_stats',
   ASSESSMENTS: 'nlb_assessments',
   COACH_SESSIONS: 'nlb_coach_sessions',
   COACH_CONVERSATIONS: 'nlb_coach_conversations',
@@ -31,50 +29,6 @@ function write(key, value) {
 
 function uid(prefix) {
   return prefix + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
-}
-
-/* ---------- Module completions ---------- */
-// { [moduleId]: { status: 'in_progress'|'completed', completed_date } }
-
-export function getModuleCompletions() {
-  return read(KEYS.COMPLETIONS, {});
-}
-
-export function setModuleStatus(moduleId, status, moduleTitle) {
-  const map = getModuleCompletions();
-  const existing = map[moduleId] || {};
-  map[moduleId] = {
-    status,
-    module_title: moduleTitle || existing.module_title,
-    completed_date: status === 'completed' ? new Date().toISOString().split('T')[0] : existing.completed_date,
-  };
-  write(KEYS.COMPLETIONS, map);
-  return map[moduleId];
-}
-
-// Shape compatible with the old LearningProgress records used across the UI.
-export function getModuleProgressMap() {
-  const map = getModuleCompletions();
-  const out = {};
-  for (const [id, v] of Object.entries(map)) {
-    out[id] = { id, module_id: id, module_title: v.module_title, status: v.status, completed_date: v.completed_date };
-  }
-  return out;
-}
-
-/* ---------- Quiz / gamification stats ---------- */
-
-export function getQuizStats() {
-  return read(KEYS.QUIZ_STATS, {
-    quiz_correct_total: 0,
-    quiz_current_streak: 0,
-    quiz_best_streak: 0,
-    badges: [],
-  });
-}
-
-export function setQuizStats(stats) {
-  write(KEYS.QUIZ_STATS, stats);
 }
 
 /* ---------- Assessments ---------- */
@@ -137,24 +91,4 @@ export function addCoachMessage(sessionId, msg) {
   write(KEYS.COACH_CONVERSATIONS, convos);
   touchCoachSession(sessionId);
   return arr;
-}
-
-/* ---------- Reset everything ---------- */
-
-export function clearAllProgress() {
-  Object.values(KEYS).forEach((k) => {
-    try {
-      localStorage.removeItem(k);
-    } catch {
-      // ignore
-    }
-  });
-  // Also clear per-module quiz state managed by ModuleReader
-  try {
-    Object.keys(localStorage)
-      .filter((k) => k.startsWith('nlb_module_progress_'))
-      .forEach((k) => localStorage.removeItem(k));
-  } catch {
-    // ignore
-  }
 }
