@@ -16,11 +16,11 @@ function Tile({ grapheme, active }) {
       onClick={rec.toggle}
       disabled={!rec.available}
       aria-label={`${grapheme}: ${rec.available ? 'play sound' : 'recording to come'}`}
-      className={`min-w-16 sm:min-w-20 px-3 py-4 rounded-xl border-2 text-center transition-colors duration-300 ${
+      className={`flex-1 min-w-0 max-w-24 px-1 py-4 rounded-xl border-2 text-center transition-colors duration-300 ${
         active || rec.playing ? 'border-primary bg-accent' : 'border-border bg-card enabled:hover:border-primary'
       }`}
     >
-      <span className="block font-literacy text-4xl sm:text-5xl font-bold leading-tight text-foreground">{grapheme}</span>
+      <span className="block font-literacy text-3xl sm:text-5xl font-bold leading-tight text-foreground">{grapheme}</span>
       <span className="block text-xs text-muted-foreground mt-3">{note}</span>
     </button>
   );
@@ -59,7 +59,7 @@ function BlendWord({ item }) {
       <p className="text-sm font-medium text-muted-foreground">{pattern}</p>
       <p className="mt-1">Select each tile to hear its sound, then blend from left to right.</p>
       <div
-        className={`flex justify-center mt-6 transition-[gap] duration-700 motion-reduce:transition-none ${step >= 0 ? 'gap-0' : 'gap-3 sm:gap-6'}`}
+        className={`flex justify-center mt-6 transition-[gap] duration-700 motion-reduce:transition-none ${step >= 0 ? 'gap-0' : 'gap-2 sm:gap-4'}`}
       >
         {graphemes.map((g, i) => (
           <Tile key={i} grapheme={g} active={step >= i} />
