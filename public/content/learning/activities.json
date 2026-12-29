@@ -1,0 +1,2288 @@
+{
+  "activities": {
+    "components": {
+      "type": "flip-cards",
+      "title": "The three components",
+      "cards": [
+        {
+          "title": "Read",
+          "text": "Discover the joy of stories through storytelling and story play."
+        },
+        {
+          "title": "Play",
+          "text": "Explore story themes through engaging, hands-on activities."
+        },
+        {
+          "title": "Power Up",
+          "text": "Build reading confidence through bite-sized reading activities."
+        }
+      ]
+    },
+    "m1-match": {
+      "type": "match",
+      "title": "Match each component to its purpose",
+      "instruction": "Choose what each part of the curriculum helps children to do.",
+      "pairs": [
+        {
+          "left": "Read",
+          "right": "Discover the joy of stories"
+        },
+        {
+          "left": "Play",
+          "right": "Explore story themes through hands-on activities"
+        },
+        {
+          "left": "Power Up",
+          "right": "Build reading confidence through bite-sized activities"
+        }
+      ]
+    },
+    "m1-pathway": {
+      "type": "word-sort",
+      "title": "Junior or Senior?",
+      "instruction": "Place each part of the learning pathway.",
+      "categories": [
+        {
+          "id": "j",
+          "label": "Junior (ages 4–6)"
+        },
+        {
+          "id": "s",
+          "label": "Senior (ages 7–8)"
+        }
+      ],
+      "words": [
+        {
+          "text": "Digraphs",
+          "category": "j"
+        },
+        {
+          "text": "Consonant blends",
+          "category": "j"
+        },
+        {
+          "text": "Single-letter sounds",
+          "category": "j"
+        },
+        {
+          "text": "Alternative spellings",
+          "category": "s"
+        },
+        {
+          "text": "Advanced patterns",
+          "category": "s"
+        },
+        {
+          "text": "Foundational consolidation",
+          "category": "s"
+        }
+      ]
+    },
+    "terms": {
+      "type": "flip-cards",
+      "title": "Phonics terms",
+      "cards": [
+        {
+          "title": "Phoneme",
+          "text": "An individual sound in a spoken word."
+        },
+        {
+          "title": "Grapheme",
+          "text": "A letter or group of letters representing a sound."
+        },
+        {
+          "title": "Blending",
+          "text": "Combining individual sounds to read a word."
+        },
+        {
+          "title": "Segmenting",
+          "text": "Breaking a spoken word into individual sounds."
+        },
+        {
+          "title": "Decoding",
+          "text": "Applying knowledge of sounds and spelling patterns to read words."
+        },
+        {
+          "title": "Consonant",
+          "text": "A consonant letter or sound, depending on context."
+        },
+        {
+          "title": "Vowel",
+          "text": "A vowel letter or sound, depending on context."
+        },
+        {
+          "title": "Digraph",
+          "text": "Two letters representing one sound."
+        },
+        {
+          "title": "Trigraph",
+          "text": "Three letters representing one sound."
+        }
+      ]
+    },
+    "m2-terms": {
+      "type": "match",
+      "title": "Match each term to its definition",
+      "instruction": "Choose the definition of each term.",
+      "pairs": [
+        {
+          "left": "Phoneme",
+          "right": "An individual sound in a spoken word."
+        },
+        {
+          "left": "Grapheme",
+          "right": "A letter or group of letters representing a sound."
+        },
+        {
+          "left": "Blending",
+          "right": "Combining individual sounds to read a word."
+        },
+        {
+          "left": "Segmenting",
+          "right": "Breaking a spoken word into individual sounds."
+        },
+        {
+          "left": "Decoding",
+          "right": "Applying knowledge of sounds and spelling patterns to read words."
+        },
+        {
+          "left": "Digraph",
+          "right": "Two letters representing one sound."
+        },
+        {
+          "left": "Trigraph",
+          "right": "Three letters representing one sound."
+        }
+      ]
+    },
+    "m2-names": {
+      "type": "word-sort",
+      "title": "Letter name or letter sound?",
+      "instruction": "Decide whether each one is the name of a letter or its sound.",
+      "categories": [
+        {
+          "id": "n",
+          "label": "Letter name"
+        },
+        {
+          "id": "s",
+          "label": "Letter sound"
+        }
+      ],
+      "words": [
+        {
+          "text": "“ess”",
+          "category": "n"
+        },
+        {
+          "text": "“em”",
+          "category": "n"
+        },
+        {
+          "text": "“tee”",
+          "category": "n"
+        },
+        {
+          "text": "/s/",
+          "category": "s"
+        },
+        {
+          "text": "/m/",
+          "category": "s"
+        },
+        {
+          "text": "/t/",
+          "category": "s"
+        }
+      ]
+    },
+    "m2-listen": {
+      "type": "questions",
+      "title": "Which recording is the pure sound?",
+      "questionIds": [
+        "m2-pure-m",
+        "m2-pure-t"
+      ]
+    },
+    "flash-letters-1": {
+      "type": "flashcards",
+      "title": "Letter-Sound Group 1: hear each sound",
+      "entryIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n"
+      ]
+    },
+    "revise-letters-1": {
+      "type": "listen-pick",
+      "title": "Revision: listen and choose",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n"
+      ]
+    },
+    "flash-letters-2": {
+      "type": "flashcards",
+      "title": "Letter-Sound Group 2: hear each sound",
+      "entryIds": [
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d"
+      ]
+    },
+    "revise-letters-2": {
+      "type": "listen-pick",
+      "title": "Cumulative revision: Groups 1 to 2",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n",
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d"
+      ]
+    },
+    "flash-letters-3": {
+      "type": "flashcards",
+      "title": "Letter-Sound Group 3: hear each sound",
+      "entryIds": [
+        "g",
+        "o",
+        "u",
+        "l",
+        "f",
+        "b"
+      ]
+    },
+    "revise-letters-3": {
+      "type": "listen-pick",
+      "title": "Cumulative revision: Groups 1 to 3",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n",
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d",
+        "g",
+        "o",
+        "u",
+        "l",
+        "f",
+        "b"
+      ]
+    },
+    "flash-letters-4": {
+      "type": "flashcards",
+      "title": "Letter-Sound Group 4: hear each sound",
+      "entryIds": [
+        "j",
+        "z",
+        "w",
+        "v",
+        "y",
+        "x"
+      ]
+    },
+    "revise-letters-4": {
+      "type": "listen-pick",
+      "title": "Cumulative revision: Groups 1 to 4",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n",
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d",
+        "g",
+        "o",
+        "u",
+        "l",
+        "f",
+        "b",
+        "j",
+        "z",
+        "w",
+        "v",
+        "y",
+        "x"
+      ]
+    },
+    "m3-difficulties": {
+      "type": "flip-cards",
+      "title": "When a child…",
+      "cards": [
+        {
+          "title": "Confuses letter names and sounds",
+          "text": "Acknowledge the name, then model the sound: “That is its name. Its sound is /m/.”"
+        },
+        {
+          "title": "Confuses visually similar letters",
+          "text": "Place the two letters side by side, such as b and d. Compare their shapes and say each sound."
+        },
+        {
+          "title": "Forgets previously introduced sounds",
+          "text": "Return to a few familiar sounds at the start of the activity, and revisit them often through games."
+        },
+        {
+          "title": "Adds unnecessary sounds",
+          "text": "Model the pure sound again, without the extra “uh”, and invite the child to copy you."
+        }
+      ]
+    },
+    "m3-words": {
+      "type": "match",
+      "title": "Match letters to example words",
+      "instruction": "Choose the word that begins with each sound.",
+      "pairs": [
+        {
+          "left": "s",
+          "right": "sun"
+        },
+        {
+          "left": "p",
+          "right": "pan"
+        },
+        {
+          "left": "h",
+          "right": "hat"
+        },
+        {
+          "left": "m",
+          "right": "mat"
+        },
+        {
+          "left": "g",
+          "right": "goat"
+        },
+        {
+          "left": "u",
+          "right": "umbrella"
+        },
+        {
+          "left": "j",
+          "right": "jam"
+        },
+        {
+          "left": "w",
+          "right": "web"
+        }
+      ]
+    },
+    "m3-all": {
+      "type": "listen-pick",
+      "title": "Cumulative revision: all four groups",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n",
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d",
+        "g",
+        "o",
+        "u",
+        "l",
+        "f",
+        "b",
+        "j",
+        "z",
+        "w",
+        "v",
+        "y",
+        "x"
+      ]
+    },
+    "blend-vc": {
+      "type": "blending",
+      "title": "Blend two sounds",
+      "words": [
+        {
+          "wordId": "word-at",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-in",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-it",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-am",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-an",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-up",
+          "pattern": "VC word"
+        }
+      ]
+    },
+    "blend-cvc": {
+      "type": "blending",
+      "title": "Blend three sounds",
+      "words": [
+        {
+          "wordId": "word-sat",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-pin",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-cat",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-dog",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-hen",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-cup",
+          "pattern": "CVC word"
+        }
+      ]
+    },
+    "m4-boxes": {
+      "type": "build-word",
+      "title": "Complete the sound boxes",
+      "words": [
+        {
+          "wordId": "word-cat"
+        },
+        {
+          "wordId": "word-pin"
+        },
+        {
+          "wordId": "word-hen"
+        },
+        {
+          "wordId": "word-cup"
+        }
+      ]
+    },
+    "m4-difficulties": {
+      "type": "flip-cards",
+      "title": "When a child…",
+      "cards": [
+        {
+          "title": "Knows the sounds but cannot blend them",
+          "text": "Model bringing the sounds closer together, then do it together. Try a two-sound word first."
+        },
+        {
+          "title": "Forgets the first sound before the last",
+          "text": "Blend the first two sounds, then add the last one: “ca… cat”."
+        },
+        {
+          "title": "Adds unnecessary sounds",
+          "text": "Model pure sounds, without an added “uh”, and blend again."
+        },
+        {
+          "title": "Guesses instead of decoding",
+          "text": "Bring attention back to the letters: “Let's look at each sound.” Point from left to right."
+        }
+      ]
+    },
+    "m4-count": {
+      "type": "sound-count",
+      "title": "How many sounds are in each word?",
+      "words": [
+        {
+          "wordId": "word-up"
+        },
+        {
+          "wordId": "word-sat"
+        },
+        {
+          "wordId": "word-dog"
+        },
+        {
+          "wordId": "word-an"
+        }
+      ]
+    },
+    "m4-scenarios": {
+      "type": "questions",
+      "title": "Volunteer and child scenarios",
+      "questionIds": [
+        "m4-s1",
+        "m4-s2"
+      ]
+    },
+    "m5-sort": {
+      "type": "word-sort",
+      "title": "Sort by blend category",
+      "instruction": "Look for the consonant blend in each word, then place the word.",
+      "categories": [
+        {
+          "id": "l",
+          "label": "L-blend"
+        },
+        {
+          "id": "r",
+          "label": "R-blend"
+        },
+        {
+          "id": "s",
+          "label": "S-blend"
+        },
+        {
+          "id": "e",
+          "label": "End-blend"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-flag",
+          "category": "l"
+        },
+        {
+          "wordId": "word-plug",
+          "category": "l"
+        },
+        {
+          "wordId": "word-crab",
+          "category": "r"
+        },
+        {
+          "wordId": "word-trip",
+          "category": "r"
+        },
+        {
+          "wordId": "word-snap",
+          "category": "s"
+        },
+        {
+          "wordId": "word-swim",
+          "category": "s"
+        },
+        {
+          "wordId": "word-lamp",
+          "category": "e"
+        },
+        {
+          "wordId": "word-milk",
+          "category": "e"
+        }
+      ]
+    },
+    "m5-revise-sounds": {
+      "type": "listen-pick",
+      "title": "Listen and choose",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n",
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d",
+        "g",
+        "o",
+        "u",
+        "l",
+        "f",
+        "b",
+        "j",
+        "z",
+        "w",
+        "v",
+        "y",
+        "x"
+      ]
+    },
+    "m5-revise-blend": {
+      "type": "blending",
+      "title": "Blend VC and CVC words",
+      "words": [
+        {
+          "wordId": "word-it",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-up",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-dog",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-pin",
+          "pattern": "CVC word"
+        }
+      ]
+    },
+    "blend-l": {
+      "type": "blending",
+      "title": "Blend words with L-blends",
+      "words": [
+        {
+          "wordId": "word-black",
+          "pattern": "L-blend"
+        },
+        {
+          "wordId": "word-clap",
+          "pattern": "L-blend"
+        },
+        {
+          "wordId": "word-flag",
+          "pattern": "L-blend"
+        },
+        {
+          "wordId": "word-glad",
+          "pattern": "L-blend"
+        },
+        {
+          "wordId": "word-plug",
+          "pattern": "L-blend"
+        },
+        {
+          "wordId": "word-slip",
+          "pattern": "L-blend"
+        }
+      ]
+    },
+    "blend-r": {
+      "type": "blending",
+      "title": "Blend words with R-blends",
+      "words": [
+        {
+          "wordId": "word-brim",
+          "pattern": "R-blend"
+        },
+        {
+          "wordId": "word-crab",
+          "pattern": "R-blend"
+        },
+        {
+          "wordId": "word-drum",
+          "pattern": "R-blend"
+        },
+        {
+          "wordId": "word-frog",
+          "pattern": "R-blend"
+        },
+        {
+          "wordId": "word-grin",
+          "pattern": "R-blend"
+        },
+        {
+          "wordId": "word-press",
+          "pattern": "R-blend"
+        },
+        {
+          "wordId": "word-trip",
+          "pattern": "R-blend"
+        }
+      ]
+    },
+    "blend-s": {
+      "type": "blending",
+      "title": "Blend words with S-blends",
+      "words": [
+        {
+          "wordId": "word-scan",
+          "pattern": "S-blend"
+        },
+        {
+          "wordId": "word-skip",
+          "pattern": "S-blend"
+        },
+        {
+          "wordId": "word-smell",
+          "pattern": "S-blend"
+        },
+        {
+          "wordId": "word-snap",
+          "pattern": "S-blend"
+        },
+        {
+          "wordId": "word-spin",
+          "pattern": "S-blend"
+        },
+        {
+          "wordId": "word-stop",
+          "pattern": "S-blend"
+        },
+        {
+          "wordId": "word-swim",
+          "pattern": "S-blend"
+        }
+      ]
+    },
+    "blend-end": {
+      "type": "blending",
+      "title": "Blend words with end-blends",
+      "words": [
+        {
+          "wordId": "word-hand",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-tent",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-lamp",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-nest",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-lift",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-desk",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-milk",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-cold",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-belt",
+          "pattern": "End-blend"
+        },
+        {
+          "wordId": "word-help",
+          "pattern": "End-blend"
+        }
+      ]
+    },
+    "m5-build": {
+      "type": "build-word",
+      "title": "Build on a familiar word",
+      "words": [
+        {
+          "wordId": "word-slip",
+          "from": "lip"
+        },
+        {
+          "wordId": "word-stop",
+          "from": "top"
+        },
+        {
+          "wordId": "word-frog",
+          "from": "fog"
+        },
+        {
+          "wordId": "word-pant",
+          "from": "pan"
+        }
+      ]
+    },
+    "m5-highlight": {
+      "type": "highlight",
+      "title": "Find the consonant blend",
+      "instruction": "Select the letters that make the consonant blend, then check.",
+      "words": [
+        {
+          "wordId": "word-clap",
+          "pattern": "cl",
+          "note": "You can hear both /k/ and /l/."
+        },
+        {
+          "wordId": "word-drum",
+          "pattern": "dr",
+          "note": "You can hear both /d/ and /r/."
+        },
+        {
+          "wordId": "word-spin",
+          "pattern": "sp",
+          "note": "You can hear both /s/ and /p/."
+        },
+        {
+          "wordId": "word-nest",
+          "pattern": "st",
+          "note": "You can hear both /s/ and /t/ at the end."
+        }
+      ]
+    },
+    "m5-count": {
+      "type": "sound-count",
+      "title": "Count the individual sounds",
+      "words": [
+        {
+          "wordId": "word-flag"
+        },
+        {
+          "wordId": "word-hand"
+        },
+        {
+          "wordId": "word-black"
+        },
+        {
+          "wordId": "word-grin"
+        }
+      ]
+    },
+    "m5-omitted": {
+      "type": "questions",
+      "title": "Which sound was left out?",
+      "questionIds": [
+        "m5-o1",
+        "m5-o2",
+        "m5-o3"
+      ]
+    },
+    "m6-sort": {
+      "type": "word-sort",
+      "title": "Consonant blend or digraph?",
+      "instruction": "Look at the first two letters of each word. Do they make two sounds or one?",
+      "categories": [
+        {
+          "id": "b",
+          "label": "Consonant blend (two sounds)"
+        },
+        {
+          "id": "d",
+          "label": "Digraph (one sound)"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-stop",
+          "category": "b"
+        },
+        {
+          "wordId": "word-flag",
+          "category": "b"
+        },
+        {
+          "wordId": "word-crab",
+          "category": "b"
+        },
+        {
+          "wordId": "word-ship",
+          "category": "d"
+        },
+        {
+          "wordId": "word-chop",
+          "category": "d"
+        },
+        {
+          "wordId": "word-thin",
+          "category": "d"
+        }
+      ]
+    },
+    "flash-digraphs-1": {
+      "type": "flashcards",
+      "title": "Digraph Group 1: hear each sound",
+      "entryIds": [
+        "ai",
+        "oa",
+        "ie",
+        "ee",
+        "or"
+      ]
+    },
+    "blend-digraphs-1": {
+      "type": "blending",
+      "title": "Guided blending",
+      "words": [
+        {
+          "wordId": "word-rain",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-tail",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-boat",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-coat",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-pie",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-tie",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-feet",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-seed",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-fork",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-short",
+          "pattern": "Digraph"
+        }
+      ]
+    },
+    "revise-digraphs-1": {
+      "type": "listen-pick",
+      "title": "Revision: listen and choose",
+      "soundIds": [
+        "ai",
+        "oa",
+        "ie",
+        "ee",
+        "or"
+      ]
+    },
+    "flash-digraphs-2": {
+      "type": "flashcards",
+      "title": "Digraph Group 2: hear each sound",
+      "entryIds": [
+        "ng",
+        "oo",
+        "ch",
+        "sh",
+        "th"
+      ]
+    },
+    "blend-digraphs-2": {
+      "type": "blending",
+      "title": "Guided blending",
+      "words": [
+        {
+          "wordId": "word-ring",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-sing",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-moon",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-food",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-book",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-foot",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-chip",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-chop",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-ship",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-shop",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-thin",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-bath",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-this",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-that",
+          "pattern": "Digraph"
+        }
+      ]
+    },
+    "revise-digraphs-2": {
+      "type": "listen-pick",
+      "title": "Cumulative revision: Groups 1 to 2",
+      "soundIds": [
+        "ai",
+        "oa",
+        "ie",
+        "ee",
+        "or",
+        "ng",
+        "oo-long",
+        "oo-short",
+        "ch",
+        "sh",
+        "th-unvoiced",
+        "th-voiced"
+      ]
+    },
+    "flash-digraphs-3": {
+      "type": "flashcards",
+      "title": "Digraph Group 3: hear each sound",
+      "entryIds": [
+        "qu",
+        "oi",
+        "ue",
+        "er",
+        "ar"
+      ]
+    },
+    "blend-digraphs-3": {
+      "type": "blending",
+      "title": "Guided blending",
+      "words": [
+        {
+          "wordId": "word-quit",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-quiz",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-coin",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-boil",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-blue",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-cue",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-her",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-fern",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-car",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-farm",
+          "pattern": "Digraph"
+        }
+      ]
+    },
+    "revise-digraphs-3": {
+      "type": "listen-pick",
+      "title": "Cumulative revision: Groups 1 to 3",
+      "soundIds": [
+        "ai",
+        "oa",
+        "ie",
+        "ee",
+        "or",
+        "ng",
+        "oo-long",
+        "oo-short",
+        "ch",
+        "sh",
+        "th-unvoiced",
+        "th-voiced",
+        "qu",
+        "oi",
+        "ue",
+        "er",
+        "ar"
+      ]
+    },
+    "m6-difficulties": {
+      "type": "flip-cards",
+      "title": "When a child…",
+      "cards": [
+        {
+          "title": "Says each letter of a digraph separately",
+          "text": "Cover the rest of the word and point to both letters. “These two letters work together. They make one sound.” Then blend the word again."
+        },
+        {
+          "title": "Confuses similar letter combinations",
+          "text": "Place two words side by side, such as chip and ship. Compare the letters, say each sound and read both words."
+        }
+      ]
+    },
+    "m6-cons-sounds": {
+      "type": "listen-pick",
+      "title": "Revise sounds from every group",
+      "soundIds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n",
+        "c-k",
+        "e",
+        "h",
+        "r",
+        "m",
+        "d",
+        "g",
+        "o",
+        "u",
+        "l",
+        "f",
+        "b",
+        "j",
+        "z",
+        "w",
+        "v",
+        "y",
+        "x",
+        "ai",
+        "oa",
+        "ie",
+        "ee",
+        "or",
+        "ng",
+        "oo-long",
+        "oo-short",
+        "ch",
+        "sh",
+        "th-unvoiced",
+        "th-voiced",
+        "qu",
+        "oi",
+        "ue",
+        "er",
+        "ar"
+      ]
+    },
+    "m6-cons-blend": {
+      "type": "blending",
+      "title": "Blend words of increasing complexity",
+      "words": [
+        {
+          "wordId": "word-am",
+          "pattern": "VC word"
+        },
+        {
+          "wordId": "word-hen",
+          "pattern": "CVC word"
+        },
+        {
+          "wordId": "word-drum",
+          "pattern": "Consonant blend"
+        },
+        {
+          "wordId": "word-belt",
+          "pattern": "Consonant blend"
+        },
+        {
+          "wordId": "word-farm",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-chop",
+          "pattern": "Digraph"
+        }
+      ]
+    },
+    "m6-highlight": {
+      "type": "highlight",
+      "title": "Highlight the digraph",
+      "instruction": "Select the two letters that work together, then check.",
+      "words": [
+        {
+          "wordId": "word-boat",
+          "pattern": "oa",
+          "note": "oa represents one sound."
+        },
+        {
+          "wordId": "word-ring",
+          "pattern": "ng",
+          "note": "ng represents one sound."
+        },
+        {
+          "wordId": "word-seed",
+          "pattern": "ee",
+          "note": "ee represents one sound."
+        },
+        {
+          "wordId": "word-coin",
+          "pattern": "oi",
+          "note": "oi represents one sound."
+        },
+        {
+          "wordId": "word-fern",
+          "pattern": "er",
+          "note": "er represents one sound."
+        }
+      ]
+    },
+    "m6-count": {
+      "type": "sound-count",
+      "title": "Count the individual sounds",
+      "words": [
+        {
+          "wordId": "word-ship"
+        },
+        {
+          "wordId": "word-boat"
+        },
+        {
+          "wordId": "word-stop"
+        },
+        {
+          "wordId": "word-short"
+        },
+        {
+          "wordId": "word-quiz"
+        }
+      ]
+    },
+    "m6-blend": {
+      "type": "blending",
+      "title": "Cumulative blending",
+      "words": [
+        {
+          "wordId": "word-tail",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-coat",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-seed",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-fork",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-coin",
+          "pattern": "Digraph"
+        },
+        {
+          "wordId": "word-her",
+          "pattern": "Digraph"
+        }
+      ]
+    },
+    "flash-ea": {
+      "type": "flashcards",
+      "title": "Hear the sound",
+      "entryIds": [
+        "ea"
+      ]
+    },
+    "blend-ea": {
+      "type": "blending",
+      "title": "Guided blending",
+      "words": [
+        {
+          "wordId": "word-leaf",
+          "pattern": "ea pattern"
+        },
+        {
+          "wordId": "word-meat",
+          "pattern": "ea pattern"
+        },
+        {
+          "wordId": "word-seat",
+          "pattern": "ea pattern"
+        },
+        {
+          "wordId": "word-team",
+          "pattern": "ea pattern"
+        }
+      ]
+    },
+    "flash-ph": {
+      "type": "flashcards",
+      "title": "Hear the sound",
+      "entryIds": [
+        "ph"
+      ]
+    },
+    "blend-ph": {
+      "type": "blending",
+      "title": "Guided blending",
+      "words": [
+        {
+          "wordId": "word-phone",
+          "pattern": "ph pattern"
+        },
+        {
+          "wordId": "word-photo",
+          "pattern": "ph pattern"
+        },
+        {
+          "wordId": "word-graph",
+          "pattern": "ph pattern"
+        }
+      ]
+    },
+    "flash-igh": {
+      "type": "flashcards",
+      "title": "Hear the sound",
+      "entryIds": [
+        "igh"
+      ]
+    },
+    "blend-igh": {
+      "type": "blending",
+      "title": "Guided blending",
+      "words": [
+        {
+          "wordId": "word-night",
+          "pattern": "igh pattern"
+        },
+        {
+          "wordId": "word-light",
+          "pattern": "igh pattern"
+        },
+        {
+          "wordId": "word-right",
+          "pattern": "igh pattern"
+        }
+      ]
+    },
+    "build-ck": {
+      "type": "build-word",
+      "title": "Build words with ck",
+      "words": [
+        {
+          "wordId": "word-duck"
+        },
+        {
+          "wordId": "word-back"
+        },
+        {
+          "wordId": "word-pick"
+        },
+        {
+          "wordId": "word-sock"
+        },
+        {
+          "wordId": "word-neck"
+        }
+      ]
+    },
+    "spell-ck": {
+      "type": "questions",
+      "title": "Choose the spelling",
+      "questionIds": [
+        "m7-sp-sock",
+        "m7-sp-milk"
+      ]
+    },
+    "sort-floss": {
+      "type": "word-sort",
+      "title": "Sort by doubled letters",
+      "instruction": "Place each word under its spelling.",
+      "categories": [
+        {
+          "id": "ff",
+          "label": "ff"
+        },
+        {
+          "id": "ll",
+          "label": "ll"
+        },
+        {
+          "id": "ss",
+          "label": "ss"
+        },
+        {
+          "id": "zz",
+          "label": "zz"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-puff",
+          "category": "ff"
+        },
+        {
+          "wordId": "word-cliff",
+          "category": "ff"
+        },
+        {
+          "wordId": "word-bell",
+          "category": "ll"
+        },
+        {
+          "wordId": "word-hill",
+          "category": "ll"
+        },
+        {
+          "wordId": "word-miss",
+          "category": "ss"
+        },
+        {
+          "wordId": "word-dress",
+          "category": "ss"
+        },
+        {
+          "wordId": "word-buzz",
+          "category": "zz"
+        },
+        {
+          "wordId": "word-fizz",
+          "category": "zz"
+        }
+      ]
+    },
+    "magic-e": {
+      "type": "magic-e",
+      "title": "Add or remove Magic e",
+      "note": "Some common words do not follow this pattern. In have and give, the final e does not make the vowel long.",
+      "pairs": [
+        {
+          "baseId": "word-cap",
+          "withEId": "word-cape",
+          "vowel": "a"
+        },
+        {
+          "baseId": "word-kit",
+          "withEId": "word-kite",
+          "vowel": "i"
+        },
+        {
+          "baseId": "word-hop",
+          "withEId": "word-hope",
+          "vowel": "o"
+        },
+        {
+          "baseId": "word-cub",
+          "withEId": "word-cube",
+          "vowel": "u"
+        }
+      ]
+    },
+    "apply-advanced": {
+      "type": "blending",
+      "title": "Blend words with all six patterns",
+      "words": [
+        {
+          "wordId": "word-team",
+          "pattern": "ea pattern"
+        },
+        {
+          "wordId": "word-graph",
+          "pattern": "ph pattern"
+        },
+        {
+          "wordId": "word-right",
+          "pattern": "igh pattern"
+        },
+        {
+          "wordId": "word-neck",
+          "pattern": "ck spelling rule"
+        },
+        {
+          "wordId": "word-fizz",
+          "pattern": "FLOSS rule"
+        },
+        {
+          "wordId": "word-cape",
+          "pattern": "Magic e"
+        }
+      ]
+    },
+    "m7-highlight": {
+      "type": "highlight",
+      "title": "Highlight the pattern",
+      "instruction": "Select the letters that form the pattern, then check.",
+      "words": [
+        {
+          "wordId": "word-meat",
+          "pattern": "ea",
+          "note": "ea represents the long e sound."
+        },
+        {
+          "wordId": "word-photo",
+          "pattern": "ph",
+          "note": "ph represents the /f/ sound."
+        },
+        {
+          "wordId": "word-light",
+          "pattern": "igh",
+          "note": "igh represents the long i sound."
+        },
+        {
+          "wordId": "word-back",
+          "pattern": "ck",
+          "note": "ck represents the /k/ sound."
+        },
+        {
+          "wordId": "word-dress",
+          "pattern": "ss",
+          "note": "ss represents one consonant sound."
+        },
+        {
+          "wordId": "word-kite",
+          "pattern": "i_e",
+          "note": "The final e changes the sound of i."
+        }
+      ]
+    },
+    "m7-match": {
+      "type": "match",
+      "title": "Match each pattern to its sound",
+      "instruction": "Choose the sound that each pattern represents.",
+      "pairs": [
+        {
+          "left": "ea, as in leaf",
+          "right": "Long e sound"
+        },
+        {
+          "left": "ph, as in phone",
+          "right": "/f/ sound"
+        },
+        {
+          "left": "igh, as in night",
+          "right": "Long i sound"
+        },
+        {
+          "left": "ck, as in duck",
+          "right": "/k/ sound"
+        },
+        {
+          "left": "zz, as in buzz",
+          "right": "/z/ sound"
+        }
+      ]
+    },
+    "m7-spell": {
+      "type": "questions",
+      "title": "Select the appropriate spelling",
+      "questionIds": [
+        "m7-sp-hill",
+        "m7-sp-graph"
+      ]
+    },
+    "m7-compare": {
+      "type": "word-sort",
+      "title": "Compare word pairs",
+      "instruction": "Read each word aloud. Does it have a short or a long vowel sound?",
+      "categories": [
+        {
+          "id": "s",
+          "label": "Short vowel"
+        },
+        {
+          "id": "l",
+          "label": "Long vowel"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-cap",
+          "category": "s"
+        },
+        {
+          "wordId": "word-hop",
+          "category": "s"
+        },
+        {
+          "wordId": "word-cub",
+          "category": "s"
+        },
+        {
+          "wordId": "word-cape",
+          "category": "l"
+        },
+        {
+          "wordId": "word-hope",
+          "category": "l"
+        },
+        {
+          "wordId": "word-cube",
+          "category": "l"
+        }
+      ]
+    },
+    "m7-unfamiliar": {
+      "type": "blending",
+      "title": "Blend less familiar words",
+      "words": [
+        {
+          "wordId": "word-seat",
+          "pattern": "Mixed patterns"
+        },
+        {
+          "wordId": "word-light",
+          "pattern": "Mixed patterns"
+        },
+        {
+          "wordId": "word-cliff",
+          "pattern": "Mixed patterns"
+        },
+        {
+          "wordId": "word-pick",
+          "pattern": "Mixed patterns"
+        },
+        {
+          "wordId": "word-miss",
+          "pattern": "Mixed patterns"
+        }
+      ]
+    },
+    "sort-ai-ay": {
+      "type": "word-sort",
+      "title": "Sort ai and ay",
+      "instruction": "Sort the words by spelling.",
+      "categories": [
+        {
+          "id": "ai",
+          "label": "ai"
+        },
+        {
+          "id": "ay",
+          "label": "ay"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-rain",
+          "category": "ai"
+        },
+        {
+          "wordId": "word-train",
+          "category": "ai"
+        },
+        {
+          "wordId": "word-tail",
+          "category": "ai"
+        },
+        {
+          "wordId": "word-day",
+          "category": "ay"
+        },
+        {
+          "wordId": "word-play",
+          "category": "ay"
+        },
+        {
+          "wordId": "word-stay",
+          "category": "ay"
+        }
+      ]
+    },
+    "sort-oi-oy": {
+      "type": "word-sort",
+      "title": "Sort oi and oy",
+      "instruction": "Sort the words by spelling.",
+      "categories": [
+        {
+          "id": "oi",
+          "label": "oi"
+        },
+        {
+          "id": "oy",
+          "label": "oy"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-coin",
+          "category": "oi"
+        },
+        {
+          "wordId": "word-boil",
+          "category": "oi"
+        },
+        {
+          "wordId": "word-soil",
+          "category": "oi"
+        },
+        {
+          "wordId": "word-boy",
+          "category": "oy"
+        },
+        {
+          "wordId": "word-toy",
+          "category": "oy"
+        },
+        {
+          "wordId": "word-joy",
+          "category": "oy"
+        }
+      ]
+    },
+    "sort-er-ir-ur": {
+      "type": "word-sort",
+      "title": "Sort er, ir and ur",
+      "instruction": "Sort the words by spelling.",
+      "categories": [
+        {
+          "id": "er",
+          "label": "er"
+        },
+        {
+          "id": "ir",
+          "label": "ir"
+        },
+        {
+          "id": "ur",
+          "label": "ur"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-her",
+          "category": "er"
+        },
+        {
+          "wordId": "word-fern",
+          "category": "er"
+        },
+        {
+          "wordId": "word-bird",
+          "category": "ir"
+        },
+        {
+          "wordId": "word-girl",
+          "category": "ir"
+        },
+        {
+          "wordId": "word-turn",
+          "category": "ur"
+        },
+        {
+          "wordId": "word-burn",
+          "category": "ur"
+        }
+      ]
+    },
+    "sort-or-al-au-aw": {
+      "type": "word-sort",
+      "title": "Sort or, al, au and aw",
+      "instruction": "Sort the words by spelling.",
+      "categories": [
+        {
+          "id": "or",
+          "label": "or"
+        },
+        {
+          "id": "al",
+          "label": "al"
+        },
+        {
+          "id": "au",
+          "label": "au"
+        },
+        {
+          "id": "aw",
+          "label": "aw"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-fork",
+          "category": "or"
+        },
+        {
+          "wordId": "word-short",
+          "category": "or"
+        },
+        {
+          "wordId": "word-walk",
+          "category": "al"
+        },
+        {
+          "wordId": "word-talk",
+          "category": "al"
+        },
+        {
+          "wordId": "word-haul",
+          "category": "au"
+        },
+        {
+          "wordId": "word-paul",
+          "category": "au"
+        },
+        {
+          "wordId": "word-saw",
+          "category": "aw"
+        },
+        {
+          "wordId": "word-draw",
+          "category": "aw"
+        }
+      ]
+    },
+    "sort-ew": {
+      "type": "word-sort",
+      "title": "Sort the two sounds of ew",
+      "instruction": "Read each word aloud, then sort it by pronunciation.",
+      "categories": [
+        {
+          "id": "oo",
+          "label": "Long oo sound"
+        },
+        {
+          "id": "yoo",
+          "label": "/yoo/ sound"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-grew",
+          "category": "oo"
+        },
+        {
+          "wordId": "word-flew",
+          "category": "oo"
+        },
+        {
+          "wordId": "word-chew",
+          "category": "oo"
+        },
+        {
+          "wordId": "word-few",
+          "category": "yoo"
+        },
+        {
+          "wordId": "word-pew",
+          "category": "yoo"
+        }
+      ]
+    },
+    "sort-ow": {
+      "type": "word-sort",
+      "title": "Sort the two sounds of ow",
+      "instruction": "Read each word aloud, then sort it by pronunciation.",
+      "categories": [
+        {
+          "id": "snow",
+          "label": "As in snow"
+        },
+        {
+          "id": "cow",
+          "label": "As in cow"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-grow",
+          "category": "snow"
+        },
+        {
+          "wordId": "word-show",
+          "category": "snow"
+        },
+        {
+          "wordId": "word-now",
+          "category": "cow"
+        },
+        {
+          "wordId": "word-brown",
+          "category": "cow"
+        }
+      ]
+    },
+    "sort-y": {
+      "type": "word-sort",
+      "title": "Sort the four sounds of y",
+      "instruction": "Read each word aloud, then sort it by the sound of y.",
+      "categories": [
+        {
+          "id": "c",
+          "label": "Consonant sound"
+        },
+        {
+          "id": "e",
+          "label": "Long e sound"
+        },
+        {
+          "id": "i",
+          "label": "Long i sound"
+        },
+        {
+          "id": "s",
+          "label": "Short i sound"
+        }
+      ],
+      "words": [
+        {
+          "wordId": "word-yes",
+          "category": "c"
+        },
+        {
+          "wordId": "word-yellow",
+          "category": "c"
+        },
+        {
+          "wordId": "word-happy",
+          "category": "e"
+        },
+        {
+          "wordId": "word-funny",
+          "category": "e"
+        },
+        {
+          "wordId": "word-my",
+          "category": "i"
+        },
+        {
+          "wordId": "word-fly",
+          "category": "i"
+        },
+        {
+          "wordId": "word-gym",
+          "category": "s"
+        },
+        {
+          "wordId": "word-myth",
+          "category": "s"
+        }
+      ]
+    },
+    "flash-ai-ay": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "ai-ay"
+      ]
+    },
+    "flash-oi-oy": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "oi-oy"
+      ]
+    },
+    "flash-er-ir-ur": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "er-ir-ur"
+      ]
+    },
+    "flash-or-al-au-aw": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "or-al-au-aw"
+      ]
+    },
+    "flash-ew": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "ew"
+      ]
+    },
+    "flash-ow": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "ow"
+      ]
+    },
+    "flash-y-four": {
+      "type": "flashcards",
+      "title": "Listen and compare",
+      "entryIds": [
+        "y-four"
+      ]
+    },
+    "m8-match": {
+      "type": "match",
+      "title": "Match alternative spellings",
+      "instruction": "Choose the spelling that can represent the same sound.",
+      "pairs": [
+        {
+          "left": "ai, as in rain",
+          "right": "ay, as in play"
+        },
+        {
+          "left": "oi, as in coin",
+          "right": "oy, as in toy"
+        },
+        {
+          "left": "er, as in her",
+          "right": "ur, as in turn"
+        },
+        {
+          "left": "or, as in fork",
+          "right": "aw, as in saw"
+        }
+      ]
+    },
+    "m8-same-spelling": {
+      "type": "word-sort",
+      "title": "Same spelling, same sound?",
+      "instruction": "Read each pair aloud. Do the matching letters make the same sound in both words?",
+      "categories": [
+        {
+          "id": "same",
+          "label": "Same sound"
+        },
+        {
+          "id": "diff",
+          "label": "Different sounds"
+        }
+      ],
+      "words": [
+        {
+          "text": "snow and grow",
+          "category": "same"
+        },
+        {
+          "text": "cow and now",
+          "category": "same"
+        },
+        {
+          "text": "snow and cow",
+          "category": "diff"
+        },
+        {
+          "text": "yes and happy",
+          "category": "diff"
+        }
+      ]
+    },
+    "m8-unfamiliar": {
+      "type": "blending",
+      "title": "Decode less familiar words",
+      "words": [
+        {
+          "wordId": "word-joy",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-burn",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-draw",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-soil",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-stay",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-bird",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-grow",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-brown",
+          "pattern": "Alternative spellings and sounds"
+        },
+        {
+          "wordId": "word-fly",
+          "pattern": "Alternative spellings and sounds"
+        }
+      ]
+    },
+    "m8-scenarios": {
+      "type": "questions",
+      "title": "Volunteer and child scenarios",
+      "questionIds": [
+        "m8-s1",
+        "m8-s2"
+      ]
+    },
+    "m9-strategies": {
+      "type": "flip-cards",
+      "title": "When a child…",
+      "cards": [
+        {
+          "title": "Needs more letter-sound practice",
+          "text": "Revise a few sounds at a time with sound cards. Connect each one to a familiar word and revisit it often."
+        },
+        {
+          "title": "Has difficulty blending",
+          "text": "Return to VC words. Model bringing the sounds closer together, then blend with the child."
+        },
+        {
+          "title": "Omits sounds in consonant blends",
+          "text": "Build from a familiar word, such as lip to slip, and point to the sound that was left out."
+        },
+        {
+          "title": "Says digraphs as separate letters",
+          "text": "Point to both letters together and say one sound before blending the word."
+        },
+        {
+          "title": "Struggles with advanced patterns",
+          "text": "Focus on one pattern at a time. Highlight it in the word before reading."
+        },
+        {
+          "title": "Needs additional challenges",
+          "text": "Offer longer words, or ask the child to find the same pattern in a storybook."
+        },
+        {
+          "title": "Lacks confidence reading aloud",
+          "text": "Read together first, praise effort and let the child choose when to try alone."
+        }
+      ]
+    },
+    "m9-junior": {
+      "type": "questions",
+      "title": "Junior scenarios",
+      "questionIds": [
+        "m9-j1",
+        "m9-j2"
+      ]
+    },
+    "m9-senior": {
+      "type": "questions",
+      "title": "Senior scenarios",
+      "questionIds": [
+        "m9-s1",
+        "m9-s2"
+      ]
+    },
+    "m9-effective": {
+      "type": "word-sort",
+      "title": "Identify effective responses",
+      "instruction": "Would each response help a child who has made a mistake?",
+      "categories": [
+        {
+          "id": "y",
+          "label": "Helpful"
+        },
+        {
+          "id": "n",
+          "label": "Less helpful"
+        }
+      ],
+      "words": [
+        {
+          "text": "“Let's look at the sounds again.”",
+          "category": "y"
+        },
+        {
+          "text": "“That was easy. Try harder.”",
+          "category": "n"
+        },
+        {
+          "text": "“Take your time.”",
+          "category": "y"
+        },
+        {
+          "text": "“Your friend knows this one.”",
+          "category": "n"
+        },
+        {
+          "text": "“What sounds do you recognise?”",
+          "category": "y"
+        }
+      ]
+    },
+    "m9-match": {
+      "type": "match",
+      "title": "Match each difficulty to a strategy",
+      "instruction": "Choose a suitable strategy for each difficulty.",
+      "pairs": [
+        {
+          "left": "Cannot blend three sounds yet",
+          "right": "Return to two-sound words and blend together"
+        },
+        {
+          "left": "Leaves out a consonant in a blend",
+          "right": "Build from a familiar word, such as lip to slip"
+        },
+        {
+          "left": "Says sh as two separate sounds",
+          "right": "Point to both letters and say one sound"
+        },
+        {
+          "left": "Is nervous about reading aloud",
+          "right": "Read together first and praise effort"
+        }
+      ]
+    },
+    "m9-checklist": {
+      "type": "checklist",
+      "title": "Session preparation checklist",
+      "instruction": "Use this list before each Power Up session. Your ticks are not saved.",
+      "items": [
+        "I have reviewed the session's learning objectives.",
+        "I have revisited the target sounds and spelling patterns.",
+        "I have practised the example words aloud.",
+        "I am familiar with the activity instructions and materials."
+      ]
+    }
+  }
+}

@@ -1,0 +1,1037 @@
+{
+  "segments": [
+    {
+      "id": "storytelling",
+      "title": "Read",
+      "description": "Reading aloud and storytelling with a group."
+    },
+    {
+      "id": "power_up",
+      "title": "Power Up",
+      "description": "Helping children with letter sounds, blending and spelling patterns."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "welcome-to-storytelling",
+      "segment": "storytelling",
+      "title": "Welcome to Storytelling",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You're about to read to a group of restless 5-year-olds for the first time. What would you do to settle them before you start?",
+          "question": "What would you do?",
+          "explanation": "A prop and a guessing question give restless children something to focus on. Lowering your voice, rather than competing with their noise, makes them quieten down to hear you. Wait for quiet before you begin.",
+          "options": [
+            {
+              "text": "Hold up the book, ask a guessing question about the cover, and wait quietly with a calm, low voice until they settle.",
+              "correct": true
+            },
+            {
+              "text": "Raise your voice so everyone can hear you over the noise, and ask them to stop talking.",
+              "correct": false
+            },
+            {
+              "text": "Start reading straight away; the story will catch their attention once it gets going.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Settle a restless group and open a read-aloud so children are ready to listen.",
+        "setting": "A group of eight 5-year-olds is sitting on the mat. They are wriggly and chatty after snack time. You have \"The Three Little Pigs\" as a big picture book.",
+        "steps": [
+          {
+            "task": "Decide exactly what you would say and do to get the group's attention before you open the book.",
+            "example": "I sit down, hold up the closed book and wait. In a low, calm voice I say: “I have a story about three brothers and somebody with very big breath. I'm waiting for everyone's listening ears.” I look at each child and smile when they settle.",
+            "children": "The chatting fades as children notice the book. The child rolling on the mat sits up to see the cover. A raised voice would have made them louder.",
+            "lookFor": [
+              "A calm, lowered voice rather than competing with the noise",
+              "Using the book as a prop to draw focus",
+              "Waiting for quiet and making eye contact before starting"
+            ]
+          },
+          {
+            "task": "Introduce the book: show the cover and ask the children one guessing question about it.",
+            "example": "“Look at the cover. What do you think these three pigs are going to build?”",
+            "children": "Several children call out guesses at once. One tells you about their own pet pig. A short “I'd love to hear about that after the story” brings everyone back.",
+            "lookFor": [
+              "An open guessing question about the cover"
+            ]
+          },
+          {
+            "task": "Read the first line or two of the story aloud and describe how you use your voice and face.",
+            "example": "“Once upon a time, there were three little pigs who set off to build homes of their own.” I open my eyes wide, slow down on “three little pigs” and look round the group.",
+            "children": "The children go quiet and lean in when your voice and face show that you are enjoying the story.",
+            "lookFor": [
+              "An expressive opening that shows enthusiasm for the story"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "the-cap-technique-the-3ps",
+      "segment": "storytelling",
+      "title": "The C.A.P Technique & the 3Ps",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You're reading a story with a big scary bear and a tiny mouse. How would you use the C.A.P Technique and the 3Ps to bring them to life?",
+          "question": "What would you do?",
+          "explanation": "Distinct voices and expressions (Characterisation and Animation) help children tell the characters apart, and the 3Ps (clear pronunciation, well-timed pauses and good projection) build suspense so everyone can follow. Small, consistent shifts are enough; there's no need to overdo it.",
+          "options": [
+            {
+              "text": "Give the bear a deep, slow voice and the mouse a high, quick one, match your expressions and gestures to the action, and pause at suspenseful moments.",
+              "correct": true
+            },
+            {
+              "text": "Read in a clear, even voice for both characters so the children can follow every word.",
+              "correct": false
+            },
+            {
+              "text": "Act out the bear loudly and dramatically to make it as scary and exciting as possible.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Use characterisation, animation and the 3Ps to bring two contrasting characters to life.",
+        "setting": "A group of seven 5- and 6-year-olds is on the mat. You are reading \"The Lion and the Mouse\": a big, proud lion catches a tiny mouse, lets it go, and is later rescued by it.",
+        "steps": [
+          {
+            "task": "Say the lion's line \"Who dares to wake me?\" and describe the voice, face and gestures you would use.",
+            "example": "“WHO dares to wake me?” I use a deep, slow voice, frown, sit up tall and spread my hands like big paws.",
+            "children": "The children go still for the booming lion. A few pull back and grin.",
+            "lookFor": [
+              "Clearly different voices for the lion (deep, slow) and the mouse (high, quick)",
+              "Facial expressions and gestures that match each character's feelings"
+            ]
+          },
+          {
+            "task": "Say the mouse's reply \"Please let me go, and one day I will help you!\" and describe how it sounds different from the lion.",
+            "example": "“Please let me go, and one day I will help you!” I use a quick, high voice, hunch my shoulders and hold my hands close to my chest.",
+            "children": "The children giggle at the squeaky voice. If both voices sound the same, a child asks, “Who's talking now?”",
+            "lookFor": [
+              "Clearly different voices for the lion (deep, slow) and the mouse (high, quick)",
+              "Facial expressions and gestures that match each character's feelings",
+              "Variation in tone, pace and volume (animation)"
+            ]
+          },
+          {
+            "task": "The lion is caught in a hunter's net. Read that moment aloud and show where you would pause and how you would project.",
+            "example": "“The lion pulled and pulled, but the net only grew tighter. And then… he heard a tiny sound.” I pause after “then”, look around the group, and speak clearly enough for the children at the back.",
+            "children": "They lean in during the pause and whisper, “It's the mouse!” Rushing past this moment gets little reaction.",
+            "lookFor": [
+              "A well-placed pause to build suspense",
+              "Clear pronunciation and a voice that reaches the back of the group"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "reading-aloud-techniques",
+      "segment": "storytelling",
+      "title": "Reading Aloud Techniques",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You've been given a new storybook to read at tomorrow's session but you haven't read it yet. What would you do to prepare?",
+          "question": "What would you do?",
+          "explanation": "Knowing the plot, characters and feelings lets you read with confidence. Practising aloud helps you decide on voices and where to pause, and planning questions makes the session interactive. The preparation checklist helps you cover everything.",
+          "options": [
+            {
+              "text": "Read the whole story beforehand, practise it aloud with character voices and pauses, and plan a question or two to ask.",
+              "correct": true
+            },
+            {
+              "text": "Skim the first few pages so you know roughly what it's about, and read the rest fresh with the children.",
+              "correct": false
+            },
+            {
+              "text": "Don't read it in advance, so your reactions during the session are genuine and spontaneous.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Prepare a new picture book and deliver the opening of a read-aloud using the preparation checklist.",
+        "setting": "Tomorrow you will read \"Goldilocks and the Three Bears\" to a group of eight 5-year-olds. You have the book in front of you now.",
+        "steps": [
+          {
+            "task": "List how you would prepare the book tonight: what you would check, practise and plan.",
+            "example": "I read the whole story and think about how each character feels. I practise it aloud with a deep, a medium and a small voice for the bears. I mark where to pause, plan one question and check that I can hold the book so that everyone can see.",
+            "children": "The preparation shows the next day. You can look up at the children more often, because you know what comes next.",
+            "lookFor": [
+              "Reading the whole story beforehand and understanding the characters' feelings",
+              "Practising aloud, including voices for the three bears",
+              "A planned question to ask"
+            ]
+          },
+          {
+            "task": "Name one moment where you would pause for suspense and one place the children could join in.",
+            "example": "I would pause just before the bears find Goldilocks in the bed. The children can join in with “Who's been eating my porridge?”",
+            "children": "Once invited, the children join in with the repeated line and get louder each time.",
+            "lookFor": [
+              "A planned suspense moment and a join-in moment (e.g. \"Who's been eating my porridge?\")"
+            ]
+          },
+          {
+            "task": "It's the session. Read the opening aloud and describe your pace, eye contact and how you hold the book.",
+            "example": "“Once upon a time, three bears lived in a little house in the woods.” I read slowly, look up at the end of each sentence and turn the book so that the children on both sides can see.",
+            "children": "The children settle when they can see the pictures. If the book is hidden or the reading is fast, those at the edge shuffle forward and ask to see.",
+            "lookFor": [
+              "A steady pace, eye contact, and the book turned so every child can see"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "engaging-children-through-questions",
+      "segment": "storytelling",
+      "title": "Engaging Children Through Questions",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You're halfway through a story and the children seem to be losing focus. What kind of question could you ask to bring them back in?",
+          "question": "What would you do?",
+          "explanation": "A prediction or 'find it' question pulls children back into the story by getting them thinking and looking. Adjust based on their response: build on eager answers, or ask a more specific question about the pictures if they're still distracted.",
+          "options": [
+            {
+              "text": "Ask a 'during reading' question, like 'What do you think happens next?' or 'Can you find the hidden bird?'",
+              "correct": true
+            },
+            {
+              "text": "Stop and remind the children that they need to listen quietly until the end of the story.",
+              "correct": false
+            },
+            {
+              "text": "Read faster so you reach the exciting part before they lose interest completely.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Use questions before, during and after reading to keep a group involved.",
+        "setting": "A group of eight 5-year-olds is on the mat. You are about to read \"The Gingerbread Man\".",
+        "steps": [
+          {
+            "task": "Ask a 'before reading' question about the cover or title.",
+            "example": "“Look at the gingerbread man on the cover. Where do you think he is running to?”",
+            "children": "Hands go up with different ideas. One child starts talking about a birthday cake, and a quick “Maybe there is cake in this story too. Let's find out!” brings them back.",
+            "lookFor": [
+              "Open questions that invite guesses, not yes/no answers"
+            ]
+          },
+          {
+            "task": "You're halfway through and the gingerbread man meets the fox. Several children are losing focus. Ask a 'during reading' question to bring them back.",
+            "example": "“Uh-oh, here comes a fox. What do you think the fox is planning? Can you find his eyes in the picture?”",
+            "children": "The two children at the back stop poking each other to search the picture. If they stay distracted, ask them a more specific question about what they can see.",
+            "lookFor": [
+              "A prediction or 'find it' question during reading to re-engage the group",
+              "Building on children's answers, and adjusting if they stay distracted"
+            ]
+          },
+          {
+            "task": "The story has ended. Ask an 'after reading' question that gets children to reflect on the story or their feelings.",
+            "example": "“Should the gingerbread man have trusted the fox? What would you have done?” When a child says “No”, I ask, “What makes you think that?”",
+            "children": "The first answers are short. A follow-up question helps children to say more.",
+            "lookFor": [
+              "An after-reading question about choices or feelings (e.g. \"Should he have trusted the fox?\")",
+              "Building on children's answers, and adjusting if they stay distracted"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "communication-behaviour-management",
+      "segment": "storytelling",
+      "title": "Communication & Behaviour Management",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child in your group keeps calling out and interrupting while you're reading. Which approach is most positive and constructive?",
+          "question": "What would you do?",
+          "explanation": "Positive redirection acknowledges the child's enthusiasm while guiding them towards taking turns. It keeps the mood warm and doesn't discourage them from joining in, which a sharp 'stop interrupting' can do.",
+          "options": [
+            {
+              "text": "Say: 'I love your excitement, but let's take turns talking so everyone can share.'",
+              "correct": true
+            },
+            {
+              "text": "Say firmly: 'Stop interrupting, please. It's not your turn.'",
+              "correct": false
+            },
+            {
+              "text": "Ignore the calling out and keep reading so it doesn't disrupt the story further.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Use positive communication to handle common behaviour during a read-aloud.",
+        "setting": "You are reading to a group of eight 5-year-olds. The session is going well, but some behaviour needs handling.",
+        "steps": [
+          {
+            "task": "One child keeps calling out answers before others can speak. Decide what you would say.",
+            "example": "“I love your excitement! Let's take turns, so that everyone can share. I'll come to you after Mei.”",
+            "children": "The child waits, then beams when their turn comes. A sharp tone would have made them sulk and go quiet.",
+            "lookFor": [
+              "A warm, calm tone",
+              "Acknowledging the child's feeling before guiding them",
+              "Clear, simple instructions"
+            ]
+          },
+          {
+            "task": "Another child has turned away and is picking at the carpet. Decide how you would bring them back in.",
+            "example": "“I need a helper. Could you turn the page for me and tell us what you see?”",
+            "children": "The child looks up and shuffles closer. Having a job to do draws them back into the story.",
+            "lookFor": [
+              "Positive redirection towards the behaviour you want, not punishment",
+              "Giving a child a role (e.g. turning the page) to channel energy"
+            ]
+          },
+          {
+            "task": "Two children start making loud animal noises during a quiet part of the story. Plan your response.",
+            "example": "“Those are brilliant animal sounds. This part is quiet, so let's use quiet voices. You can roar with me when the lion comes back.” When they settle: “Thank you for using your quiet voices.”",
+            "children": "The pair stop, giggle and wait for their moment to roar.",
+            "lookFor": [
+              "Positive redirection towards the behaviour you want, not punishment",
+              "Specific praise when children respond well"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "preparing-for-your-first-session",
+      "segment": "storytelling",
+      "title": "Preparing for Your First Session",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You're preparing to read Little Red Riding Hood for your first session. How would you use the C.A.P Technique and engagement questions together?",
+          "question": "What would you do?",
+          "explanation": "Your first session brings all the skills together: the C.A.P Technique and the 3Ps make the characters come alive, and questions before, during and after reading keep children engaged and thinking about the story.",
+          "options": [
+            {
+              "text": "Give the Wolf and Red Riding Hood distinct voices, pause for suspense, and ask questions before, during and after reading.",
+              "correct": true
+            },
+            {
+              "text": "Focus on reading every word perfectly, and save all questions for the end so the story isn't interrupted.",
+              "correct": false
+            },
+            {
+              "text": "Use lots of voices and sound effects, but skip the questions to leave more time for the story.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Bring all your storytelling skills together for your first full read-aloud.",
+        "setting": "It's your first kidsREAD session. A group of eight 5- and 6-year-olds is on the mat, and you are reading \"Little Red Riding Hood\".",
+        "steps": [
+          {
+            "task": "Open the session: introduce the book and ask a 'before reading' question.",
+            "example": "“Hello, everyone! I'm so happy to read with you today. What is the girl on the cover wearing? Where do you think she is going?”",
+            "children": "The children are excited and a little nervous. They call out guesses about the basket and the woods.",
+            "lookFor": [
+              "A before-reading question that builds curiosity"
+            ]
+          },
+          {
+            "task": "Read the moment the Wolf first speaks to Little Red Riding Hood and describe your voices, expressions and pauses.",
+            "example": "“‘Hello, little girl,’ said the Wolf. ‘And where… are you going?’” I use a slow, sly, deep voice and narrow my eyes. For Little Red Riding Hood, I switch to a bright, cheerful voice.",
+            "children": "The children gasp at the pause, and one hides behind their hands. If the Wolf's voice is not distinct, a child asks who is talking.",
+            "lookFor": [
+              "Distinct voices: a sly, deep Wolf and a bright, cheerful Little Red Riding Hood",
+              "Slowing down and lowering the voice for the Wolf; pausing for suspense",
+              "Clear pronunciation and good projection"
+            ]
+          },
+          {
+            "task": "At the end, ask an 'after reading' question and close the session warmly.",
+            "example": "“Why do you think the Wolf dressed up as Grandmother? What would you have told Little Red Riding Hood? … Thank you for listening so well. I can't wait to read with you again.”",
+            "children": "The children have strong opinions about whether she should have talked to the Wolf. They leave smiling and still talking about the story.",
+            "lookFor": [
+              "An after-reading question about the characters' choices",
+              "A warm, encouraging close"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "letter-formation",
+      "segment": "power_up",
+      "title": "Letter Formation",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child in your group writes the letter 'd' by starting with the stick and then adding the circle. The volunteer says nothing and moves on. What would have been the better response?",
+          "question": "What would you do?",
+          "explanation": "Formation habits set early tend to stick, and incorrect ones can affect writing speed and neatness later. Correct it in an encouraging way by modelling the right formation, so the child doesn't feel they've failed.",
+          "options": [
+            {
+              "text": "Gently correct the child and model the right way: start with the circle, then add the stick.",
+              "correct": true
+            },
+            {
+              "text": "Let it go; as long as the letter looks right at the end, how it was formed doesn't matter.",
+              "correct": false
+            },
+            {
+              "text": "Tell the child it's wrong and have them rewrite the letter ten times.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Help a child form letters correctly, linking each letter to its sound.",
+        "setting": "You are sitting at a low table with a small group of two 5-year-olds who know the sounds s, a, t, i, p, n, c and d. You have paper, pencils and a sand tray.",
+        "steps": [
+          {
+            "task": "Show the children how to form the letter 'c'. Describe what you say and do, including a short story for the letter.",
+            "example": "“This is /k/. A caterpillar curls round.” I write a large c slowly, saying the sound, then invite the children to copy the shape in the air.",
+            "children": "Both children love the caterpillar and curl their fingers in the air.",
+            "lookFor": [
+              "Saying the letter's sound while forming it",
+              "A short, memorable letter story (e.g. \"A caterpillar curls round\")"
+            ]
+          },
+          {
+            "task": "One child writes 'd' by starting with the stick and then adding the circle. Decide how you respond.",
+            "example": "“You know the sound /d/. Let me show you a trick: start with the round part, then go up and down for the stick. Let's try one together.”",
+            "children": "The child watches you model it once or twice, then starts with the circle.",
+            "lookFor": [
+              "Gently correcting the start point: the circle first for 'd'",
+              "Modelling the correct formation, not just describing it"
+            ]
+          },
+          {
+            "task": "Plan one playful, multisensory way to practise 'd' (e.g. in the air or in sand) and lead the children through it.",
+            "example": "“Let's write d in the sand. Round like a donut, then up and down for the door. /d/!” I join in and praise the effort: “You started with the circle. Well done!”",
+            "children": "The children enjoy the sand and say the sound as they write. They lose interest if they repeat it too many times, so change to air writing after a few turns.",
+            "lookFor": [
+              "Encouraging, playful practice and specific praise"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "blending",
+      "segment": "power_up",
+      "title": "Blending",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You are working with a child on blending the word 'sit'. The child says each sound correctly — /s/, /i/, /t/ — but cannot seem to put them together into a word. What would you try first?",
+          "question": "What would you do?",
+          "explanation": "Modelling gives the child a physical and visual anchor for what blending feels like. Telling them the word skips the learning, and moving on leaves the gap unaddressed.",
+          "options": [
+            {
+              "text": "Model the blending yourself, sweeping your hand down your arm as you run the sounds together: 'sssiiit, sit!'",
+              "correct": true
+            },
+            {
+              "text": "Tell the child the word is 'sit' so they don't get frustrated, then move on.",
+              "correct": false
+            },
+            {
+              "text": "Move on to a different word and come back to 'sit' another day.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Help a child move from saying separate sounds to blending them into a word.",
+        "setting": "You are sitting at a low table with one 5-year-old who knows all the letter sounds. You have letter cards and a toy car.",
+        "steps": [
+          {
+            "task": "Show the child the word 'sit'. They say /s/ /i/ /t/ but can't join the sounds. Decide what you try first.",
+            "example": "“You know all the sounds. Listen while I join them: sssiiit, sit. Now let's do it together.”",
+            "children": "The child copies the stretched sounds. After one or two tries, they say “sit!”",
+            "lookFor": [
+              "Modelling the blend yourself before asking the child to try",
+              "Stretching the sounds so they run together (\"sssiiit\")",
+              "Letting the child have a go rather than telling them the word"
+            ]
+          },
+          {
+            "task": "Use arm blending to help them read 'cat'. Describe exactly what you and the child do.",
+            "example": "I tap /k/ on the shoulder, /a/ on the elbow and /t/ on the wrist, then sweep down the arm and say “cat”. Then the child does the same on their own arm.",
+            "children": "The child enjoys the sweep and wants to do it again.",
+            "lookFor": [
+              "Arm blending: tapping each sound down the arm, then sweeping to say the word"
+            ]
+          },
+          {
+            "task": "Try drive-through blending with the toy car for 'pan', then praise their effort.",
+            "example": "“Drive over each letter and say its sound: /p/ /a/ /n/. Now drive faster… pan!” Then: “You kept the sounds moving and read the whole word yourself.”",
+            "children": "The child loves the car and drives faster each time. They get frustrated if the same word is repeated too often, so stop while it is fun.",
+            "lookFor": [
+              "Drive-through blending: driving the car over the letters, faster each time",
+              "Specific praise for effort"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "segmenting",
+      "segment": "power_up",
+      "title": "Segmenting",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You ask a child to segment the word 'jump'. He holds up four fingers and says /j/, /u/, /m/, /p/. Is he correct, and how would you respond?",
+          "question": "What would you do?",
+          "explanation": "The final blend /mp/ is made of two separate sounds, so 'jump' has four sounds. Finger-tapping is a perfectly good technique for segmenting, so praise him and keep going.",
+          "options": [
+            {
+              "text": "Yes, he's correct. 'Jump' has four sounds, /j/ /u/ /m/ /p/, so praise him and move on to the next word.",
+              "correct": true
+            },
+            {
+              "text": "No. /mp/ is one blend, so 'jump' has three sounds; show him how to count it as three.",
+              "correct": false
+            },
+            {
+              "text": "He's correct, but stop him using his fingers; he should learn to segment in his head.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Help a child break words into their sounds, including tricky middle sounds.",
+        "setting": "You are sitting at a low table with a small group of two 5-year-olds. You have a soft ball and some playdough.",
+        "steps": [
+          {
+            "task": "Ask a child to segment 'pin' using finger counting. Describe how you model it and what you say.",
+            "example": "“Watch my fingers. pin: /p/ /i/ /n/.” I hold up one finger for each sound. “Three sounds. Now you try.”",
+            "children": "The children copy with their own fingers and count three.",
+            "lookFor": [
+              "Modelling segmenting first, saying each sound clearly",
+              "One finger, toss or playdough piece per sound"
+            ]
+          },
+          {
+            "task": "The child segments 'jump' as /j/ /p/, missing the middle sounds. Decide how you help.",
+            "example": "“You heard the first and last sounds. Let's say it slowly: j-u-m-p. What do you hear after /j/?”",
+            "children": "Hearing the word slowly helps the child to notice /u/ and then /m/. Together you count four sounds.",
+            "lookFor": [
+              "Stretching the word slowly so the middle sounds can be heard",
+              "Checking that 'jump' has four sounds: /j/ /u/ /m/ /p/"
+            ]
+          },
+          {
+            "task": "Lead a quick ball-toss or playdough segmenting game with the word 'tent'.",
+            "example": "“We toss the ball once for each sound: /t/, /e/, /n/, /t/. How many tosses?” Then: “You listened for every sound. Well done!”",
+            "children": "The children love the ball toss. If one child tosses once for each letter rather than each sound, show the difference with a word such as ship.",
+            "lookFor": [
+              "One finger, toss or playdough piece per sound",
+              "Keeping it playful and praising effort"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "tricky-words",
+      "segment": "power_up",
+      "title": "Tricky Words",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child asks why the word 'the' cannot be sounded out the way she has learnt. How should the volunteer explain this?",
+          "question": "What would you do?",
+          "explanation": "Naming 'tricky words' helps her understand why sounding out doesn't work here. Reassuring her that even strong readers know these by heart builds confidence; repetition without explanation misses the chance to build understanding.",
+          "options": [
+            {
+              "text": "Explain that some words don't follow the usual sound rules, so we remember them by sight, and reassure her that this is completely normal.",
+              "correct": true
+            },
+            {
+              "text": "Ask her to write 'the' ten times so she memorises it.",
+              "correct": false
+            },
+            {
+              "text": "Tell her to keep trying to sound it out until she gets it right.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Introduce a tricky word that can't be sounded out, and build quick recognition.",
+        "setting": "You are sitting at a low table with one 5-year-old who knows the letter sounds but hasn't learnt the word 'the'. You have flashcards and a few short sentence strips.",
+        "steps": [
+          {
+            "task": "The child tries to sound out 'the' as /t/ /h/ /e/ and looks confused. Decide how you explain tricky words.",
+            "example": "“You tried hard to sound that out. ‘The’ is a tricky word. It doesn't follow the usual sounds, so we learn to remember it. Everyone has to learn these words by heart.”",
+            "children": "The child relaxes when they hear that it is a special word and not a mistake.",
+            "lookFor": [
+              "Explaining simply that some words don't follow the sound rules and are remembered by sight",
+              "Reassuring the child that this is normal"
+            ]
+          },
+          {
+            "task": "Teach 'the' using a flashcard. Describe what you say and do.",
+            "example": "I show the card and say “the”. “Look at the e. That is the tricky part, because it doesn't make its usual sound.” We say it together, hide the card, then look again.",
+            "children": "The child repeats the word and recognises it more quickly each time.",
+            "lookFor": [
+              "Pointing out the tricky part of the word",
+              "Short, playful, repeated practice (flashcards, word hunt)"
+            ]
+          },
+          {
+            "task": "Run a short word hunt for 'the' in the sentence strips and praise the child's finds.",
+            "example": "“Let's be word detectives. How many times can you find ‘the’ in these sentences?” Then: “You spotted it three times. Sharp eyes!”",
+            "children": "The child enjoys the hunt and points to the word faster each time.",
+            "lookFor": [
+              "Short, playful, repeated practice (flashcards, word hunt)",
+              "Specific praise for spotting the word"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "blends-and-digraphs",
+      "segment": "power_up",
+      "title": "Blends and Digraphs",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child in your group can blend CVC words confidently but freezes when she sees the word 'frog'. She says 'f... r... o... g' but cannot blend it into a word. What is the most likely reason, and what should you do?",
+          "question": "What would you do?",
+          "explanation": "Her blending skill is fine; the difficulty is the unfamiliar consonant blend at the start. Hearing /fr/ modelled a few times shows her how the two sounds run together, so she can then blend the whole word herself.",
+          "options": [
+            {
+              "text": "The /fr/ blend is new to her. Model saying /f/ and /r/ quickly together before the vowel, then invite her to try.",
+              "correct": true
+            },
+            {
+              "text": "She probably isn't ready to blend yet, so go back to practising single letter sounds.",
+              "correct": false
+            },
+            {
+              "text": "Tell her the word is 'frog' and move on so she doesn't lose confidence.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "You are playing a ball toss segmenting game. One child tosses the ball for every letter in 'ship' rather than every sound — four tosses instead of three. How do you address this?",
+          "question": "What would you do?",
+          "explanation": "Mixing up letters and sounds is a common misconception, and it's best addressed straight away. Using 'ship' as the example makes the difference clear; correct it gently and keep the child in the game.",
+          "options": [
+            {
+              "text": "Pause the game and gently show that 'ship' has three sounds, /sh/ /i/ /p/, even though it has four letters.",
+              "correct": true
+            },
+            {
+              "text": "Let it go so the game keeps its fun and momentum; she'll work it out later.",
+              "correct": false
+            },
+            {
+              "text": "Ask the child to sit out and watch the others until she understands.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Help a child read words with a consonant blend and a digraph.",
+        "setting": "You are sitting at a low table with one 5-year-old who reads simple three-letter words confidently. You have word cards for 'frog' and 'ship'.",
+        "steps": [
+          {
+            "task": "The child says /f/ /r/ /o/ /g/ but can't blend 'frog'. Decide how you help, using \"I do, we do, you do\".",
+            "example": "“You can read words like fog. The new part is f and r together. My turn: /f/ /r/, fr… frog. Now together: frog. Now you try.”",
+            "children": "The child hesitates at the two consonants, then reads frog after hearing it modelled a few times.",
+            "lookFor": [
+              "Recognising that the blend, not blending in general, is the difficulty",
+              "Slowing the word down and modelling /fr/ said quickly together",
+              "\"I do, we do, you do\" scaffolding"
+            ]
+          },
+          {
+            "task": "Show the child 'ship' and explain that 'sh' makes one sound. Describe what you say and do.",
+            "example": "“Look at s and h. Together they make one sound, like when we ask for quiet. Let's say that sound, then /i/ /p/: ship.”",
+            "children": "The child puts a finger to their lips as they say the sound, then blends the word.",
+            "lookFor": [
+              "Explaining that a digraph is two letters making one sound"
+            ]
+          },
+          {
+            "task": "Check their understanding: ask how many sounds are in 'ship', and respond to their answer.",
+            "example": "“How many sounds do you hear in ship?” If the child says four: “There are four letters. Let's count the sounds: sh, i, p. Three!”",
+            "children": "At first the child counts one sound for each letter. They count three after gentle correction.",
+            "lookFor": [
+              "Clear correction of letters vs sounds: 'ship' has three sounds"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "advanced-sound-spelling-rules",
+      "segment": "power_up",
+      "title": "Advanced Sound & Spelling Rules",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You are teaching the Floss rule. You ask a child to spell 'puff' and she writes 'puf', saying, 'It ends in /f/ so I just need one f.' How do you respond?",
+          "question": "What would you do?",
+          "explanation": "Walking her through the Floss rule's questions lets her reach 'puff' through her own reasoning. That builds real understanding she can use on new words, rather than simply being corrected.",
+          "options": [
+            {
+              "text": "Ask guiding questions: one syllable? What's the last sound? Is there a short vowel before it? Help her work out 'puff' herself.",
+              "correct": true
+            },
+            {
+              "text": "Tell her the correct spelling is 'puff' and ask her to copy it out.",
+              "correct": false
+            },
+            {
+              "text": "Accept 'puf', since it sounds right, and move on to the next word.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child reads the word 'cape' as 'cap'. What is the most likely reason for this error?",
+          "question": "What would you do?",
+          "explanation": "Without the Magic E rule, 'cape' looks like a simple short-vowel word. Use it as a teaching moment: show how the silent 'e' changes the vowel from short to long, then invite her to read it again.",
+          "options": [
+            {
+              "text": "She hasn't learnt the Magic E rule yet and is reading it as a simple word with a short vowel.",
+              "correct": true
+            },
+            {
+              "text": "She wasn't concentrating and skipped the last letter by accident.",
+              "correct": false
+            },
+            {
+              "text": "She has difficulty hearing the long /a/ sound and needs listening practice.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Use guiding questions to teach the Magic E and Floss rules.",
+        "setting": "You are sitting at a low table with one 5-year-old who reads and spells simple three-letter words. You have word cards and a whiteboard.",
+        "steps": [
+          {
+            "task": "The child reads 'cape' as 'cap'. Decide how you introduce the Magic E.",
+            "example": "“You read cap very well. Now look at the end: there is an e. We don't hear it, but it changes the a. cap… cape. You try.”",
+            "children": "The child looks again, tries the long sound and reads “cape”.",
+            "lookFor": [
+              "Showing how the silent 'e' changes the vowel from short to long",
+              "Inviting the child to try reading the word again"
+            ]
+          },
+          {
+            "task": "Ask the child to spell 'puff'. They write 'puf'. Guide them with questions rather than telling them.",
+            "example": "“You heard every sound. How many syllables does it have? What is the last sound? Is there a short vowel just before it? So what happens to the f?”",
+            "children": "The child thinks it through and adds the second f. They are pleased to have worked it out.",
+            "lookFor": [
+              "Floss rule guiding questions: one syllable? last sound f, l, s or z? short vowel before it?",
+              "Letting the child arrive at the answer themselves"
+            ]
+          },
+          {
+            "task": "Give one more word for each rule (e.g. 'bike' and 'hill') and respond to how the child does.",
+            "example": "“Try reading bike.” Then: “How would you spell hill?” I praise the reasoning: “You noticed the short vowel before the l. That is just what readers look for.”",
+            "children": "The child reads bike quickly, but needs one more prompt to double the l in hill.",
+            "lookFor": [
+              "Praise for reasoning, not just the right answer"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "letter-sounds",
+      "segment": "power_up",
+      "title": "Letter Sounds",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "You show the letter m, and the child says “em”.",
+          "question": "What would you do?",
+          "explanation": "This recognises what the child knows and moves them on to the sound, which is what they need for blending.",
+          "options": [
+            {
+              "text": "Say: “That is its name. Its sound is /m/, like the start of mat. Can you say it with me?”",
+              "correct": true
+            },
+            {
+              "text": "Say: “No, that is wrong,” and show the next letter.",
+              "correct": false
+            },
+            {
+              "text": "Accept the answer, because letter names and sounds are the same thing.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child mixes up b and d, and becomes upset when it happens again.",
+          "question": "What would you do?",
+          "explanation": "Looking at the two letters side by side makes the difference clear. A calm response keeps the child willing to try.",
+          "options": [
+            {
+              "text": "Place b and d side by side, compare their shapes, say each sound and reassure the child that many readers mix them up.",
+              "correct": true
+            },
+            {
+              "text": "Remove both letters and do not use them again.",
+              "correct": false
+            },
+            {
+              "text": "Ask the child to write each letter ten times.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Introduce a letter sound and revise it with a game.",
+        "setting": "You are with two 4-year-olds. You have sound cards for s, a and t, and a bag holding a sock, a spoon and some soap.",
+        "steps": [
+          {
+            "task": "Introduce the sound for s. Show how you use the letter, its sound and a familiar word.",
+            "example": "“This is s. Its sound is /sss/. /sss/ is at the start of sun. Your turn: /sss/.”",
+            "children": "Both children repeat the sound. One adds “uh” and says “suh”.",
+            "lookFor": [
+              "Showing the letter as you say the sound",
+              "A pure sound, without an added “uh”",
+              "Inviting the children to repeat it",
+              "A familiar example word"
+            ]
+          },
+          {
+            "task": "One child says “suh”. Decide how you respond.",
+            "example": "“Good listening. Let's make it one long sound, like a snake: /sss/. Try it with me.”",
+            "children": "The child copies the long sound and enjoys being a snake.",
+            "lookFor": [
+              "Acknowledging the attempt",
+              "Modelling the pure sound again",
+              "Trying it together"
+            ]
+          },
+          {
+            "task": "Play the sound bag game. Give a clue for one object and draw attention to its first sound.",
+            "example": "“You wear this on your foot. It starts with /s/. What is it?” … “Yes, sock! What sound does sock start with?”",
+            "children": "The children guess eagerly and want to give the next clue themselves.",
+            "lookFor": [
+              "A clear clue",
+              "Asking for the first sound after the guess",
+              "Letting children take turns"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "alternative-spellings-and-sounds",
+      "segment": "power_up",
+      "title": "Alternative Spellings and Sounds",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "A child reads the word cow as if it rhymes with snow, then stops because it does not sound right.",
+          "question": "What would you do?",
+          "explanation": "Praising the child for checking and prompting the other sound builds flexible decoding.",
+          "options": [
+            {
+              "text": "Say: “Well noticed. ow can make another sound. Let's try it and blend the word again.”",
+              "correct": true
+            },
+            {
+              "text": "Tell the child the word is cow and move on.",
+              "correct": false
+            },
+            {
+              "text": "Say: “You should know this one by now.”",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child spells the word day as “dai”.",
+          "question": "What would you do?",
+          "explanation": "The child heard the sound correctly and chose a real spelling for it. They now need to know where ay is often used.",
+          "options": [
+            {
+              "text": "Say: “You heard the long a sound. At the end of a word, it is often spelt ay.”",
+              "correct": true
+            },
+            {
+              "text": "Say: “That is not a word,” and rub it out.",
+              "correct": false
+            },
+            {
+              "text": "Leave it, because both spellings are always correct.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Help a child try another sound when the first attempt does not make a word.",
+        "setting": "You are sitting with one 7-year-old, who reads simple words with confidence. You have word cards for snow, cow, my and happy.",
+        "steps": [
+          {
+            "task": "The child reads snow using the ow sound in cow. Decide what you say.",
+            "example": "“You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
+            "children": "The child tries the second sound, then says “snow!”",
+            "lookFor": [
+              "Recognising what the child got right",
+              "Prompting another sound rather than giving the word",
+              "Blending the word again"
+            ]
+          },
+          {
+            "task": "Show my and happy. Explain that y can make different sounds.",
+            "example": "“Both words have y at the end. Read my. Now read happy. What do you notice about the y?”",
+            "children": "The child hears the difference and says that y “changes”.",
+            "lookFor": [
+              "Placing the words side by side",
+              "Asking what the child notices",
+              "Modelling both sounds clearly"
+            ]
+          },
+          {
+            "task": "The child asks why English is so tricky. Decide how you respond.",
+            "example": "“It can be tricky, and everyone finds that at first. Now you have a plan: try one sound, and if it doesn't make a word, try another.”",
+            "children": "The child looks relieved and tries the next card without being asked.",
+            "lookFor": [
+              "Reassurance that this is normal",
+              "A simple strategy the child can use alone",
+              "Praise for trying"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "different-reading-abilities",
+      "segment": "power_up",
+      "title": "Supporting Different Reading Abilities",
+      "questions": [
+        {
+          "type": "scenario",
+          "situation": "One child in your pair reads every word quickly. The other is still learning single sounds.",
+          "question": "What would you do?",
+          "explanation": "Each child practises at the right level, and both stay involved.",
+          "options": [
+            {
+              "text": "Give the confident reader words to find in a storybook while you practise sounds with the other child, then swap your attention.",
+              "correct": true
+            },
+            {
+              "text": "Let the confident reader answer every question, to keep the pace up.",
+              "correct": false
+            },
+            {
+              "text": "Give both children the harder words, so that it is fair.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "scenario",
+          "situation": "A child whispers that they do not want to read aloud.",
+          "question": "What would you do?",
+          "explanation": "Reading together takes the pressure off, and the child can choose when to try alone.",
+          "options": [
+            {
+              "text": "Say: “Let's read it together first. You can join in when you're ready.”",
+              "correct": true
+            },
+            {
+              "text": "Say: “Everyone has to take a turn.”",
+              "correct": false
+            },
+            {
+              "text": "Skip the child for the rest of the session.",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "rehearsal": {
+        "goal": "Use I Do, We Do, You Do with children who need different support.",
+        "setting": "You are with two 6-year-olds. One reads short words with confidence. The other finds blending difficult. You have word cards for up, cup and clap.",
+        "steps": [
+          {
+            "task": "Model reading cup for both children. Say what you would do in the I Do step.",
+            "example": "“Watch and listen to how I read this word: /k/ /u/ /p/, cup.” I point to each letter as I say its sound.",
+            "children": "Both children watch your finger move from left to right.",
+            "lookFor": [
+              "Pointing from left to right",
+              "Clear, pure sounds",
+              "Joining the sounds to say the word"
+            ]
+          },
+          {
+            "task": "Lead the We Do step so that both children take part.",
+            "example": "“Let's say the sounds together.” I stay with the child who finds blending difficult: “Let's join the first two: /k/ /u/, cu… cup.”",
+            "children": "The less confident child joins in on the last sound, then says the whole word.",
+            "lookFor": [
+              "Practising together before asking a child to try alone",
+              "Smaller steps for the child who needs them",
+              "Encouragement for both children"
+            ]
+          },
+          {
+            "task": "Choose a You Do task for each child, and give each one specific praise.",
+            "example": "I give one child up and the other clap. “You joined both sounds by yourself.” “You kept the /k/ and the /l/. Well spotted.”",
+            "children": "Both children succeed at their own level and ask for another word.",
+            "lookFor": [
+              "A task that matches each child's level",
+              "Time to try without help",
+              "Praise that names what the child did"
+            ]
+          }
+        ]
+      },
+      "status": "draft"
+    }
+  ]
+}

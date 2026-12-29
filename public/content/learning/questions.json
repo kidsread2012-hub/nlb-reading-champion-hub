@@ -1,0 +1,2335 @@
+{
+  "questions": {
+    "m1-purpose": {
+      "type": "multiple-choice",
+      "question": "What is the purpose of kidsREAD?",
+      "options": [
+        {
+          "text": "To nurture a love for reading among children aged 4 to 8 from low-income families",
+          "correct": true,
+          "feedback": "kidsREAD is a nationwide reading programme for these children."
+        },
+        {
+          "text": "To prepare children for school examinations",
+          "correct": false,
+          "feedback": "kidsREAD is about nurturing a love for reading, not examinations."
+        },
+        {
+          "text": "To train volunteers as school teachers",
+          "correct": false,
+          "feedback": "Volunteers support children's reading. The programme itself is for children."
+        }
+      ],
+      "review": {
+        "moduleId": "module-1",
+        "screenId": "lesson-1-1"
+      }
+    },
+    "m1-powerup": {
+      "type": "multiple-choice",
+      "question": "Which component builds reading confidence through bite-sized reading activities?",
+      "options": [
+        {
+          "text": "Power Up",
+          "correct": true,
+          "feedback": "Power Up is where children practise their reading skills."
+        },
+        {
+          "text": "Read",
+          "correct": false,
+          "feedback": "Read helps children discover the joy of stories."
+        },
+        {
+          "text": "Play",
+          "correct": false,
+          "feedback": "Play explores story themes through hands-on activities."
+        }
+      ],
+      "review": {
+        "moduleId": "module-1",
+        "screenId": "lesson-1-2"
+      }
+    },
+    "m1-senior": {
+      "type": "multiple-choice",
+      "question": "What is the intended outcome for Senior children?",
+      "options": [
+        {
+          "text": "Greater accuracy and confidence in decoding unfamiliar words",
+          "correct": true,
+          "feedback": "Senior children build on foundational skills to read words they have not met before."
+        },
+        {
+          "text": "Confidence in recognising sounds, blending and reading simple words",
+          "correct": false,
+          "feedback": "This is the intended outcome for Junior children."
+        },
+        {
+          "text": "Memorising a list of words",
+          "correct": false,
+          "feedback": "The pathway builds decoding skills, so that children can work words out."
+        }
+      ],
+      "review": {
+        "moduleId": "module-1",
+        "screenId": "lesson-1-3"
+      }
+    },
+    "m1-role": {
+      "type": "scenario",
+      "situation": "A child reads one more word than last week. Another child in the group is already reading sentences.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You read a new word today. Well done for working it out!”",
+          "correct": true,
+          "feedback": "This recognises the child's own progress and effort."
+        },
+        {
+          "text": "“Try to catch up with your friend.”",
+          "correct": false,
+          "feedback": "Comparing children can lower confidence. Recognise what this child has achieved."
+        },
+        {
+          "text": "Say nothing, because the child is still behind.",
+          "correct": false,
+          "feedback": "Every step counts. Noticing progress encourages children to keep going."
+        }
+      ],
+      "review": {
+        "moduleId": "module-1",
+        "screenId": "lesson-1-4"
+      }
+    },
+    "m2-pure-m": {
+      "type": "audio-compare",
+      "question": "Listen to both recordings of m. Which one is accurate?",
+      "options": [
+        {
+          "text": "Recording 1",
+          "correct": true,
+          "feedback": "This is a pure sound, with nothing added.",
+          "recordingId": "m-pure"
+        },
+        {
+          "text": "Recording 2",
+          "correct": false,
+          "feedback": "Listen for the extra “uh” at the end.",
+          "recordingId": "m-added-uh"
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-4"
+      }
+    },
+    "m2-pure-t": {
+      "type": "audio-compare",
+      "question": "Listen to both recordings of t. Which one is accurate?",
+      "options": [
+        {
+          "text": "Recording 1",
+          "correct": true,
+          "feedback": "This is a pure sound, with nothing added.",
+          "recordingId": "t-pure"
+        },
+        {
+          "text": "Recording 2",
+          "correct": false,
+          "feedback": "Listen for the extra “uh” at the end.",
+          "recordingId": "t-added-uh"
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-4"
+      }
+    },
+    "m2-phoneme": {
+      "type": "multiple-choice",
+      "question": "What is a phoneme?",
+      "options": [
+        {
+          "text": "An individual sound in a spoken word",
+          "correct": true,
+          "feedback": "A phoneme is something you hear."
+        },
+        {
+          "text": "A letter or group of letters representing a sound",
+          "correct": false,
+          "feedback": "That is a grapheme, which is something you see."
+        },
+        {
+          "text": "A word that children learn by heart",
+          "correct": false,
+          "feedback": "A phoneme is a single sound within a word."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-2"
+      }
+    },
+    "m2-digraph": {
+      "type": "multiple-choice",
+      "question": "What do we call two letters that represent one sound?",
+      "options": [
+        {
+          "text": "A digraph",
+          "correct": true,
+          "feedback": "For example, sh in ship."
+        },
+        {
+          "text": "A trigraph",
+          "correct": false,
+          "feedback": "A trigraph has three letters."
+        },
+        {
+          "text": "A phoneme",
+          "correct": false,
+          "feedback": "A phoneme is the sound itself."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-2"
+      }
+    },
+    "m2-why-sounds": {
+      "type": "multiple-choice",
+      "question": "Why should you use letter sounds, not letter names, when guiding a child to blend?",
+      "options": [
+        {
+          "text": "Letter sounds join together to make the word",
+          "correct": true,
+          "feedback": "/s/ /a/ /t/ blends into sat, but “ess”, “ay”, “tee” does not."
+        },
+        {
+          "text": "Letter names are harder to say",
+          "correct": false,
+          "feedback": "The difference is that only the sounds join to make the word."
+        },
+        {
+          "text": "Children should never learn letter names",
+          "correct": false,
+          "feedback": "Letter names are useful to know, but sounds are what children blend."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-3"
+      }
+    },
+    "m2-listen-m": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "m",
+          "correct": true,
+          "feedback": "That is the sound for m."
+        },
+        {
+          "text": "n",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for n in the Sound Library."
+        },
+        {
+          "text": "s",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for s in the Sound Library."
+        },
+        {
+          "text": "t",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-4"
+      },
+      "recordingId": "sound-m"
+    },
+    "m2-sort": {
+      "type": "word-sort",
+      "question": "Sort each one: is it a letter name or a letter sound?",
+      "activityId": "m2-names"
+    },
+    "m2-uh": {
+      "type": "scenario",
+      "situation": "A child is sounding out mat and says “muh-a-tuh”. The child cannot hear the word.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "Model the pure sounds /m/ /a/ /t/, then invite the child to try again with you",
+          "correct": true,
+          "feedback": "Hearing the sounds without the added “uh” makes the word easier to blend."
+        },
+        {
+          "text": "Ask the child to say “muh-a-tuh” faster",
+          "correct": false,
+          "feedback": "The extra “uh” sounds will still get in the way."
+        },
+        {
+          "text": "Ask the child to spell the word with letter names",
+          "correct": false,
+          "feedback": "Letter names do not blend into the word."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-4"
+      }
+    },
+    "m3-a1": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "p",
+          "correct": true,
+          "feedback": "That is the sound for p."
+        },
+        {
+          "text": "t",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+        },
+        {
+          "text": "n",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for n in the Sound Library."
+        },
+        {
+          "text": "i",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for i in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "recordingId": "sound-p"
+    },
+    "m3-a2": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "h",
+          "correct": true,
+          "feedback": "That is the sound for h."
+        },
+        {
+          "text": "r",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for r in the Sound Library."
+        },
+        {
+          "text": "m",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for m in the Sound Library."
+        },
+        {
+          "text": "d",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for d in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "recordingId": "sound-h"
+    },
+    "m3-a3": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "f",
+          "correct": true,
+          "feedback": "That is the sound for f."
+        },
+        {
+          "text": "l",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for l in the Sound Library."
+        },
+        {
+          "text": "b",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for b in the Sound Library."
+        },
+        {
+          "text": "g",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for g in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "recordingId": "sound-f"
+    },
+    "m3-a4": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "v",
+          "correct": true,
+          "feedback": "That is the sound for v."
+        },
+        {
+          "text": "w",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for w in the Sound Library."
+        },
+        {
+          "text": "z",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for z in the Sound Library."
+        },
+        {
+          "text": "j",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for j in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "recordingId": "sound-v"
+    },
+    "m3-x": {
+      "type": "multiple-choice",
+      "question": "Which sounds does x commonly represent?",
+      "options": [
+        {
+          "text": "/k/ and /s/",
+          "correct": true,
+          "feedback": "Listen to the end of box: two sounds, one letter."
+        },
+        {
+          "text": "/z/",
+          "correct": false,
+          "feedback": "Say box slowly and listen to the end."
+        },
+        {
+          "text": "/e/ and /k/",
+          "correct": false,
+          "feedback": "That is close to the letter name. Listen to the end of box."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      }
+    },
+    "m3-ck": {
+      "type": "multiple-choice",
+      "question": "Which two letters in Group 2 can represent the same sound?",
+      "options": [
+        {
+          "text": "c and k",
+          "correct": true,
+          "feedback": "Listen to the start of cat and kit."
+        },
+        {
+          "text": "m and d",
+          "correct": false,
+          "feedback": "Listen to the start of mat and dog. They are different."
+        },
+        {
+          "text": "h and r",
+          "correct": false,
+          "feedback": "Listen to the start of hat and rat. They are different."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      }
+    },
+    "m3-forget": {
+      "type": "scenario",
+      "situation": "Mei learnt the sound for h last week but cannot remember it today.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "Show the letter, model /h/, connect it to hat and invite Mei to repeat it",
+          "correct": true,
+          "feedback": "This revisits the sound using the familiar steps, without pressure."
+        },
+        {
+          "text": "Tell Mei that you covered this last week",
+          "correct": false,
+          "feedback": "Forgetting is normal. Revising the sound is more helpful."
+        },
+        {
+          "text": "Skip the letter and hope it comes back",
+          "correct": false,
+          "feedback": "Previously introduced sounds need regular revision."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-6"
+      }
+    },
+    "m4-s1": {
+      "type": "scenario",
+      "situation": "Arjun points to pin and says /p/ /i/ /n/ correctly, then stops.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You know all the sounds. Listen as I bring them closer together, then let's do it together.”",
+          "correct": true,
+          "feedback": "This recognises what Arjun can do and models the next step."
+        },
+        {
+          "text": "“The word is pin. Next word.”",
+          "correct": false,
+          "feedback": "Giving the answer takes away the chance to practise blending."
+        },
+        {
+          "text": "“Say the sounds again, louder.”",
+          "correct": false,
+          "feedback": "Arjun already knows the sounds. The help needed is with joining them."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-6"
+      }
+    },
+    "m4-s2": {
+      "type": "scenario",
+      "situation": "Sara sees hen and says “chicken” after looking at the picture.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“Let's look at the letters. What is the first sound?”",
+          "correct": true,
+          "feedback": "This gently guides Sara back to decoding the word."
+        },
+        {
+          "text": "“No, that's wrong.”",
+          "correct": false,
+          "feedback": "This may discourage Sara and does not show what to do next."
+        },
+        {
+          "text": "“Good guess!” and move on.",
+          "correct": false,
+          "feedback": "Encouragement matters, but Sara still needs to use the letters to read the word."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-6"
+      }
+    },
+    "m4-blend": {
+      "type": "multiple-choice",
+      "question": "What does blending mean?",
+      "options": [
+        {
+          "text": "Combining individual sounds to read a word",
+          "correct": true,
+          "feedback": "/s/ /a/ /t/ blends into sat."
+        },
+        {
+          "text": "Breaking a spoken word into sounds",
+          "correct": false,
+          "feedback": "That is segmenting."
+        },
+        {
+          "text": "Saying the names of the letters",
+          "correct": false,
+          "feedback": "Blending uses sounds, not letter names."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-1"
+      }
+    },
+    "m4-vc": {
+      "type": "multiple-choice",
+      "question": "Which of these is a VC word?",
+      "options": [
+        {
+          "text": "up",
+          "correct": true,
+          "feedback": "up is a vowel followed by a consonant."
+        },
+        {
+          "text": "cup",
+          "correct": false,
+          "feedback": "cup is a consonant, a vowel and a consonant: a CVC word."
+        },
+        {
+          "text": "dog",
+          "correct": false,
+          "feedback": "dog is a CVC word."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-2"
+      }
+    },
+    "m4-seg": {
+      "type": "multiple-choice",
+      "question": "How would you segment cat?",
+      "options": [
+        {
+          "text": "/k/ /a/ /t/",
+          "correct": true,
+          "feedback": "Three individual sounds."
+        },
+        {
+          "text": "/ka/ /t/",
+          "correct": false,
+          "feedback": "Listen again: the first part contains two sounds."
+        },
+        {
+          "text": "“see”, “ay”, “tee”",
+          "correct": false,
+          "feedback": "Those are letter names. Segmenting uses sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-5"
+      }
+    },
+    "m4-audio": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "e",
+          "correct": true,
+          "feedback": "That is the sound for e."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for a in the Sound Library."
+        },
+        {
+          "text": "o",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for o in the Sound Library."
+        },
+        {
+          "text": "u",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for u in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-3"
+      },
+      "recordingId": "sound-e"
+    },
+    "m4-forgets": {
+      "type": "scenario",
+      "situation": "A child sounds out cup as /k/ /u/ /p/ and then says “up”.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“Let's blend the first two sounds, then add the last one.”",
+          "correct": true,
+          "feedback": "Blending in smaller steps helps the child hold on to the first sound."
+        },
+        {
+          "text": "“You forgot a sound. Start again.”",
+          "correct": false,
+          "feedback": "This points out the mistake without showing how to succeed."
+        },
+        {
+          "text": "“Up is close enough.”",
+          "correct": false,
+          "feedback": "The child needs support to include every sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-6"
+      }
+    },
+    "m5-o1": {
+      "type": "multiple-choice",
+      "question": "A child reads frog as “fog”. Which sound was left out?",
+      "options": [
+        {
+          "text": "/r/",
+          "correct": true,
+          "feedback": "The child missed the second consonant."
+        },
+        {
+          "text": "/f/",
+          "correct": false,
+          "feedback": "The child said /f/ at the start of “fog”."
+        },
+        {
+          "text": "/g/",
+          "correct": false,
+          "feedback": "The child said /g/ at the end of “fog”."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-7"
+      }
+    },
+    "m5-o2": {
+      "type": "multiple-choice",
+      "question": "A child reads tent as “ten”. Which sound was left out?",
+      "options": [
+        {
+          "text": "the last /t/",
+          "correct": true,
+          "feedback": "The child missed the final consonant of the end-blend."
+        },
+        {
+          "text": "/n/",
+          "correct": false,
+          "feedback": "The child said /n/ at the end of “ten”."
+        },
+        {
+          "text": "/e/",
+          "correct": false,
+          "feedback": "The child said /e/ in the middle of “ten”."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-7"
+      }
+    },
+    "m5-o3": {
+      "type": "multiple-choice",
+      "question": "A child reads swim as “sim”. Which sound was left out?",
+      "options": [
+        {
+          "text": "/w/",
+          "correct": true,
+          "feedback": "The child missed the second consonant."
+        },
+        {
+          "text": "/s/",
+          "correct": false,
+          "feedback": "The child said /s/ at the start of “sim”."
+        },
+        {
+          "text": "/m/",
+          "correct": false,
+          "feedback": "The child said /m/ at the end of “sim”."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-7"
+      }
+    },
+    "m5-what": {
+      "type": "multiple-choice",
+      "question": "What is special about a consonant blend?",
+      "options": [
+        {
+          "text": "Each consonant keeps its own sound",
+          "correct": true,
+          "feedback": "In frog, you can hear both /f/ and /r/."
+        },
+        {
+          "text": "The letters make one new sound",
+          "correct": false,
+          "feedback": "That describes a digraph, such as sh."
+        },
+        {
+          "text": "One of the letters is silent",
+          "correct": false,
+          "feedback": "Every consonant in a blend is heard."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-2"
+      }
+    },
+    "m5-sort-q": {
+      "type": "word-sort",
+      "question": "Sort the words into the four blend categories.",
+      "activityId": "m5-sort"
+    },
+    "m5-end": {
+      "type": "multiple-choice",
+      "question": "Which word contains an end-blend?",
+      "options": [
+        {
+          "text": "lamp",
+          "correct": true,
+          "feedback": "The blend mp is at the end."
+        },
+        {
+          "text": "plug",
+          "correct": false,
+          "feedback": "pl is an L-blend at the start."
+        },
+        {
+          "text": "skip",
+          "correct": false,
+          "feedback": "sk is at the start here, so it is an S-blend."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      }
+    },
+    "m5-frog": {
+      "type": "multiple-choice",
+      "question": "How many sounds are in frog?",
+      "options": [
+        {
+          "text": "4",
+          "correct": true,
+          "feedback": "/f/ /r/ /o/ /g/"
+        },
+        {
+          "text": "3",
+          "correct": false,
+          "feedback": "Remember that f and r keep their own sounds."
+        },
+        {
+          "text": "2",
+          "correct": false,
+          "feedback": "Say the word slowly and count each sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-2"
+      }
+    },
+    "m5-audio": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "l",
+          "correct": true,
+          "feedback": "That is the sound for l."
+        },
+        {
+          "text": "r",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for r in the Sound Library."
+        },
+        {
+          "text": "w",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for w in the Sound Library."
+        },
+        {
+          "text": "n",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for n in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-1"
+      },
+      "recordingId": "sound-l"
+    },
+    "m5-support": {
+      "type": "scenario",
+      "situation": "A child reads slip as “sip”.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You read most of the sounds. Let's look here: /s/ /l/. Now let's blend it together.”",
+          "correct": true,
+          "feedback": "This recognises what was right and guides the child to the missed sound."
+        },
+        {
+          "text": "“Wrong. It's slip.”",
+          "correct": false,
+          "feedback": "The child does not find out which sound was missed."
+        },
+        {
+          "text": "“Well done!” and move on.",
+          "correct": false,
+          "feedback": "The child has left out a sound and needs support to notice it."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-7"
+      }
+    },
+    "m6-what": {
+      "type": "multiple-choice",
+      "question": "Which statement about digraphs is right?",
+      "options": [
+        {
+          "text": "Two letters represent one sound",
+          "correct": true,
+          "feedback": "For example, sh in ship."
+        },
+        {
+          "text": "Two letters keep two separate sounds",
+          "correct": false,
+          "feedback": "That describes a consonant blend, such as st in stop."
+        },
+        {
+          "text": "Three letters represent one sound",
+          "correct": false,
+          "feedback": "That describes a trigraph."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-1"
+      }
+    },
+    "m6-sort-q": {
+      "type": "word-sort",
+      "question": "Sort the words by how they begin.",
+      "activityId": "m6-sort"
+    },
+    "m6-g1": {
+      "type": "multiple-choice",
+      "question": "Which word contains a digraph from Group 1?",
+      "options": [
+        {
+          "text": "coat",
+          "correct": true,
+          "feedback": "oa is in Group 1."
+        },
+        {
+          "text": "shop",
+          "correct": false,
+          "feedback": "sh is in Group 2."
+        },
+        {
+          "text": "farm",
+          "correct": false,
+          "feedback": "ar is in Group 3."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      }
+    },
+    "m6-g2": {
+      "type": "multiple-choice",
+      "question": "Which word has the short oo sound?",
+      "options": [
+        {
+          "text": "book",
+          "correct": true,
+          "feedback": "The oo in book is short."
+        },
+        {
+          "text": "moon",
+          "correct": false,
+          "feedback": "The oo in moon is long."
+        },
+        {
+          "text": "food",
+          "correct": false,
+          "feedback": "The oo in food is long."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      }
+    },
+    "m6-g3": {
+      "type": "multiple-choice",
+      "question": "How many sounds does qu commonly represent?",
+      "options": [
+        {
+          "text": "Two: /k/ and /w/",
+          "correct": true,
+          "feedback": "You can hear both at the start of quiz."
+        },
+        {
+          "text": "One: /k/",
+          "correct": false,
+          "feedback": "Listen again to the start of quiz."
+        },
+        {
+          "text": "None, because it is silent",
+          "correct": false,
+          "feedback": "qu is heard clearly at the start of quit."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-4"
+      }
+    },
+    "m6-short": {
+      "type": "multiple-choice",
+      "question": "How many sounds are in ship?",
+      "options": [
+        {
+          "text": "3",
+          "correct": true,
+          "feedback": "/sh/ /i/ /p/"
+        },
+        {
+          "text": "4",
+          "correct": false,
+          "feedback": "ship has four letters, but sh represents one sound."
+        },
+        {
+          "text": "2",
+          "correct": false,
+          "feedback": "Say the word slowly and count each sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-5"
+      }
+    },
+    "m6-audio": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "d",
+          "correct": true,
+          "feedback": "That is the sound for d."
+        },
+        {
+          "text": "b",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for b in the Sound Library."
+        },
+        {
+          "text": "g",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for g in the Sound Library."
+        },
+        {
+          "text": "t",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-7"
+      },
+      "recordingId": "sound-d"
+    },
+    "m6-separate": {
+      "type": "scenario",
+      "situation": "A child reads chip as /k/ /h/ /i/ /p/.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“These two letters work together. They make one sound. Let's say it, then blend the word.”",
+          "correct": true,
+          "feedback": "This helps the child see the letter combination before blending."
+        },
+        {
+          "text": "“Say it faster and you will hear it.”",
+          "correct": false,
+          "feedback": "Saying separate letters faster will not produce the digraph sound."
+        },
+        {
+          "text": "“Just remember that this word is chip.”",
+          "correct": false,
+          "feedback": "The child needs to recognise ch in other words too."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-6"
+      }
+    },
+    "m7-sp-sock": {
+      "type": "multiple-choice",
+      "question": "How do you spell the word for something you wear on your foot?",
+      "options": [
+        {
+          "text": "sock",
+          "correct": true,
+          "feedback": "The /k/ sound comes immediately after a short vowel, so ck is used."
+        },
+        {
+          "text": "sok",
+          "correct": false,
+          "feedback": "There is a short vowel just before /k/ at the end of the word. Which spelling is used there?"
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-4"
+      }
+    },
+    "m7-sp-milk": {
+      "type": "multiple-choice",
+      "question": "Which spelling is right for the drink?",
+      "options": [
+        {
+          "text": "milk",
+          "correct": true,
+          "feedback": "The /k/ sound comes after l, not immediately after the short vowel, so ck is not used."
+        },
+        {
+          "text": "milck",
+          "correct": false,
+          "feedback": "ck is used only when /k/ comes immediately after the short vowel. Here, l comes first."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-4"
+      }
+    },
+    "m7-sp-hill": {
+      "type": "multiple-choice",
+      "question": "Which spelling is right for a small mountain?",
+      "options": [
+        {
+          "text": "hill",
+          "correct": true,
+          "feedback": "l is doubled after the short vowel."
+        },
+        {
+          "text": "hil",
+          "correct": false,
+          "feedback": "Think about the FLOSS rule: there is a short vowel before the final l."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-5"
+      }
+    },
+    "m7-sp-graph": {
+      "type": "multiple-choice",
+      "question": "Which spelling is right for a diagram that shows data?",
+      "options": [
+        {
+          "text": "graph",
+          "correct": true,
+          "feedback": "ph represents the /f/ sound here."
+        },
+        {
+          "text": "graf",
+          "correct": false,
+          "feedback": "The /f/ sound in this word is spelt with the ph pattern."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-2"
+      }
+    },
+    "m7-ea": {
+      "type": "multiple-choice",
+      "question": "Which sound does ea represent in team?",
+      "options": [
+        {
+          "text": "The long e sound",
+          "correct": true,
+          "feedback": "It is the same sound as in leaf, meat and seat."
+        },
+        {
+          "text": "The short e sound",
+          "correct": false,
+          "feedback": "Say team slowly and listen to the vowel."
+        },
+        {
+          "text": "Two separate sounds, /e/ and /a/",
+          "correct": false,
+          "feedback": "In this word, ea works together to represent one sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-1"
+      }
+    },
+    "m7-ph": {
+      "type": "multiple-choice",
+      "question": "Which sound does ph represent in photo?",
+      "options": [
+        {
+          "text": "/f/",
+          "correct": true,
+          "feedback": "ph represents the /f/ sound."
+        },
+        {
+          "text": "/p/ and /h/",
+          "correct": false,
+          "feedback": "The two letters work together to represent one sound."
+        },
+        {
+          "text": "/p/",
+          "correct": false,
+          "feedback": "Listen to the start of photo."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-2"
+      }
+    },
+    "m7-igh": {
+      "type": "multiple-choice",
+      "question": "How many sounds does igh represent in night?",
+      "options": [
+        {
+          "text": "1",
+          "correct": true,
+          "feedback": "igh is a trigraph: three letters representing one sound."
+        },
+        {
+          "text": "2",
+          "correct": false,
+          "feedback": "Say night slowly: /n/, the long i sound, /t/."
+        },
+        {
+          "text": "3",
+          "correct": false,
+          "feedback": "igh has three letters, but count what you hear."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-3"
+      }
+    },
+    "m7-ck": {
+      "type": "multiple-choice",
+      "question": "Which word follows the ck spelling rule?",
+      "options": [
+        {
+          "text": "neck",
+          "correct": true,
+          "feedback": "The /k/ sound comes immediately after a short vowel."
+        },
+        {
+          "text": "milk",
+          "correct": false,
+          "feedback": "The /k/ sound comes after l, so ck is not used."
+        },
+        {
+          "text": "desk",
+          "correct": false,
+          "feedback": "The /k/ sound comes after s, so ck is not used."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-4"
+      }
+    },
+    "m7-floss": {
+      "type": "multiple-choice",
+      "question": "Which letters does the FLOSS rule describe?",
+      "options": [
+        {
+          "text": "f, l, s and z",
+          "correct": true,
+          "feedback": "They are often doubled after a short vowel in one-syllable words."
+        },
+        {
+          "text": "b, d, p and t",
+          "correct": false,
+          "feedback": "Look at the final letters in puff, bell, miss and buzz."
+        },
+        {
+          "text": "a, e, i, o and u",
+          "correct": false,
+          "feedback": "These are vowels. The FLOSS rule is about final consonants."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-5"
+      }
+    },
+    "m7-magic": {
+      "type": "multiple-choice",
+      "question": "What happens when you add a final e to hop?",
+      "options": [
+        {
+          "text": "The vowel sound changes from short to long, making hope",
+          "correct": true,
+          "feedback": "The final e is silent, but it changes the vowel sound."
+        },
+        {
+          "text": "You hear an extra sound at the end",
+          "correct": false,
+          "feedback": "The final e is silent."
+        },
+        {
+          "text": "Nothing changes",
+          "correct": false,
+          "feedback": "Read hop and hope aloud and compare the vowel sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-6"
+      }
+    },
+    "m7-sort-q": {
+      "type": "word-sort",
+      "question": "Sort the words by their doubled letters.",
+      "activityId": "sort-floss"
+    },
+    "m7-audio": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "f",
+          "correct": true,
+          "feedback": "That is the sound for f."
+        },
+        {
+          "text": "s",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for s in the Sound Library."
+        },
+        {
+          "text": "v",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for v in the Sound Library."
+        },
+        {
+          "text": "t",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for t in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-2"
+      },
+      "recordingId": "sound-f"
+    },
+    "m7-give": {
+      "type": "scenario",
+      "situation": "A child reads give with a long i, to rhyme with five.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You used Magic e. Good thinking! This word is an exception. Let's try the short sound.”",
+          "correct": true,
+          "feedback": "This recognises good reasoning and explains that conventions have exceptions."
+        },
+        {
+          "text": "“No, you have forgotten the rule.”",
+          "correct": false,
+          "feedback": "The child applied the pattern correctly. The word is an exception."
+        },
+        {
+          "text": "“Never use Magic e.”",
+          "correct": false,
+          "feedback": "The pattern is useful for many words."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-6"
+      }
+    },
+    "m8-s1": {
+      "type": "scenario",
+      "situation": "A child reads snow using the ow sound in cow, then looks puzzled.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
+          "correct": true,
+          "feedback": "This builds on what the child knows and encourages flexible decoding."
+        },
+        {
+          "text": "“It's snow. Read the next word.”",
+          "correct": false,
+          "feedback": "The child does not get to try the other sound."
+        },
+        {
+          "text": "“You always get ow wrong.”",
+          "correct": false,
+          "feedback": "The child made a sensible first attempt. Encourage another try."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-9"
+      }
+    },
+    "m8-s2": {
+      "type": "scenario",
+      "situation": "A child writes the word play as “plai”.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You heard the sound correctly. At the end of a word, this sound is often spelt ay.”",
+          "correct": true,
+          "feedback": "This recognises good listening and shares a helpful convention."
+        },
+        {
+          "text": "“That is completely wrong.”",
+          "correct": false,
+          "feedback": "The child represented the sound with a real alternative spelling."
+        },
+        {
+          "text": "“Any spelling is fine.”",
+          "correct": false,
+          "feedback": "The child would benefit from learning where ay is often used."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-2"
+      }
+    },
+    "m8-ay": {
+      "type": "multiple-choice",
+      "question": "Where is ay often found in a word?",
+      "options": [
+        {
+          "text": "At the end",
+          "correct": true,
+          "feedback": "For example, day, play and stay."
+        },
+        {
+          "text": "In the middle",
+          "correct": false,
+          "feedback": "ai is often found within words."
+        },
+        {
+          "text": "Only at the start",
+          "correct": false,
+          "feedback": "Look at day, play and stay."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-2"
+      }
+    },
+    "m8-oy": {
+      "type": "multiple-choice",
+      "question": "Which word has the same sound as oi in coin?",
+      "options": [
+        {
+          "text": "toy",
+          "correct": true,
+          "feedback": "oi and oy are alternative spellings of the same sound."
+        },
+        {
+          "text": "cow",
+          "correct": false,
+          "feedback": "Say coin and cow aloud and compare the vowel sounds."
+        },
+        {
+          "text": "snow",
+          "correct": false,
+          "feedback": "Say coin and snow aloud and compare the vowel sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-3"
+      }
+    },
+    "m8-er-q": {
+      "type": "word-sort",
+      "question": "Sort the words by their spelling of the same sound.",
+      "activityId": "sort-er-ir-ur"
+    },
+    "m8-aw": {
+      "type": "multiple-choice",
+      "question": "Which group shows the spelling patterns or, al, au and aw?",
+      "options": [
+        {
+          "text": "fork, walk, haul, saw",
+          "correct": true,
+          "feedback": "Each word contains one of the four patterns."
+        },
+        {
+          "text": "coin, toy, boil, joy",
+          "correct": false,
+          "feedback": "These words contain oi and oy."
+        },
+        {
+          "text": "her, bird, turn, girl",
+          "correct": false,
+          "feedback": "These words contain er, ir and ur."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-5"
+      }
+    },
+    "m8-ew": {
+      "type": "multiple-choice",
+      "question": "Which word has the /yoo/ sound of ew?",
+      "options": [
+        {
+          "text": "few",
+          "correct": true,
+          "feedback": "few and pew have the /yoo/ sound."
+        },
+        {
+          "text": "grew",
+          "correct": false,
+          "feedback": "grew has the long oo sound."
+        },
+        {
+          "text": "chew",
+          "correct": false,
+          "feedback": "chew has the long oo sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-6"
+      }
+    },
+    "m8-ow-q": {
+      "type": "word-sort",
+      "question": "Sort the words by the sound of ow.",
+      "activityId": "sort-ow"
+    },
+    "m8-y": {
+      "type": "multiple-choice",
+      "question": "Which sound does y represent in gym?",
+      "options": [
+        {
+          "text": "Short i sound",
+          "correct": true,
+          "feedback": "gym and myth have this sound."
+        },
+        {
+          "text": "Long i sound",
+          "correct": false,
+          "feedback": "That is the sound in my and fly."
+        },
+        {
+          "text": "Long e sound",
+          "correct": false,
+          "feedback": "That is the sound in happy and funny."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-8"
+      }
+    },
+    "m8-audio": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "y",
+          "correct": true,
+          "feedback": "That is the sound for y."
+        },
+        {
+          "text": "w",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for w in the Sound Library."
+        },
+        {
+          "text": "j",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for j in the Sound Library."
+        },
+        {
+          "text": "u",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for u in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-8"
+      },
+      "recordingId": "sound-y"
+    },
+    "m8-check": {
+      "type": "scenario",
+      "situation": "A child reads brown using the ow sound in snow and says, “That isn't a word.”",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“Well noticed! What other sound can ow make? Let's try it.”",
+          "correct": true,
+          "feedback": "This praises the child for checking and prompts an alternative sound."
+        },
+        {
+          "text": "“Skip that word.”",
+          "correct": false,
+          "feedback": "The child is ready to try another sound with a little help."
+        },
+        {
+          "text": "“Guess from the picture.”",
+          "correct": false,
+          "feedback": "Trying the other sound helps the child decode the word."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-9"
+      }
+    },
+    "f1": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "b",
+          "correct": true,
+          "feedback": "That is the sound for b."
+        },
+        {
+          "text": "d",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for d in the Sound Library."
+        },
+        {
+          "text": "p",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for p in the Sound Library."
+        },
+        {
+          "text": "g",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for g in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "recordingId": "sound-b"
+    },
+    "f2": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "i",
+          "correct": true,
+          "feedback": "That is the sound for i."
+        },
+        {
+          "text": "e",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for e in the Sound Library."
+        },
+        {
+          "text": "a",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for a in the Sound Library."
+        },
+        {
+          "text": "u",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for u in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "recordingId": "sound-i"
+    },
+    "f3": {
+      "type": "multiple-choice",
+      "question": "Which is the best way to model the sound of m?",
+      "options": [
+        {
+          "text": "/m/, held cleanly",
+          "correct": true,
+          "feedback": "This is a pure sound, with nothing added."
+        },
+        {
+          "text": "“muh”",
+          "correct": false,
+          "feedback": "The extra “uh” can make blending difficult."
+        },
+        {
+          "text": "“em”",
+          "correct": false,
+          "feedback": "That is the name of the letter."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-4"
+      }
+    },
+    "f4": {
+      "type": "multiple-choice",
+      "question": "Which word ends with the sound sequence /k/ and /s/?",
+      "options": [
+        {
+          "text": "box",
+          "correct": true,
+          "feedback": "x commonly represents /k/ and /s/."
+        },
+        {
+          "text": "zip",
+          "correct": false,
+          "feedback": "zip ends with /p/."
+        },
+        {
+          "text": "web",
+          "correct": false,
+          "feedback": "web ends with /b/."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      }
+    },
+    "f5": {
+      "type": "multiple-choice",
+      "question": "A child wants to read hen. What should the child do after saying /h/ /e/ /n/?",
+      "options": [
+        {
+          "text": "Bring the sounds together to say the word",
+          "correct": true,
+          "feedback": "This is blending."
+        },
+        {
+          "text": "Say the letter names",
+          "correct": false,
+          "feedback": "Blending uses sounds, not letter names."
+        },
+        {
+          "text": "Look for a rhyming word",
+          "correct": false,
+          "feedback": "The next step is to join the sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-1"
+      }
+    },
+    "f6": {
+      "type": "multiple-choice",
+      "question": "Which shows segmenting?",
+      "options": [
+        {
+          "text": "dog → /d/ /o/ /g/",
+          "correct": true,
+          "feedback": "The spoken word is broken into its individual sounds."
+        },
+        {
+          "text": "/d/ /o/ /g/ → dog",
+          "correct": false,
+          "feedback": "This shows blending."
+        },
+        {
+          "text": "dog → “dee”, “oh”, “jee”",
+          "correct": false,
+          "feedback": "These are letter names, not sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-5"
+      }
+    },
+    "f7": {
+      "type": "multiple-choice",
+      "question": "Which word is the best first step for a child who finds three-sound words difficult?",
+      "options": [
+        {
+          "text": "in",
+          "correct": true,
+          "feedback": "A VC word has only two sounds to blend."
+        },
+        {
+          "text": "pin",
+          "correct": false,
+          "feedback": "This has three sounds. Try a two-sound word first."
+        },
+        {
+          "text": "spin",
+          "correct": false,
+          "feedback": "This has four sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-2"
+      }
+    },
+    "f8": {
+      "type": "multiple-choice",
+      "question": "Which word contains an R-blend?",
+      "options": [
+        {
+          "text": "trip",
+          "correct": true,
+          "feedback": "tr is an R-blend."
+        },
+        {
+          "text": "flag",
+          "correct": false,
+          "feedback": "fl is an L-blend."
+        },
+        {
+          "text": "nest",
+          "correct": false,
+          "feedback": "st at the end is an end-blend."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      }
+    },
+    "f9": {
+      "type": "multiple-choice",
+      "question": "How many sounds are in help?",
+      "options": [
+        {
+          "text": "4",
+          "correct": true,
+          "feedback": "/h/ /e/ /l/ /p/"
+        },
+        {
+          "text": "3",
+          "correct": false,
+          "feedback": "Both l and p keep their own sounds."
+        },
+        {
+          "text": "2",
+          "correct": false,
+          "feedback": "Say the word slowly and count each sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      }
+    },
+    "f10": {
+      "type": "multiple-choice",
+      "question": "How many sounds are in boat?",
+      "options": [
+        {
+          "text": "3",
+          "correct": true,
+          "feedback": "/b/, the sound for oa, and /t/."
+        },
+        {
+          "text": "4",
+          "correct": false,
+          "feedback": "boat has four letters, but oa represents one sound."
+        },
+        {
+          "text": "2",
+          "correct": false,
+          "feedback": "Say the word slowly and count each sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      }
+    },
+    "f11": {
+      "type": "multiple-choice",
+      "question": "Which word has the voiced th sound?",
+      "options": [
+        {
+          "text": "this",
+          "correct": true,
+          "feedback": "You can feel a buzz in your throat."
+        },
+        {
+          "text": "thin",
+          "correct": false,
+          "feedback": "The th in thin is unvoiced."
+        },
+        {
+          "text": "bath",
+          "correct": false,
+          "feedback": "The th in bath is unvoiced."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      }
+    },
+    "f12": {
+      "type": "multiple-choice",
+      "question": "Which word contains a digraph and not a consonant blend at the start?",
+      "options": [
+        {
+          "text": "shop",
+          "correct": true,
+          "feedback": "sh represents one sound."
+        },
+        {
+          "text": "stop",
+          "correct": false,
+          "feedback": "st is a consonant blend with two sounds."
+        },
+        {
+          "text": "clap",
+          "correct": false,
+          "feedback": "cl is a consonant blend with two sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-1"
+      }
+    },
+    "f13": {
+      "type": "multiple-choice",
+      "question": "What do we call igh in light?",
+      "options": [
+        {
+          "text": "A trigraph",
+          "correct": true,
+          "feedback": "Three letters represent one sound."
+        },
+        {
+          "text": "A digraph",
+          "correct": false,
+          "feedback": "A digraph has two letters."
+        },
+        {
+          "text": "A consonant blend",
+          "correct": false,
+          "feedback": "The letters represent one vowel sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-3"
+      }
+    },
+    "f14": {
+      "type": "multiple-choice",
+      "question": "Which word follows the FLOSS rule?",
+      "options": [
+        {
+          "text": "dress",
+          "correct": true,
+          "feedback": "s is doubled after a short vowel."
+        },
+        {
+          "text": "desk",
+          "correct": false,
+          "feedback": "The final letters are s and k. Nothing is doubled."
+        },
+        {
+          "text": "leaf",
+          "correct": false,
+          "feedback": "The f is not doubled, because ea is a long vowel sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-5"
+      }
+    },
+    "f15": {
+      "type": "multiple-choice",
+      "question": "What does the final e do in kite?",
+      "options": [
+        {
+          "text": "It is silent and changes the vowel sound",
+          "correct": true,
+          "feedback": "Compare kit and kite."
+        },
+        {
+          "text": "It adds a sound at the end",
+          "correct": false,
+          "feedback": "Say kite aloud. You cannot hear the e."
+        },
+        {
+          "text": "It doubles the t",
+          "correct": false,
+          "feedback": "Compare kit and kite, and listen to the vowel."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-6"
+      }
+    },
+    "f16": {
+      "type": "multiple-choice",
+      "question": "Which pair shows the same sound with different spellings?",
+      "options": [
+        {
+          "text": "rain and play",
+          "correct": true,
+          "feedback": "ai and ay both represent the long a sound."
+        },
+        {
+          "text": "snow and cow",
+          "correct": false,
+          "feedback": "These have the same spelling with different sounds."
+        },
+        {
+          "text": "grew and few",
+          "correct": false,
+          "feedback": "These have the same spelling with different sounds."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-1"
+      }
+    },
+    "f17": {
+      "type": "multiple-choice",
+      "question": "Which word has the same ow sound as brown?",
+      "options": [
+        {
+          "text": "now",
+          "correct": true,
+          "feedback": "now and brown both have the ow sound in cow."
+        },
+        {
+          "text": "show",
+          "correct": false,
+          "feedback": "show has the ow sound in snow."
+        },
+        {
+          "text": "grow",
+          "correct": false,
+          "feedback": "grow has the ow sound in snow."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-7"
+      }
+    },
+    "f18": {
+      "type": "multiple-choice",
+      "question": "Which sound does y represent in funny?",
+      "options": [
+        {
+          "text": "Long e sound",
+          "correct": true,
+          "feedback": "funny and happy have this sound."
+        },
+        {
+          "text": "Long i sound",
+          "correct": false,
+          "feedback": "That is the sound in my and fly."
+        },
+        {
+          "text": "Consonant sound",
+          "correct": false,
+          "feedback": "That is the sound in yes and yellow."
+        }
+      ],
+      "review": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-8"
+      }
+    },
+    "f19": {
+      "type": "scenario",
+      "situation": "You have modelled how to read ship, and the child has watched carefully. This is the child's first time with sh.",
+      "question": "What should you do next?",
+      "options": [
+        {
+          "text": "“Let's say the sounds and blend them together.”",
+          "correct": true,
+          "feedback": "This is We Do: practising together before the child tries alone."
+        },
+        {
+          "text": "“Now read these five words on your own.”",
+          "correct": false,
+          "feedback": "Practise together first, so that the child feels ready."
+        },
+        {
+          "text": "“Watch me read five more words.”",
+          "correct": false,
+          "feedback": "The child is ready to join in."
+        }
+      ],
+      "review": {
+        "moduleId": "module-9",
+        "screenId": "lesson-9-2"
+      }
+    },
+    "f20": {
+      "type": "scenario",
+      "situation": "A child reads frog as “fog” and looks unsure.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“Take your time. Let's look at the sounds again: /f/ /r/. Now let's blend.”",
+          "correct": true,
+          "feedback": "This is calm and constructive, and it points to the sound that was missed."
+        },
+        {
+          "text": "“No. Listen to how your friend reads it.”",
+          "correct": false,
+          "feedback": "Comparing children can lower confidence."
+        },
+        {
+          "text": "“Perfect!”",
+          "correct": false,
+          "feedback": "Praise should be honest. The child needs help to notice the missing sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-9",
+        "screenId": "lesson-9-3"
+      }
+    },
+    "m9-j1": {
+      "type": "scenario",
+      "situation": "Junior: Kai says “ess” when you show the letter s.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“That's the letter's name. Its sound is /s/, like the start of sun. Can you say it with me?”",
+          "correct": true,
+          "feedback": "This acknowledges what Kai knows and models the sound."
+        },
+        {
+          "text": "“Wrong. It's /s/.”",
+          "correct": false,
+          "feedback": "The correction is right, but it does not acknowledge what Kai knows."
+        },
+        {
+          "text": "“Yes, well done!” and show the next letter.",
+          "correct": false,
+          "feedback": "Kai needs the letter sound in order to blend words."
+        }
+      ],
+      "review": {
+        "moduleId": "module-2",
+        "screenId": "lesson-2-3"
+      }
+    },
+    "m9-j2": {
+      "type": "scenario",
+      "situation": "Junior: Lina reads rain as four separate sounds.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“Look, a and i work together to make one sound. Let's say it, then blend the word.”",
+          "correct": true,
+          "feedback": "This draws attention to the digraph before blending."
+        },
+        {
+          "text": "“Read it again, but faster.”",
+          "correct": false,
+          "feedback": "Speed will not help Lina recognise the digraph."
+        },
+        {
+          "text": "“That word is too hard for you.”",
+          "correct": false,
+          "feedback": "This may lower her confidence. She needs guidance with one part of the word."
+        }
+      ],
+      "review": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-6"
+      }
+    },
+    "m9-s1": {
+      "type": "scenario",
+      "situation": "Senior: Ravi reads cape as “cap”.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "“You read the first part well. What do you notice at the end? Let's see what the final e does.”",
+          "correct": true,
+          "feedback": "This recognises success and guides Ravi to the pattern."
+        },
+        {
+          "text": "“You missed a letter.”",
+          "correct": false,
+          "feedback": "This does not explain what the final e does."
+        },
+        {
+          "text": "“Close enough.”",
+          "correct": false,
+          "feedback": "Ravi needs help to notice how the final e changes the vowel sound."
+        }
+      ],
+      "review": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-6"
+      }
+    },
+    "m9-s2": {
+      "type": "scenario",
+      "situation": "Senior: Hana finishes every word quickly and looks bored.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "Invite her to find more words with the same pattern in a storybook",
+          "correct": true,
+          "feedback": "This extends her learning with a suitable challenge."
+        },
+        {
+          "text": "Ask her to wait quietly until everyone finishes",
+          "correct": false,
+          "feedback": "She would benefit from an additional challenge."
+        },
+        {
+          "text": "Ask her to correct the other children",
+          "correct": false,
+          "feedback": "This can affect the confidence of others and does not extend her own reading."
+        }
+      ],
+      "review": {
+        "moduleId": "module-9",
+        "screenId": "lesson-9-4"
+      }
+    },
+    "m9-ido": {
+      "type": "multiple-choice",
+      "question": "Which sentence belongs to the We Do step?",
+      "options": [
+        {
+          "text": "“Let's say the sounds and blend them together.”",
+          "correct": true,
+          "feedback": "In We Do, you practise together."
+        },
+        {
+          "text": "“Watch and listen to how I read this word.”",
+          "correct": false,
+          "feedback": "That is I Do, where you model the skill."
+        },
+        {
+          "text": "“Now, let's try reading this word on your own.”",
+          "correct": false,
+          "feedback": "That is You Do, where the child tries independently."
+        }
+      ],
+      "review": {
+        "moduleId": "module-9",
+        "screenId": "lesson-9-2"
+      }
+    },
+    "m9-prep": {
+      "type": "multiple-choice",
+      "question": "What should you do before a Power Up session?",
+      "options": [
+        {
+          "text": "Revisit the target sounds and practise the example words",
+          "correct": true,
+          "feedback": "This helps you to model accurately and confidently."
+        },
+        {
+          "text": "Memorise the storybook",
+          "correct": false,
+          "feedback": "Preparation focuses on the objectives, sounds, words and materials."
+        },
+        {
+          "text": "Prepare a test for the children",
+          "correct": false,
+          "feedback": "Power Up builds confidence through practice."
+        }
+      ],
+      "review": {
+        "moduleId": "module-9",
+        "screenId": "lesson-9-1"
+      }
+    },
+    "m9-sort-q": {
+      "type": "word-sort",
+      "question": "Which responses would help a child who has made a mistake?",
+      "activityId": "m9-effective"
+    },
+    "m9-audio": {
+      "type": "audio-match",
+      "question": "Which letter matches the sound you hear?",
+      "options": [
+        {
+          "text": "t",
+          "correct": true,
+          "feedback": "That is the sound for t."
+        },
+        {
+          "text": "d",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for d in the Sound Library."
+        },
+        {
+          "text": "p",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for p in the Sound Library."
+        },
+        {
+          "text": "k",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with the sound for k in the Sound Library."
+        }
+      ],
+      "review": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "recordingId": "sound-t"
+    },
+    "m9-story": {
+      "type": "scenario",
+      "situation": "You are reading an exciting part of a story and notice a word with ch, which the children learnt today.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "Carry on reading, and return to the word after the story",
+          "correct": true,
+          "feedback": "This reinforces the pattern without interrupting the children's enjoyment."
+        },
+        {
+          "text": "Stop and ask each child to sound out the word",
+          "correct": false,
+          "feedback": "Stopping at an exciting moment can interrupt the story."
+        },
+        {
+          "text": "Never mention sounds during story time",
+          "correct": false,
+          "feedback": "Storybooks are a good place to revisit sounds, at the right moment."
+        }
+      ],
+      "review": {
+        "moduleId": "module-9",
+        "screenId": "lesson-9-5"
+      }
+    }
+  }
+}

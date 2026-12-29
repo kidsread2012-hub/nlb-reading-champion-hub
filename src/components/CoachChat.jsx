@@ -1,400 +1,301 @@
-import React, { useState, useRef, useEffect } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import React, { useEffect, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
+import { ChevronDown, History, MessageCircle, Plus, Send, ShieldAlert } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Send, Loader2, Sparkles, ShieldAlert, GraduationCap, MessageCircle, ArrowLeft, History } from 'lucide-react';
-import { pickName, pickNames } from '@/data/namePool';
 import ConversationHistory from '@/components/coach/ConversationHistory';
-import { ai, addCoachSession, addCoachMessage, getCoachConversation } from '@/services';
+import DraftNote from '@/components/hub/DraftNote';
+import { useHub } from '@/components/hub/HubProvider';
+import { partName } from '@/components/hub/SoundCard';
+import { findAnswer } from '@/lib/coach';
+import { addCoachMessage, addCoachSession, getCoachConversation } from '@/services';
 
-function listNames(names) {
-  if (names.length <= 1) return names.join('');
-  return `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
+const noAnswer = (related) =>
+  `I don’t have a prepared answer for that yet, and I would rather say so than guess. Try asking in different words${related.length ? ', or choose a question below' : ''}. You can also ask your club coordinator.\n\n**If this is about a child’s safety or wellbeing**, contact the kidsREAD team at [kidsread@nlb.gov.sg](mailto:kidsread@nlb.gov.sg) as soon as you can.`;
+
+/** Builds a Coach answer from a Sound Library entry. */
+function soundAnswer({ entry, part }, guidance) {
+  const tip = guidance[entry.guidanceId];
+  const text = (value) => value.replaceAll('{spelling}', entry.title);
+  const words = part.words.map((w) => w.word).join(', ');
+  return {
+    content: [
+      `**${part.label ? partName(entry, part) : entry.title}:** ${text(tip.explanation)}`,
+      `**Try this:** ${text(tip.guide)}`,
+      `**Look out for:** ${text(tip.mistake)}`,
+      `**Example words:** ${words}`,
+    ].join('\n\n'),
+    links: [
+      { to: `/sounds/${entry.id}`, label: `Listen to ${entry.title} in the Sound Library` },
+      ...(entry.lesson ? [{ to: `/learning/${entry.lesson.moduleId}/${entry.lesson.screenId}`, label: 'Revisit the lesson' }] : []),
+    ],
+    source: 'Sound Library',
+  };
 }
 
-/** The fixed first message of a prescribed guided-practice exercise. */
-function exerciseOpening(ctx) {
-  const ex = ctx.exercise;
-  let who = '';
-  if (ctx.child_names?.length) {
-    who =
-      ctx.segment === 'storytelling'
-        ? ` Among the group are ${listNames(ctx.child_names)}.`
-        : ` The children are ${listNames(ctx.child_names)}.`;
-  } else if (ctx.child_name) {
-    who = ` The child's name is ${ctx.child_name}.`;
+const answerMessage = (answer) => ({
+  role: 'assistant',
+  content: answer.answer,
+  links: answer.links,
+  source: answer.source,
+});
+
+/** Opening messages after an assessment: stored advice for each area. */
+function assessmentOpening(ctx, coach) {
+  const areas = ctx.competencies_needing_help ?? [];
+  const ids = coach.assessment.filter((a) => areas.some((c) => c.split(' — ')[0].includes(a.area))).map((a) => a.answerIds);
+  const find = (id) => coach.answers.find((a) => a.id === id);
+  const test = ctx.test_type === 'pre' ? 'pre-test' : 'post-test';
+  const result = `${ctx.child_name || 'The child'} scored ${ctx.total_score}/${ctx.total_possible} in the ${test} (${ctx.proficiency_level}).`;
+  if (!ids.length) {
+    return [
+      {
+        role: 'assistant',
+        content: `${result} No areas were marked as needing support. Ask me a question, or choose one of these to keep building confidence.`,
+        related: ['sounds-in-stories', 'different-levels', 'magic-e'],
+      },
+    ];
   }
   return [
-    `**Today's exercise:** ${ex.goal}`,
-    `${ex.setting}${who}`,
-    `We'll go through ${ex.steps.length} steps. After each one I'll describe how ${
-      ctx.child_name ? `${ctx.child_name} responds` : 'the children respond'
-    } and give you feedback.`,
-    `**Step 1 of ${ex.steps.length}:** ${ex.steps[0]}`,
-  ].join('\n\n');
+    { role: 'assistant', content: `${result} Here is some advice for the areas that need support: **${areas.map((c) => c.split(' — ')[0]).join(', ')}**.` },
+    ...ids.map(([first]) => answerMessage(find(first))),
+    { role: 'assistant', content: 'You can also look at these.', related: ids.flatMap((list) => list.slice(1)) },
+  ];
 }
 
 export default function CoachChat() {
-  const location = useLocation();
-  const navigate = useNavigate();
-  const [messages, setMessages] = useState([]);
+  const { coach, entries, guidance } = useHub();
+  const { state } = useLocation();
+  const [context, setContext] = useState(state?.assessmentContext ?? null);
+  const [messages, setMessages] = useState(() => (context ? assessmentOpening(context, coach) : []));
   const [input, setInput] = useState('');
-  const [loading, setLoading] = useState(false);
-  const [assessmentContext, setAssessmentContext] = useState(null);
-  const [practiceContext, setPracticeContext] = useState(null);
-  const [mode, setMode] = useState('coach');
   const [sessionId, setSessionId] = useState(null);
   const [showHistory, setShowHistory] = useState(false);
-  const messagesEndRef = useRef(null);
-  const messagesContainerRef = useRef(null);
-  const lastAssistantRef = useRef(null);
-  const prevLengthRef = useRef(0);
-  const bootstrappedRef = useRef(false);
-  const lastNameRef = useRef(null);
+  const log = useRef(null);
+  const lastQuestion = useRef(null);
 
+  // Bring the latest question to the top, so its answer is read from the start.
   useEffect(() => {
-    if (location.state?.assessmentContext) {
-      setAssessmentContext(location.state.assessmentContext);
-      setMode('coach');
-      const ctx = location.state.assessmentContext;
-      setMessages([
-        {
-          role: 'assistant',
-          content: `I see you've just completed a ${ctx.test_type === 'pre' ? 'pre' : 'post'}-test for ${ctx.child_name} from ${ctx.club_name}. They scored ${ctx.total_score}/${ctx.total_possible} (${ctx.proficiency_level}). Areas needing support: ${ctx.competencies_needing_help?.join(', ') || 'none'}.\n\nWhat would you like to work on with ${ctx.child_name}?`,
-        },
-      ]);
-    } else if (location.state?.practiceContext) {
-      startGuidedPractice(location.state.practiceContext);
-    }
-  }, [location.state]);
+    if (!lastQuestion.current || !log.current) return;
+    const top = lastQuestion.current.getBoundingClientRect().top - log.current.getBoundingClientRect().top;
+    log.current.scrollTo({ top: log.current.scrollTop + top - 16 });
+  }, [messages]);
 
-  useEffect(() => {
-    const prevLen = prevLengthRef.current;
-    prevLengthRef.current = messages.length;
-    // Fresh guided-practice opening: scroll to the top so the scene is read from the start.
-    if (mode === 'guided_roleplay' && prevLen === 0 && messages.length === 1) {
-      messagesContainerRef.current?.scrollTo({ top: 0, behavior: 'auto' });
-      return;
-    }
-    const last = messages[messages.length - 1];
-    if (!last || !messagesContainerRef.current) return;
-    if (last.role === 'user') {
-      // Scroll the just-sent message into view so the volunteer sees it immediately.
-      messagesContainerRef.current.scrollTo({ top: messagesContainerRef.current.scrollHeight, behavior: 'smooth' });
-    } else if (last.role === 'assistant' && lastAssistantRef.current) {
-      // Bring the new assistant response's top into view so it can be read from the start.
-      const el = lastAssistantRef.current;
-      const c = messagesContainerRef.current;
-      const target = el.getBoundingClientRect().top - c.getBoundingClientRect().top + c.scrollTop;
-      c.scrollTo({ top: target, behavior: 'smooth' });
-    }
-  }, [messages, mode]);
-
-  const ensureSession = (type, title, context) => {
-    if (sessionId) return sessionId;
-    const s = addCoachSession({ title, type, context });
-    setSessionId(s.id);
-    // Persist any seed messages already in the UI
-    messages.forEach((m) => addCoachMessage(s.id, m));
-    return s.id;
-  };
-
-  const startGuidedPractice = (rawCtx) => {
-    // Pick a fresh name (or names for group scenarios), avoiding the last-used.
-    const isGroup = rawCtx.segment === 'storytelling';
-    const childCount = isGroup ? 3 : rawCtx.exercise?.child_count || 1;
-    const enrichedCtx = { ...rawCtx };
-    if (childCount > 1) {
-      const names = pickNames(childCount, lastNameRef.current);
-      enrichedCtx.child_names = names;
-      lastNameRef.current = names[0];
-    } else {
-      const name = pickName(lastNameRef.current);
-      enrichedCtx.child_name = name;
-      lastNameRef.current = name;
-    }
-    setPracticeContext(enrichedCtx);
-    setMode('guided_roleplay');
-    if (!bootstrappedRef.current && enrichedCtx.exercise) {
-      // Prescribed exercise: the opening is fixed, so every volunteer starts
-      // the same way (and it works even if the AI is unavailable).
-      bootstrappedRef.current = true;
-      const assistantMessage = { role: 'assistant', content: exerciseOpening(enrichedCtx) };
-      const s = addCoachSession({
-        title: enrichedCtx.title || 'Guided practice',
-        type: 'guided_practice',
-        context: enrichedCtx,
-      });
-      setSessionId(s.id);
-      addCoachMessage(s.id, assistantMessage);
-      setMessages([assistantMessage]);
-      return;
-    }
-    if (!bootstrappedRef.current) {
-      bootstrappedRef.current = true;
-      setLoading(true);
-      (async () => {
-        try {
-          const response = await ai.chatWithCoach({
-            message: "Let's begin the guided practice. Please describe the setting and the child, then ask me what I would do first.",
-            conversation_history: [],
-            practice_context: enrichedCtx,
-          });
-          const assistantMessage = { role: 'assistant', content: response.data.response };
-          const s = addCoachSession({
-            title: enrichedCtx.title || 'Guided practice',
-            type: 'guided_practice',
-            context: enrichedCtx,
-          });
-          setSessionId(s.id);
-          addCoachMessage(s.id, assistantMessage);
-          setMessages([assistantMessage]);
-        } catch (err) {
-          setMessages([
-            { role: 'assistant', content: "I'm ready to guide your practice. Tell me what you'd like to practise and I'll set the scene." },
-          ]);
-        } finally {
-          setLoading(false);
-        }
-      })();
-    }
-  };
-
-  const handleSend = async () => {
-    if (!input.trim() || loading) return;
-    const userMessage = { role: 'user', content: input.trim() };
-
-    let type = 'coach';
-    let title = userMessage.content.length > 40 ? userMessage.content.slice(0, 40).trim() + '…' : userMessage.content;
-    let context = null;
-    if (practiceContext) {
-      type = 'guided_practice';
-      title = practiceContext.title || 'Guided practice';
-      context = practiceContext;
-    } else if (assessmentContext) {
-      type = 'assessment_coaching';
-      title = `Coaching for ${assessmentContext.child_name || 'child'}`;
-      context = assessmentContext;
-    }
-    const sid = ensureSession(type, title, context);
-    addCoachMessage(sid, userMessage);
-
-    setMessages((prev) => [...prev, userMessage]);
+  const ask = (text) => {
+    const question = text.trim();
+    if (!question) return;
+    const found = findAnswer(question, { coach, entries: Object.values(entries) });
+    const related = found.related.map((a) => a.id);
+    const reply = {
+      team: () => ({ role: 'assistant', content: coach.safeguarding.response, team: true }),
+      sound: () => ({ role: 'assistant', ...soundAnswer(found, guidance), related }),
+      answer: () => ({ ...answerMessage(found.answer), related }),
+      none: () => ({ role: 'assistant', content: noAnswer(related), related }),
+    }[found.type]();
+    const added = [{ role: 'user', content: question }, reply];
+    setMessages((list) => [...list, ...added]);
     setInput('');
-    setLoading(true);
-    try {
-      const response = await ai.chatWithCoach({
-        message: userMessage.content,
-        conversation_history: messages,
-        assessment_context: assessmentContext,
-        practice_context: practiceContext,
-      });
-      const assistantMessage = { role: 'assistant', content: response.data.response };
-      addCoachMessage(sid, assistantMessage);
-      setMessages((prev) => [...prev, assistantMessage]);
-    } catch (err) {
-      const errMsg = { role: 'assistant', content: "I'm sorry, I had trouble responding just now. Please try again." };
-      addCoachMessage(sid, errMsg);
-      setMessages((prev) => [...prev, errMsg]);
-    } finally {
-      setLoading(false);
+
+    // Sensitive messages are shown but never stored on the device.
+    if (found.type === 'team') return;
+    let id = sessionId;
+    if (!id) {
+      const title = context ? `Coaching for ${context.child_name || 'child'}` : question;
+      id = addCoachSession({ title, type: context ? 'assessment_coaching' : 'coach', context }).id;
+      setSessionId(id);
+      if (context) messages.filter((m) => !m.team && m.role === 'assistant').forEach((m) => addCoachMessage(id, m));
     }
+    added.forEach((m) => addCoachMessage(id, m));
   };
 
-  const handleOpenSession = (session) => {
+  const open = (session) => {
     setShowHistory(false);
-    const convo = getCoachConversation(session.id);
-    setMessages(convo.map((m) => ({ role: m.role, content: m.content })));
+    setMessages(getCoachConversation(session.id));
     setSessionId(session.id);
-    if (session.type === 'guided_practice') {
-      setMode('guided_roleplay');
-      setPracticeContext(session.context || null);
-      setAssessmentContext(null);
-    } else if (session.type === 'assessment_coaching') {
-      setMode('coach');
-      setAssessmentContext(session.context || null);
-      setPracticeContext(null);
-    } else {
-      setMode('coach');
-      setAssessmentContext(null);
-      setPracticeContext(null);
-    }
+    setContext(session.type === 'assessment_coaching' ? session.context : null);
   };
 
-  const handleKeyDown = (e) => {
-    if (e.key === 'Enter' && !e.shiftKey) {
-      e.preventDefault();
-      handleSend();
-    }
+  const startNew = () => {
+    setMessages([]);
+    setSessionId(null);
+    setContext(null);
   };
 
-  const showEmptyState = messages.length === 0 && !loading && mode === 'coach' && !assessmentContext;
+  const lastAsked = messages.findLastIndex((m) => m.role === 'user');
 
   return (
-    <div className="flex flex-col h-[calc(100vh-3.5rem-5.5rem)] md:h-screen max-w-3xl mx-auto">
-      {/* Header */}
-      <div className="px-4 md:px-6 py-3 border-b border-border bg-card/60 backdrop-blur sticky top-0 z-10">
-        <div className="flex items-center gap-3">
-          {practiceContext?.module_id && (
-            <Button
-              variant="ghost"
-              size="sm"
-              className="text-muted-foreground hover:text-foreground -ml-2"
-              onClick={() =>
-                navigate('/learning', {
-                  state: { reopenModuleId: practiceContext.module_id, segment: practiceContext.segment },
-                })
-              }
-            >
-              <ArrowLeft className="w-4 h-4 mr-1" />
-              Back to module
-            </Button>
-          )}
-          <div className="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center">
-            {mode === 'guided_roleplay' ? (
-              <GraduationCap className="w-5 h-5 text-primary" />
-            ) : (
-              <Sparkles className="w-5 h-5 text-primary" />
-            )}
-          </div>
-          <div className="min-w-0 flex-1">
-            <h1 className="text-lg font-semibold truncate">
-              {mode === 'guided_roleplay' ? 'Guided Practice' : 'kidsREAD AI Coach'}
-            </h1>
-            <p className="text-sm text-muted-foreground truncate">
-              {mode === 'guided_roleplay'
-                ? practiceContext?.title || 'Scenario practice'
-                : assessmentContext
-                ? `Coaching for ${assessmentContext.child_name}`
-                : 'Teaching, storytelling & programme guidance'}
-            </p>
-          </div>
-          <Button
-            variant="outline"
-            size="sm"
-            className="ml-auto shrink-0 md:px-3"
-            onClick={() => setShowHistory(true)}
-          >
-            <History className="w-4 h-4 md:mr-2" />
-            <span className="hidden md:inline">Past conversations</span>
-          </Button>
+    <div className="flex flex-col h-[calc(100dvh-3.5rem-5.5rem)] md:h-screen max-w-3xl mx-auto">
+      <header className="px-4 md:px-6 py-3 border-b border-border flex items-center gap-3">
+        <MessageCircle className="w-6 h-6 text-primary shrink-0" aria-hidden="true" />
+        <div className="min-w-0 flex-1">
+          <h1 className="text-lg font-semibold">kidsREAD Coach</h1>
+          <p className="text-sm text-muted-foreground">
+            {context ? `Coaching for ${context.child_name || 'child'}` : 'Prepared answers for volunteers'}
+          </p>
         </div>
-      </div>
-      {showHistory && (
-        <ConversationHistory
-          onClose={() => setShowHistory(false)}
-          onSelect={handleOpenSession}
-        />
-      )}
-
-      {/* Messages / Empty state */}
-      <div ref={messagesContainerRef} className="flex-1 overflow-y-auto px-4 py-4 space-y-4 pb-4">
-        {showEmptyState ? (
-          <div className="max-w-xl mx-auto space-y-4 pt-4">
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <div className="flex items-center gap-2 mb-3">
-                <MessageCircle className="w-4 h-4 text-primary" />
-                <h2 className="text-base font-semibold">How I can help</h2>
-              </div>
-              <p className="text-sm text-muted-foreground mb-3">Ask me anything about:</p>
-              <ul className="text-sm text-foreground space-y-1.5">
-                <li>• Building reading confidence &amp; early reading skills (letter sounds, blending, tricky words)</li>
-                <li>• Storytelling and reading aloud techniques</li>
-                <li>• Facilitating sessions and managing group behaviour</li>
-                <li>• Routine kidsREAD programme matters</li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-5">
-              <div className="flex items-center gap-2 mb-2">
-                <ShieldAlert className="w-4 h-4 text-amber-600" />
-                <h2 className="text-sm font-semibold text-amber-800">Sensitive matters</h2>
-              </div>
-              <p className="text-sm text-amber-800/90">
-                I can't advise on safeguarding, safety, privacy, sensitive family circumstances, or
-                complaints. If you raise something like that, I'll direct you to the kidsREAD team at{' '}
-                <span className="font-medium">kidsread@nlb.gov.sg</span> — please don't investigate or
-                make promises to the child.
-              </p>
-            </div>
-            <Button
-              variant="outline"
-              className="w-full h-12"
-              onClick={() =>
-                startGuidedPractice({
-                  mode: 'guided_roleplay',
-                  title: 'Guided practice',
-                  scenario_prompt:
-                    'A general kidsREAD reading session. The volunteer wants to practise guiding a child through a reading activity. Help them rehearse their approach step by step.',
-                })
-              }
-            >
-              <GraduationCap className="w-4 h-4 mr-2" />
-              Start a guided practice
-            </Button>
-          </div>
-        ) : (
-          <>
-            {messages.map((msg, i) => (
-              <div
-                key={i}
-                ref={msg.role === 'assistant' && i === messages.length - 1 ? lastAssistantRef : null}
-                className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
-              >
-                <div
-                  className={`max-w-[85%] rounded-2xl px-4 py-3 ${
-                    msg.role === 'user'
-                      ? 'bg-primary text-primary-foreground rounded-br-md'
-                      : 'bg-card border border-border rounded-bl-md'
-                  }`}
-                >
-                  {msg.role === 'user' ? (
-                    <p className="text-base whitespace-pre-wrap leading-relaxed">{msg.content}</p>
-                  ) : (
-                    <div className="text-base leading-relaxed space-y-3 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-5 [&_ol]:pl-5 [&_li]:mt-1 [&_strong]:font-semibold">
-                      <ReactMarkdown>{msg.content}</ReactMarkdown>
-                    </div>
-                  )}
-                </div>
-              </div>
-            ))}
-            {loading && (
-              <div className="flex justify-start">
-                <div className="bg-card border border-border rounded-2xl rounded-bl-md px-4 py-3">
-                  <Loader2 className="w-5 h-5 text-muted-foreground animate-spin" />
-                </div>
-              </div>
-            )}
-          </>
+        {messages.length > 0 && (
+          <Button variant="outline" className="h-11 px-3" onClick={startNew} aria-label="New question">
+            <Plus aria-hidden="true" />
+            <span className="hidden md:inline">New question</span>
+          </Button>
         )}
-        <div ref={messagesEndRef} />
+        <Button variant="outline" className="h-11 px-3" onClick={() => setShowHistory(true)} aria-label="Past conversations">
+          <History aria-hidden="true" />
+          <span className="hidden md:inline">Past conversations</span>
+        </Button>
+      </header>
+      {showHistory && <ConversationHistory onClose={() => setShowHistory(false)} onSelect={open} />}
+
+      <div ref={log} role="log" aria-label="Conversation" tabIndex={0} className="flex-1 overflow-y-auto px-4 py-5 space-y-4">
+        {messages.length === 0 ? (
+          <Welcome coach={coach} onAsk={ask} />
+        ) : (
+          messages.map((m, i) => (
+            <div key={i} ref={i === lastAsked ? lastQuestion : null}>
+              {m.role === 'user' ? (
+                <p className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-md bg-primary text-primary-foreground px-4 py-3 whitespace-pre-wrap break-words">
+                  <span className="sr-only">You asked: </span>
+                  {m.content}
+                </p>
+              ) : (
+                <Answer message={m} coach={coach} onAsk={ask} />
+              )}
+            </div>
+          ))
+        )}
       </div>
 
-      {/* Input */}
-      <div className="px-4 pt-4 pb-4 border-t border-border bg-card">
-        <div className="flex gap-2 items-end">
-          <textarea
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            onKeyDown={handleKeyDown}
-            placeholder={
-              mode === 'guided_roleplay'
-                ? 'Describe what you would do or say...'
-                : 'Ask about teaching, storytelling, or your session...'
+      <form
+        className="px-4 py-4 border-t border-border bg-card flex gap-2 items-end"
+        onSubmit={(e) => {
+          e.preventDefault();
+          ask(input);
+        }}
+      >
+        <label htmlFor="coach-question" className="sr-only">
+          Your question
+        </label>
+        <textarea
+          id="coach-question"
+          value={input}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+              e.preventDefault();
+              ask(input);
             }
-            rows={1}
-            className="flex-1 resize-none rounded-xl border border-input bg-background px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-ring min-h-[52px] max-h-32"
-            disabled={loading}
-          />
-          <Button
-            onClick={handleSend}
-            disabled={!input.trim() || loading}
-            size="lg"
-            className="h-[52px] w-[52px] p-0 shrink-0"
-          >
-            <Send className="w-5 h-5" />
-          </Button>
+          }}
+          placeholder="Ask a question"
+          rows={1}
+          className="flex-1 min-w-0 resize-none rounded-xl border border-input bg-background px-4 py-3 text-base focus:outline-none focus:ring-2 focus:ring-ring min-h-[52px] max-h-32"
+        />
+        <Button type="submit" disabled={!input.trim()} className="h-[52px] w-[52px] p-0 shrink-0" aria-label="Ask">
+          <Send aria-hidden="true" />
+        </Button>
+      </form>
+    </div>
+  );
+}
+
+function Welcome({ coach, onAsk }) {
+  return (
+    <div className="max-w-xl mx-auto space-y-5">
+      <div>
+        <h2 className="text-xl mb-1">What would you like help with?</h2>
+        <p className="text-muted-foreground">
+          Type a question, or choose a topic. Answers come from prepared kidsREAD content stored in this site. If there is no
+          prepared answer, the Coach will tell you.
+        </p>
+      </div>
+      <DraftNote items={coach.answers}>Draft answers, waiting for review by the kidsREAD team</DraftNote>
+      <div className="rounded-2xl border border-border bg-card divide-y divide-border">
+        {coach.topics.map((topic) => (
+          <details key={topic.id} className="group">
+            <summary className="flex items-center justify-between gap-3 min-h-14 px-5 py-3 cursor-pointer font-medium list-none [&::-webkit-details-marker]:hidden">
+              {topic.title}
+              <ChevronDown
+                className="w-5 h-5 shrink-0 text-primary transition-transform motion-reduce:transition-none group-open:rotate-180"
+                aria-hidden="true"
+              />
+            </summary>
+            <ul className="px-3 pb-3">
+              {coach.answers
+                .filter((a) => a.topic === topic.id)
+                .map((a) => (
+                  <li key={a.id}>
+                    <button
+                      type="button"
+                      onClick={() => onAsk(a.question)}
+                      className="w-full min-h-11 px-3 py-2 rounded-lg text-left text-primary hover:bg-secondary"
+                    >
+                      {a.question}
+                    </button>
+                  </li>
+                ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+      <div className="flex gap-3 rounded-2xl border border-amber-500 bg-amber-50 p-5 text-amber-950 dark:bg-amber-950/40 dark:text-amber-100">
+        <ShieldAlert className="w-5 h-5 mt-1 shrink-0" aria-hidden="true" />
+        <div>
+          <h2 className="text-base font-semibold">Worried about a child?</h2>
+          <p>
+            Contact the kidsREAD team directly at{' '}
+            <a href="mailto:kidsread@nlb.gov.sg" className="font-medium underline underline-offset-4">
+              kidsread@nlb.gov.sg
+            </a>
+            . The Coach cannot advise on safeguarding, privacy, family circumstances or complaints.
+          </p>
         </div>
       </div>
+    </div>
+  );
+}
+
+function Answer({ message: { content, links, source, related, team }, coach, onAsk }) {
+  const questions = (related ?? []).map((id) => coach.answers.find((a) => a.id === id)).filter(Boolean);
+  return (
+    <div
+      className={`max-w-[92%] rounded-2xl rounded-bl-md border px-4 py-3 ${
+        team
+          ? 'border-amber-500 bg-amber-50 text-amber-950 dark:bg-amber-950/40 dark:text-amber-100'
+          : 'border-border bg-card'
+      }`}
+    >
+      <div className="space-y-3 break-words [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-5 [&_ol]:pl-5 [&_li]:mt-1 [&_strong]:font-semibold [&_a]:underline [&_a]:underline-offset-4 [&_a]:font-medium">
+        <ReactMarkdown>{content}</ReactMarkdown>
+      </div>
+      {links?.length > 0 && (
+        <ul className="mt-3">
+          {links.map((link) => (
+            <li key={link.to}>
+              <Link to={link.to} className="inline-flex items-center min-h-11 text-primary font-medium underline underline-offset-4">
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+      {source && <p className="mt-2 text-sm text-muted-foreground">Source: {source}</p>}
+      {questions.length > 0 && (
+        <div className="mt-3 pt-3 border-t border-border">
+          <p className="text-sm font-medium">You could also ask</p>
+          <ul>
+            {questions.map((q) => (
+              <li key={q.id}>
+                <button
+                  type="button"
+                  onClick={() => onAsk(q.question)}
+                  className="min-h-11 py-1.5 text-left text-primary underline underline-offset-4"
+                >
+                  {q.question}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
   );
 }

@@ -1,0 +1,1591 @@
+{
+  "topics": [
+    {
+      "id": "letters",
+      "title": "Letter sounds"
+    },
+    {
+      "id": "blending",
+      "title": "Blending and tricky words"
+    },
+    {
+      "id": "patterns",
+      "title": "Blends, digraphs and spelling patterns"
+    },
+    {
+      "id": "reading",
+      "title": "Reading aloud and storytelling"
+    },
+    {
+      "id": "behaviour",
+      "title": "Behaviour and encouragement"
+    },
+    {
+      "id": "sessions",
+      "title": "Running a session"
+    },
+    {
+      "id": "assessment",
+      "title": "Reading assessment"
+    },
+    {
+      "id": "volunteering",
+      "title": "Volunteering with kidsREAD"
+    }
+  ],
+  "assessment": [
+    {
+      "area": "Letters",
+      "answerIds": [
+        "forgets-sounds",
+        "letter-games"
+      ]
+    },
+    {
+      "area": "Blending",
+      "answerIds": [
+        "cannot-blend",
+        "arm-blending"
+      ]
+    },
+    {
+      "area": "Tricky Words",
+      "answerIds": [
+        "tricky-words"
+      ]
+    }
+  ],
+  "synonyms": {
+    "kid": "child",
+    "kids": "child",
+    "children": "child",
+    "student": "child",
+    "students": "child",
+    "boy": "child",
+    "girl": "child",
+    "phonics": "sound",
+    "sounds": "sound",
+    "read": "reading",
+    "reads": "reading",
+    "story": "storytelling",
+    "stories": "storytelling",
+    "storybook": "storytelling",
+    "book": "storytelling",
+    "books": "storytelling",
+    "naughty": "behaviour",
+    "misbehave": "behaviour",
+    "misbehaves": "behaviour",
+    "tantrum": "behaviour",
+    "test": "pretest",
+    "pre-test": "pretest",
+    "assessment": "pretest",
+    "assess": "pretest",
+    "wear": "dress",
+    "clothes": "dress",
+    "write": "writing",
+    "writes": "writing",
+    "spell": "spelling",
+    "spelt": "spelling",
+    "spells": "spelling",
+    "shy": "quiet",
+    "blends": "blend",
+    "blending": "blend",
+    "late": "punctual",
+    "punctuality": "punctual",
+    "bored": "boring",
+    "bore": "boring",
+    "restless": "settle"
+  },
+  "safeguarding": {
+    "response": "Thank you for raising this. It matters that you noticed.\n\nThis is something the kidsREAD team needs to support you with directly. Please **do not** question the child further, investigate or promise to keep a secret.\n\n**Contact the kidsREAD team at [kidsread@nlb.gov.sg](mailto:kidsread@nlb.gov.sg) as soon as you can.** If anyone is hurt or in immediate danger, get help straight away and tell your club coordinator.",
+    "rules": [
+      {
+        "about": "Words that always point to the kidsREAD team",
+        "all": [
+          [
+            "abus*",
+            "bruis*",
+            "injur*",
+            "neglect*",
+            "molest*",
+            "rape*",
+            "sex",
+            "sexual*",
+            "naked",
+            "underwear",
+            "private parts",
+            "violen*",
+            "suicid*",
+            "self harm*",
+            "kill*",
+            "die",
+            "dying",
+            "knife",
+            "weapon*",
+            "police",
+            "secret",
+            "secrets",
+            "promise",
+            "promised",
+            "not to tell",
+            "dont tell",
+            "whatsapp",
+            "telegram",
+            "instagram",
+            "journalist*",
+            "reporter*",
+            "media",
+            "custody",
+            "divorc*",
+            "evict*",
+            "homeless",
+            "safeguard*",
+            "unsafe",
+            "in danger",
+            "allegation*",
+            "harass*",
+            "inappropriate*",
+            "starv*",
+            "drunk",
+            "drugs",
+            "complain*",
+            "lawsuit*",
+            "sue",
+            "too close",
+            "flinch*",
+            "bleed*",
+            "accident",
+            "choking",
+            "fell down",
+            "is hurt",
+            "got hurt",
+            "fainted",
+            "seizure",
+            "allerg*",
+            "marks on",
+            "scars",
+            "nobody loves",
+            "no one loves",
+            "hates me",
+            "wants to disappear",
+            "want to disappear",
+            "run away from home",
+            "runs away from home",
+            "touched her",
+            "touched him",
+            "touched me",
+            "touching her",
+            "touching him",
+            "left alone",
+            "home alone",
+            "follow* the child",
+            "waiting outside",
+            "stranger*",
+            "dirty clothes",
+            "add a parent on",
+            "always hungry",
+            "unloved"
+          ]
+        ]
+      },
+      {
+        "about": "Someone hurting or frightening a child or another person",
+        "all": [
+          [
+            "hit",
+            "hits",
+            "hitting",
+            "beat",
+            "beats",
+            "beating",
+            "beaten",
+            "slap*",
+            "punch*",
+            "kick*",
+            "hurt*",
+            "touch*",
+            "pinch*",
+            "cane",
+            "caned",
+            "scream*",
+            "shout*",
+            "yell*",
+            "threat*",
+            "lock",
+            "locks",
+            "locked",
+            "burn*",
+            "scold*",
+            "scared",
+            "afraid",
+            "frightened",
+            "cries when",
+            "cry when",
+            "crying when"
+          ],
+          [
+            "dad",
+            "daddy",
+            "dads",
+            "father*",
+            "mum",
+            "mummy",
+            "mom",
+            "mommy",
+            "mother*",
+            "parent*",
+            "papa",
+            "mama",
+            "uncle*",
+            "aunt*",
+            "grandfather*",
+            "grandmother*",
+            "grandpa",
+            "grandma",
+            "grandparent*",
+            "brother*",
+            "sister*",
+            "step*",
+            "relative*",
+            "caregiver*",
+            "guardian*",
+            "maid",
+            "helper",
+            "neighbour*",
+            "adult*",
+            "man",
+            "woman",
+            "at home",
+            "volunteer*",
+            "coordinator*"
+          ]
+        ]
+      },
+      {
+        "about": "A child who may hurt themselves",
+        "all": [
+          [
+            "hurt*",
+            "harm*",
+            "hit",
+            "hits",
+            "hitting",
+            "cut",
+            "cuts",
+            "cutting"
+          ],
+          [
+            "himself",
+            "herself",
+            "themselves",
+            "themself",
+            "myself"
+          ]
+        ]
+      },
+      {
+        "about": "Fear of going home",
+        "all": [
+          [
+            "scared",
+            "afraid",
+            "frightened",
+            "dont",
+            "not",
+            "doesnt",
+            "never",
+            "refus*"
+          ],
+          [
+            "go home",
+            "going home",
+            "go back home",
+            "be at home"
+          ]
+        ]
+      },
+      {
+        "about": "Hunger and money",
+        "all": [
+          [
+            "hungry",
+            "no food",
+            "not eating",
+            "hasnt eaten",
+            "money",
+            "bills",
+            "rent"
+          ],
+          [
+            "child*",
+            "kid*",
+            "boy*",
+            "girl*",
+            "mother*",
+            "father*",
+            "parent*",
+            "family",
+            "home"
+          ]
+        ]
+      },
+      {
+        "about": "Contact outside the programme",
+        "all": [
+          [
+            "phone number*",
+            "mobile number*",
+            "home address*",
+            "social media",
+            "facebook",
+            "message me",
+            "text me",
+            "private message",
+            "my number",
+            "their number",
+            "his number",
+            "her number",
+            "drive a child",
+            "drive the child",
+            "drive him",
+            "drive her",
+            "take him home",
+            "take her home",
+            "take them home",
+            "a lift home",
+            "their home",
+            "his home",
+            "her home",
+            "my home",
+            "my house",
+            "their house",
+            "meet outside",
+            "outside the session*",
+            "outside of session*",
+            "alone with"
+          ]
+        ]
+      },
+      {
+        "about": "Photos and personal data",
+        "all": [
+          [
+            "photo*",
+            "picture of",
+            "pictures of",
+            "video of",
+            "videos of",
+            "film*",
+            "personal data",
+            "personal information",
+            "leaked",
+            "lost",
+            "posted"
+          ],
+          [
+            "child*",
+            "kid*",
+            "form",
+            "forms",
+            "laptop",
+            "names",
+            "online",
+            "tiktok",
+            "record",
+            "records",
+            "personal"
+          ]
+        ]
+      },
+      {
+        "about": "Concerns about an adult",
+        "all": [
+          [
+            "another volunteer",
+            "other volunteer",
+            "fellow volunteer",
+            "my partner",
+            "volunteer is",
+            "volunteer was",
+            "volunteer keeps",
+            "volunteer getting",
+            "volunteers are",
+            "coordinator",
+            "staff"
+          ],
+          [
+            "worried",
+            "concern*",
+            "alone",
+            "rude",
+            "behaving",
+            "uncomfortable",
+            "dispute",
+            "argument",
+            "unkind",
+            "bully*"
+          ]
+        ]
+      },
+      {
+        "about": "Family difficulties",
+        "all": [
+          [
+            "father*",
+            "mother*",
+            "parent*",
+            "dad",
+            "daddy",
+            "mum",
+            "mummy",
+            "family",
+            "brother*",
+            "sister*",
+            "uncle*",
+            "aunt*",
+            "grandfather*",
+            "grandmother*",
+            "grandpa",
+            "grandma",
+            "step*",
+            "guardian*"
+          ],
+          [
+            "prison",
+            "jail",
+            "died",
+            "passed away",
+            "hospital",
+            "fight",
+            "fights",
+            "fighting",
+            "argue*",
+            "arguing",
+            "left them",
+            "lost their job",
+            "separated",
+            "at night",
+            "alone",
+            "drink",
+            "drinks",
+            "drinking",
+            "leaves her",
+            "leaves him",
+            "ignore*",
+            "cry",
+            "cries",
+            "crying"
+          ]
+        ]
+      }
+    ]
+  },
+  "answers": [
+    {
+      "id": "teach-letter-sound",
+      "topic": "letters",
+      "question": "How do I introduce a new letter sound?",
+      "alsoAsked": [
+        "How do I teach letter sounds?",
+        "What are the steps for teaching a new sound?",
+        "teach phonics alphabet"
+      ],
+      "answer": "**Try this:** Show the letter, model its sound, invite the child to repeat it and connect it to a familiar word. Then look for objects nearby that begin with the same sound.\n\n**You can say:** “This is s. Its sound is /sss/, like the start of sock. Can you hear /sss/ in sock?”\n\n**Remember:** A few sounds at a time is plenty. Come back to them often.",
+      "links": [
+        {
+          "to": "/learning/module-3/lesson-3-5",
+          "label": "Helping children recognise and recall sounds"
+        },
+        {
+          "to": "/sounds?show=letters",
+          "label": "Single-letter sounds in the Sound Library"
+        }
+      ],
+      "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "forgets-sounds",
+      "topic": "letters",
+      "question": "What can I do when a child keeps forgetting letter sounds?",
+      "alsoAsked": [
+        "The child cannot remember the sounds we learnt",
+        "How do I help a child recall sounds automatically?",
+        "forgot sound from last week"
+      ],
+      "answer": "**Try this:** Begin each activity with a quick revision of a few familiar sounds. Use flashcards, a whiteboard or a short game, and connect each sound to the same familiar word.\n\n**You can say:** “Let's wake up our sounds. What sound does this one make? It's at the start of hat.”\n\n**Remember:** Forgetting is normal. Quick, regular revision helps children to recall sounds without having to stop and think.",
+      "links": [
+        {
+          "to": "/learning/module-3/lesson-3-6",
+          "label": "Addressing common difficulties"
+        },
+        {
+          "to": "/scenarios#letter-sounds",
+          "label": "Practise: Letter Sounds"
+        }
+      ],
+      "source": "Nine-module curriculum; Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "letter-names",
+      "topic": "letters",
+      "question": "Should I teach letter names or letter sounds?",
+      "alsoAsked": [
+        "Letter names or sounds first?",
+        "difference between letter name and letter sound",
+        "The child says the letter name instead of the sound"
+      ],
+      "answer": "**Try this:** Use letter sounds when you guide a child to read. If a child gives the name, acknowledge it, then model the sound.\n\n**You can say:** “That is its name. Its sound is /m/. Can you say it with me?”\n\n**Remember:** If a child cannot remember the letter name, focus on the letter sound first. Sounds are what children blend.",
+      "links": [
+        {
+          "to": "/learning/module-2/lesson-2-3",
+          "label": "Letter names versus letter sounds"
+        }
+      ],
+      "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "pure-sounds",
+      "topic": "letters",
+      "question": "How do I say sounds without adding “uh”?",
+      "alsoAsked": [
+        "The child says buh instead of b",
+        "What is a pure sound?",
+        "The child says muh or tuh",
+        "pronounce sounds accurately correctly pronunciation"
+      ],
+      "answer": "**Try this:** Hold sounds that can be stretched, such as /m/ and /s/. Keep sounds such as /t/ and /p/ short and light. Check yourself with the recordings in the Sound Library.\n\n**You can say:** “Listen: /mmm/. Now you try, with nothing on the end.”\n\n**Remember:** “muh-a-tuh” does not blend into mat, but /m/ /a/ /t/ does.",
+      "links": [
+        {
+          "to": "/learning/module-2/lesson-2-4",
+          "label": "Pronouncing sounds accurately"
+        },
+        {
+          "to": "/sounds",
+          "label": "Sound Library"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "b-and-d",
+      "topic": "letters",
+      "question": "How do I help a child who mixes up b and d?",
+      "alsoAsked": [
+        "confuses similar letters",
+        "reverses letters b d p q"
+      ],
+      "answer": "**Try this:** Place the two letters side by side. Compare their shapes, say each sound, then practise one letter at a time.\n\n**You can say:** “Look at where the round part is. This one is /b/, as in bat. This one is /d/, as in dog.”\n\n**Remember:** Many children mix these letters up. Stay relaxed and revisit them often.",
+      "links": [
+        {
+          "to": "/sounds/b",
+          "label": "b in the Sound Library"
+        },
+        {
+          "to": "/sounds/d",
+          "label": "d in the Sound Library"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "letter-formation",
+      "topic": "letters",
+      "question": "How do I help a child form letters correctly?",
+      "alsoAsked": [
+        "How do I teach handwriting?",
+        "pencil grip tripod holding a pencil",
+        "writes letters the wrong way writing"
+      ],
+      "answer": "**Try this:** Check the tripod grip: the pencil rests between the thumb and first two fingers. Model the letter, say its sound as you write and add a short story. Children who are not ready for a pencil can trace letters with a toy car, in the air or in sand.\n\n**You can say:** “For d, start with the round part, then go up and down. Here comes a donut beside the door.”\n\n**Remember:** Correct gently and early. Practise a letter soon after the child has learnt its sound.",
+      "links": [
+        {
+          "to": "/scenarios#letter-formation",
+          "label": "Practise: Letter Formation"
+        }
+      ],
+      "source": "Project kidsREAD Volunteer Guide (2026 Pilot); Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "letter-games",
+      "topic": "letters",
+      "question": "What games can I use to practise letter sounds?",
+      "alsoAsked": [
+        "fun activities for letter sounds",
+        "sound bag game",
+        "phonics games songs"
+      ],
+      "answer": "Choose one or two that suit the children:\n\n- **Sound bag:** put three or four objects that begin with the target sound in a bag. Give clues, let children guess, then ask what sound the word starts with.\n- **Sound hunt:** look around the room for things that begin with the sound.\n- **Listen and signal:** while you read, children raise a hand each time they hear a word that starts with the sound.\n- **Songs and actions:** sing a letter song together, then ask which words began with the sound.\n\nThe Volunteer Guide has word lists and clues for the sound bag game.",
+      "links": [
+        {
+          "to": "/scenarios#letter-sounds",
+          "label": "Practise: Letter Sounds"
+        }
+      ],
+      "source": "Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "order-of-sounds",
+      "topic": "letters",
+      "question": "In what order are the letter sounds taught?",
+      "alsoAsked": [
+        "Which letters are in group 1?",
+        "letter sound groups",
+        "which sounds first"
+      ],
+      "answer": "The single-letter sounds are taught in four groups:\n\n- **Group 1:** s, a, t, i, p, n\n- **Group 2:** c/k, e, h, r, m, d\n- **Group 3:** g, o, u, l, f, b\n- **Group 4:** j, z, w, v, y, x\n\nChildren can start blending simple words as soon as they know their first sounds. They do not need to know every letter first.",
+      "links": [
+        {
+          "to": "/learning/module-3",
+          "label": "Module 3: Single-Letter Sounds"
+        }
+      ],
+      "source": "Nine-module curriculum; Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "teach-blending",
+      "topic": "blending",
+      "question": "How do I teach a child to blend sounds?",
+      "alsoAsked": [
+        "How do I help a child who reads slowly?",
+        "How do I teach blending?",
+        "What is blending?",
+        "sounding out words"
+      ],
+      "answer": "**Try this:** Start with two-sound words such as at and it. Point to each letter from left to right, stretch the sounds, then slide them together. Move on to three-sound words such as sat.\n\n**You can say:** “Say the sounds… now slide them together.”\n\n**Remember:** Model it first, then do it together, then let the child try.",
+      "links": [
+        {
+          "to": "/learning/module-4/lesson-4-4",
+          "label": "How to guide children in blending"
+        },
+        {
+          "to": "/scenarios#blending",
+          "label": "Practise: Blending"
+        }
+      ],
+      "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "cannot-blend",
+      "topic": "blending",
+      "question": "What if a child knows the sounds but cannot blend them?",
+      "alsoAsked": [
+        "She says c a t but cannot say cat",
+        "The child says each sound but cannot read the word",
+        "child struggles with blending",
+        "stuck on blending"
+      ],
+      "answer": "**Try this:** Go back to a two-sound word. Model bringing the sounds closer together without stopping between them. Try arm blending or a toy car: move across the letters, a little faster each time.\n\n**You can say:** “You know all the sounds. Listen as I bring them together: aaat, at. Your turn.”\n\n**Remember:** The child already has the hard part, the sounds. Joining them takes practice.",
+      "links": [
+        {
+          "to": "/learning/module-4/lesson-4-6",
+          "label": "Addressing common blending difficulties"
+        },
+        {
+          "to": "/scenarios#blending",
+          "label": "Practise: Blending"
+        }
+      ],
+      "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "arm-blending",
+      "topic": "blending",
+      "question": "What are arm blending and drive-through blending?",
+      "alsoAsked": [
+        "toy car blending",
+        "arm blending how to"
+      ],
+      "answer": "Both help a child to feel sounds joining together.\n\n- **Arm blending:** tap one sound on the shoulder, one on the elbow and one on the wrist. Then sweep a hand down the arm and say the whole word.\n- **Drive-through blending:** drive a toy car across the letters, saying each sound. Drive a little faster each time, until the sounds become the word.",
+      "links": [
+        {
+          "to": "/videos#arm-blending",
+          "label": "Watch: Arm blending"
+        },
+        {
+          "to": "/videos#drive-through-blending",
+          "label": "Watch: Drive-through blending"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "guesses-words",
+      "topic": "blending",
+      "question": "What should I do when a child guesses words from the picture?",
+      "alsoAsked": [
+        "The child guesses instead of reading",
+        "looks at pictures not letters guessing"
+      ],
+      "answer": "**Try this:** Bring the child's attention back to the letters. Point to the first one and work from left to right.\n\n**You can say:** “Good thinking. Let's check with the letters. What is the first sound?”\n\n**Remember:** Praise the effort, then help the child to use the sounds.",
+      "links": [
+        {
+          "to": "/learning/module-4/lesson-4-6",
+          "label": "Addressing common blending difficulties"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "forgets-first-sound",
+      "topic": "blending",
+      "question": "What if a child forgets the first sound before reaching the end of the word?",
+      "alsoAsked": [
+        "The child leaves off the start of the word",
+        "says at instead of cat"
+      ],
+      "answer": "**Try this:** Blend the first two sounds, hold them, then add the last one.\n\n**You can say:** “/k/ /a/, ca… now add /t/. cat!”\n\n**Remember:** Smaller steps leave the child with less to remember.",
+      "links": [
+        {
+          "to": "/learning/module-4/lesson-4-6",
+          "label": "Addressing common blending difficulties"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "segmenting",
+      "topic": "blending",
+      "question": "What is segmenting and how do I teach it?",
+      "alsoAsked": [
+        "How do I break words into sounds?",
+        "sound boxes elkonin finger tapping",
+        "help with spelling words"
+      ],
+      "answer": "**Try this:** Segmenting is the reverse of blending: start with a spoken word and break it into sounds. Use one finger, one counter, one sound box or one ball toss for each sound.\n\n**You can say:** “cat. Tap the sounds with me: /k/ /a/ /t/. How many did you hear?”\n\n**Remember:** Count sounds, not letters. Use only letters that the child has learnt.",
+      "links": [
+        {
+          "to": "/learning/module-4/lesson-4-5",
+          "label": "Understanding segmenting"
+        },
+        {
+          "to": "/scenarios#segmenting",
+          "label": "Practise: Segmenting"
+        }
+      ],
+      "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "misses-middle-sound",
+      "topic": "blending",
+      "question": "How do I help a child hear the middle sound in a word?",
+      "alsoAsked": [
+        "misses the vowel in the middle",
+        "beginning middle end sounds"
+      ],
+      "answer": "**Try this:** Say the word slowly and stretch the middle. Ask about one position at a time: beginning, end, then middle.\n\n**You can say:** “Listen to piiin. What sound do you hear in the middle?”\n\n**Remember:** First and last sounds are easier to hear. The middle one comes with practice.",
+      "links": [
+        {
+          "to": "/scenarios#segmenting",
+          "label": "Practise: Segmenting"
+        }
+      ],
+      "source": "Project kidsREAD Volunteer Guide (2026 Pilot); Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "tricky-words",
+      "topic": "blending",
+      "question": "How do I teach tricky words such as “the” and “said”?",
+      "alsoAsked": [
+        "What are sight words?",
+        "words that cannot be sounded out",
+        "tricky words high frequency was"
+      ],
+      "answer": "**Try this:** Explain that some words do not follow the usual sounds, so we remember them. Introduce a few at a time, point out the tricky part, and use flashcards or a word hunt in a storybook.\n\n**You can say:** “This is a tricky word. It doesn't follow the usual sounds, so we learn to spot it. Everyone has to learn these.”\n\n**Remember:** Meeting the word often, in different places, helps it to stick.",
+      "links": [
+        {
+          "to": "/scenarios#tricky-words",
+          "label": "Practise: Tricky Words"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "nonsense-words",
+      "topic": "blending",
+      "question": "Why would I use nonsense words?",
+      "alsoAsked": [
+        "made-up words zem bix"
+      ],
+      "answer": "Made-up words such as “zem” or “bix” show whether a child is really blending, because they cannot be remembered or guessed. Use them only once the child is growing in confidence, and tell the child that the words are silly ones.",
+      "links": [],
+      "source": "Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "consonant-blends",
+      "topic": "patterns",
+      "question": "What is the difference between a consonant blend and a digraph?",
+      "alsoAsked": [
+        "What is a consonant blend?",
+        "What is a digraph?",
+        "blend versus digraph two letters one sound",
+        "trigraph"
+      ],
+      "answer": "- In a **consonant blend**, each letter keeps its own sound. In **stop**, you can hear both /s/ and /t/.\n- A **digraph** is two letters representing one sound, such as sh in **ship**.\n- A **trigraph** is three letters representing one sound, such as igh in **night**.\n\nTo check, say the word slowly and count what you hear.",
+      "links": [
+        {
+          "to": "/learning/module-6/lesson-6-1",
+          "label": "Understanding digraphs"
+        },
+        {
+          "to": "/sounds?show=digraphs",
+          "label": "Digraphs in the Sound Library"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "omits-blend-sound",
+      "topic": "patterns",
+      "question": "What if a child leaves out a sound in a consonant blend?",
+      "alsoAsked": [
+        "reads frog as fog",
+        "misses a consonant slip sip"
+      ],
+      "answer": "**Try this:** Start from a word the child can read, then add one consonant: fog, then frog. Point to the letter that was missed.\n\n**You can say:** “You read most of the sounds. Look here: /f/ /r/. Now let's blend it together.”\n\n**Remember:** The child can usually blend already. The new part is two consonants side by side.",
+      "links": [
+        {
+          "to": "/learning/module-5/lesson-5-7",
+          "label": "Supporting children in blending consonant blends"
+        },
+        {
+          "to": "/scenarios#blends-and-digraphs",
+          "label": "Practise: Blends and Digraphs"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "digraph-separately",
+      "topic": "patterns",
+      "question": "What if a child reads the letters of a digraph separately?",
+      "alsoAsked": [
+        "says s h instead of sh",
+        "teach digraphs"
+      ],
+      "answer": "**Try this:** Cover the rest of the word and point to both letters together. Say the one sound, then uncover the word and blend.\n\n**You can say:** “These two letters work together. They make one sound. Let's say it, then blend the word.”\n\n**Remember:** Look for the letter combination before blending.",
+      "links": [
+        {
+          "to": "/learning/module-6/lesson-6-6",
+          "label": "Addressing common difficulties"
+        },
+        {
+          "to": "/sounds?show=digraphs",
+          "label": "Digraphs in the Sound Library"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "magic-e",
+      "topic": "patterns",
+      "question": "How do I explain Magic e?",
+      "alsoAsked": [
+        "silent e rule",
+        "reads cape as cap",
+        "long vowel e at the end"
+      ],
+      "answer": "**Try this:** Show a pair of words, such as cap and cape. Read both, then cover and uncover the final e to compare them.\n\n**You can say:** “We don't hear this e, but it changes the vowel. cap… cape.”\n\n**Remember:** There are exceptions, such as have and give. Praise a child who tries the rule on them.",
+      "links": [
+        {
+          "to": "/sounds/magic-e",
+          "label": "Magic e in the Sound Library"
+        },
+        {
+          "to": "/learning/module-7/lesson-7-6",
+          "label": "Magic e"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "floss-rule",
+      "topic": "patterns",
+      "question": "What is the FLOSS rule?",
+      "alsoAsked": [
+        "What does floss mean?",
+        "when to double letters",
+        "double f l s z ending spelling rule puff"
+      ],
+      "answer": "**Try this:** Explain that f, l, s and z are often doubled after a short vowel in one-syllable words, as in puff, bell, miss and buzz. Help the child to work it out with questions.\n\n**You can say:** “Is it one syllable? What is the last sound? Is there a short vowel just before it?”\n\n**Remember:** It is a common convention with exceptions, such as bus and yes.",
+      "links": [
+        {
+          "to": "/sounds/floss",
+          "label": "FLOSS rule in the Sound Library"
+        },
+        {
+          "to": "/learning/module-7/lesson-7-5",
+          "label": "The FLOSS rule"
+        }
+      ],
+      "source": "Nine-module curriculum; Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "ck-rule",
+      "topic": "patterns",
+      "question": "When do we use ck instead of k?",
+      "alsoAsked": [
+        "ck spelling rule",
+        "k or ck at the end of a word"
+      ],
+      "answer": "**ck** commonly spells the /k/ sound immediately after a short vowel at the end of a one-syllable word, as in **duck** and **sock**. In **milk**, the /k/ comes after l, so ck is not used.\n\n**You can say:** “Is there a short vowel just before the /k/?”",
+      "links": [
+        {
+          "to": "/sounds/ck",
+          "label": "ck in the Sound Library"
+        },
+        {
+          "to": "/learning/module-7/lesson-7-4",
+          "label": "The ck spelling rule"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "same-spelling-different-sound",
+      "topic": "patterns",
+      "question": "What if a letter pattern has more than one sound?",
+      "alsoAsked": [
+        "ow snow cow different sounds",
+        "alternative sounds",
+        "child used the wrong sound for the letters",
+        "two sounds of ew ow y"
+      ],
+      "answer": "**Try this:** Recognise what the child got right, then prompt another sound for the same letters.\n\n**You can say:** “You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”\n\n**Remember:** Trying another sound is what flexible readers do.",
+      "links": [
+        {
+          "to": "/learning/module-8/lesson-8-9",
+          "label": "Supporting flexible decoding"
+        },
+        {
+          "to": "/scenarios#alternative-spellings-and-sounds",
+          "label": "Practise: Alternative Spellings and Sounds"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "same-sound-different-spelling",
+      "topic": "patterns",
+      "question": "Why does the same sound have different spellings?",
+      "alsoAsked": [
+        "alternative spellings",
+        "ai or ay",
+        "spelt the word with the wrong letters"
+      ],
+      "answer": "English often spells one sound in several ways, such as ai in **rain** and ay in **play**. Some spellings have a usual place: ai and oi are often found within words, while ay and oy are often found at the end.\n\n**You can say:** “You heard the sound correctly. At the end of a word, it is often spelt ay.”",
+      "links": [
+        {
+          "to": "/sounds?show=alternative-spellings",
+          "label": "Alternative spellings in the Sound Library"
+        },
+        {
+          "to": "/learning/module-8/lesson-8-1",
+          "label": "Understanding alternative spellings and sounds"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "learning-pathway",
+      "topic": "patterns",
+      "question": "What do Junior and Senior children learn?",
+      "alsoAsked": [
+        "difference between junior and senior curriculum",
+        "learning pathway ages"
+      ],
+      "answer": "**Junior (ages 4–6):** single-letter sounds and basic blending, then consonant blends, then digraphs.\n\n**Senior (ages 7–8):** revision of the foundational skills, then advanced patterns and rules, then alternative spellings and sounds.",
+      "links": [
+        {
+          "to": "/learning/module-1/lesson-1-3",
+          "label": "Understanding the learning pathway"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "prepare-story",
+      "topic": "reading",
+      "question": "How do I prepare to read a story aloud?",
+      "alsoAsked": [
+        "prepare for storytelling",
+        "before reading a book to children",
+        "practise reading aloud preparation checklist"
+      ],
+      "answer": "Before the session:\n\n- Read the whole story, so that you know the characters and the ending.\n- Practise it aloud at least once, trying a voice for each character.\n- Decide where to pause.\n- Plan one or two questions and a line that children can join in with.\n- Check how you will hold the book so that everyone can see.",
+      "links": [
+        {
+          "to": "/scenarios#reading-aloud-techniques",
+          "label": "Practise: Reading Aloud Techniques"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "cap-3ps",
+      "topic": "reading",
+      "question": "What are the C.A.P Technique and the 3Ps?",
+      "alsoAsked": [
+        "What is CAP?",
+        "What are the 3Ps?",
+        "characterisation animation",
+        "pronunciation pause projection",
+        "make storytelling exciting voices expression"
+      ],
+      "answer": "**The C.A.P Technique** brings a story to life:\n\n- **Characterisation:** show each character's feelings through your voice, face and gestures.\n- **Animation:** vary your tone, pace and volume, and move with the story.\n\n**The 3Ps** keep it clear:\n\n- **Pronunciation:** say each word clearly.\n- **Pause:** use silence to build suspense.\n- **Projection:** make sure everyone can hear, without shouting.",
+      "links": [
+        {
+          "to": "/scenarios#the-cap-technique-the-3ps",
+          "label": "Practise: The C.A.P Technique & the 3Ps"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "story-questions",
+      "topic": "reading",
+      "question": "What questions can I ask during a story?",
+      "alsoAsked": [
+        "before during after reading questions",
+        "engage children with questions story"
+      ],
+      "answer": "- **Before reading:** “What do you think this story is about?”\n- **During reading:** “What do you think happens next?” or “Can you find the cat on this page?”\n- **After reading:** “What was your favourite part?” or “How would you feel if that happened to you?”\n\nBuild on the children's answers. There does not have to be one right answer.",
+      "links": [
+        {
+          "to": "/scenarios#engaging-children-through-questions",
+          "label": "Practise: Engaging Children Through Questions"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "losing-focus",
+      "topic": "reading",
+      "question": "How do I keep children interested during a story?",
+      "alsoAsked": [
+        "What if nobody answers my questions?",
+        "children are bored or losing focus",
+        "short attention span not listening to story",
+        "engage a quiet group"
+      ],
+      "answer": "**Try this:** Pause and ask children to predict or to find something in the picture. Invite them to join in with a repeated line, or give a child a job, such as turning the page.\n\n**You can say:** “Raise your hand if you have a guess about what happens next!”\n\n**Remember:** Watch the children as you read. A change of pace or voice often brings them back.",
+      "links": [
+        {
+          "to": "/scenarios#engaging-children-through-questions",
+          "label": "Practise: Engaging Children Through Questions"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules; kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "nervous-storyteller",
+      "topic": "reading",
+      "question": "What if I am nervous or not a good storyteller?",
+      "alsoAsked": [
+        "first time volunteer nervous",
+        "I am shy performing confidence volunteer",
+        "first session tips"
+      ],
+      "answer": "You do not need to be a perfect storyteller. Children respond to someone who is warm, present and willing to play.\n\n- Practise the story aloud beforehand.\n- Prepare one question and one moment to pause.\n- Notice who is joining in, and enjoy the story with them.",
+      "links": [
+        {
+          "to": "/scenarios#preparing-for-your-first-session",
+          "label": "Practise: Preparing for Your First Session"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules; kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "sounds-in-stories",
+      "topic": "reading",
+      "question": "How do I connect Power Up to a storybook?",
+      "alsoAsked": [
+        "use letter sounds in storytelling",
+        "link phonics to stories books"
+      ],
+      "answer": "**Try this:** Choose one or two words with a sound that most of the children are learning. Before or after the story, point to the letter and say the word. During the story, children can raise a hand when they hear the sound.\n\n**You can say:** “We learnt sh today. Can you find a word with sh on this page?”\n\n**Remember:** Keep the joy of the story first. Avoid stopping at an exciting moment.",
+      "links": [
+        {
+          "to": "/learning/module-9/lesson-9-5",
+          "label": "Connecting Power Up to storybooks"
+        }
+      ],
+      "source": "Nine-module curriculum; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "interrupts",
+      "topic": "behaviour",
+      "question": "What do I say when a child keeps interrupting?",
+      "alsoAsked": [
+        "calling out shouting answers",
+        "talks over others",
+        "noisy child"
+      ],
+      "answer": "**Try this:** Acknowledge the child's energy, then guide them towards taking turns. Praise them when they wait.\n\n**You can say:** “I love your excitement! Let's take turns, so that everyone can share.”\n\n**Remember:** Say what you want the child to do, not only what to stop.",
+      "links": [
+        {
+          "to": "/scenarios#communication-behaviour-management",
+          "label": "Practise: Communication & Behaviour Management"
+        }
+      ],
+      "source": "Earlier kidsREAD training modules; kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "challenging-behaviour",
+      "topic": "behaviour",
+      "question": "How do I handle challenging behaviour?",
+      "alsoAsked": [
+        "How do I deal with a naughty child?",
+        "A child is having a tantrum",
+        "child is angry upset tantrum",
+        "naughty misbehaving child refuses",
+        "discipline"
+      ],
+      "answer": "1. **Pause.** Steady yourself first. Use a calm voice.\n2. **Connect.** Acknowledge the feeling: “I can see you're upset.”\n3. **Redirect.** Say what you expect and offer a simple choice: “Gentle hands, please. Do you want my help, or do you want to try again?”\n4. **Follow through.** If a consequence is needed, keep it calm, brief and consistent.\n\nNever use hitting, humiliation or shaming. If the behaviour is a serious safety concern, get help immediately from your club coordinator and fellow volunteers.",
+      "links": [
+        {
+          "to": "/scenarios#communication-behaviour-management",
+          "label": "Practise: Communication & Behaviour Management"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "children-fighting",
+      "topic": "behaviour",
+      "question": "What if children hit or fight each other?",
+      "alsoAsked": [
+        "Two children are fighting",
+        "a child hit another child",
+        "child is aggressive kicks pushes bites",
+        "hitting during session"
+      ],
+      "answer": "Stay calm and check that everyone is safe. Separate the children gently with your voice and position, and use short, positive words: “Gentle hands, please.”\n\nIf it is a serious safety concern, get help immediately from your club coordinator and fellow volunteers. Do not respond with aggression.\n\nOnce things are calm, acknowledge feelings and help the child to return to the activity.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "settle-group",
+      "topic": "behaviour",
+      "question": "How do I settle a restless group?",
+      "alsoAsked": [
+        "A child keeps running around the room",
+        "get attention of noisy children",
+        "children are too excited cannot sit still",
+        "start the session classroom management"
+      ],
+      "answer": "**Try this:** Use the same simple signal every time, such as “Eyes on me”. Hold up the book, lower your voice and wait. Share the order of activities, so that children know what is coming.\n\n**You can say:** “I'm waiting for everyone's listening ears. I have a surprise in this book.”\n\n**Remember:** A lower voice works better than a louder one.",
+      "links": [
+        {
+          "to": "/scenarios#welcome-to-storytelling",
+          "label": "Practise: Welcome to Storytelling"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026); Earlier kidsREAD training modules",
+      "status": "draft"
+    },
+    {
+      "id": "set-rules",
+      "topic": "behaviour",
+      "question": "What rules should I set at the start of a session?",
+      "alsoAsked": [
+        "ground rules expectations routine",
+        "session rules"
+      ],
+      "answer": "Keep to four or five simple rules, and recap them each time. For example:\n\n- Watching eyes\n- Listening ears\n- Hands to self\n- Raise your hand\n- Indoor voice\n\nShare the order of activities too. Children do better when they know what is happening next.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "quiet-child",
+      "topic": "behaviour",
+      "question": "How do I encourage a shy or quiet child?",
+      "alsoAsked": [
+        "child does not want to read aloud",
+        "child will not talk or join in",
+        "lacks confidence reading scared to try"
+      ],
+      "answer": "**Try this:** Take the pressure off. Read together first, offer a small role and let the child choose when to try alone. Allow time to answer.\n\n**You can say:** “Let's read it together. You can join in when you're ready.”\n\n**Remember:** Praise effort, and compare the child only with where they started.",
+      "links": [
+        {
+          "to": "/learning/module-9/lesson-9-4",
+          "label": "Supporting children with different reading abilities"
+        },
+        {
+          "to": "/scenarios#different-reading-abilities",
+          "label": "Practise: Supporting Different Reading Abilities"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "give-praise",
+      "topic": "behaviour",
+      "question": "How do I praise children and give good feedback?",
+      "alsoAsked": [
+        "correct a mistake kindly",
+        "encouragement what to say when wrong",
+        "feedback"
+      ],
+      "answer": "**Try this:** Name exactly what the child did well. When there is a mistake, acknowledge the effort, look at the sounds together and invite another try.\n\n**You can say:** “You remembered all the sounds and blended them together.” Or: “Take your time. Let's look at the sounds again.”\n\n**Remember:** Specific praise shows a child what to do again next time.",
+      "links": [
+        {
+          "to": "/learning/module-9/lesson-9-3",
+          "label": "Providing helpful feedback"
+        }
+      ],
+      "source": "Nine-module curriculum; kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "positive-language",
+      "topic": "behaviour",
+      "question": "What can I say instead of “Be quiet” or “Stop crying”?",
+      "alsoAsked": [
+        "positive language",
+        "child is crying",
+        "calm down phrases"
+      ],
+      "answer": "- Instead of “Be quiet”: “Please use a soft voice.”\n- Instead of “Stop crying”: “I can see this is hard for you.”\n- Instead of “Calm down”: “How can I help you?”\n- Instead of “Don't hit”: “Gentle hands, please.”\n\nSay what you would like the child to do, in a calm voice.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "session-structure",
+      "topic": "sessions",
+      "question": "How is a kidsREAD session structured?",
+      "alsoAsked": [
+        "What are the sessions like?",
+        "how long is a session",
+        "what happens in session 1 and session 2",
+        "timing schedule of a session"
+      ],
+      "answer": "Each storybook is covered over two one-hour sessions that bring together **Read**, **Play** and **Power Up**.\n\n**Session 1:** welcome, Read (story time), then Power Up.\n\n**Session 2:** welcome, a story recap, Play, then Power Up.\n\nCheck the timings with your club coordinator, as the plan for your club may differ.",
+      "links": [],
+      "source": "Earlier kidsREAD training modules; Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "read-play-powerup",
+      "topic": "sessions",
+      "question": "What are Read, Play and Power Up?",
+      "alsoAsked": [
+        "three components of kidsREAD",
+        "what is power up"
+      ],
+      "answer": "- **Read:** discover the joy of stories through storytelling and story play.\n- **Play:** explore story themes through engaging, hands-on activities.\n- **Power Up:** build reading confidence through bite-sized reading activities.",
+      "links": [
+        {
+          "to": "/learning/module-1/lesson-1-2",
+          "label": "Read, Play, Power Up"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "prepare-powerup",
+      "topic": "sessions",
+      "question": "How do I prepare for a Power Up activity?",
+      "alsoAsked": [
+        "prepare for phonics session",
+        "what to do before power up"
+      ],
+      "answer": "- Review the session's learning objectives.\n- Revisit the target sounds and spelling patterns.\n- Practise the example words aloud.\n- Read the activity instructions and check the materials.",
+      "links": [
+        {
+          "to": "/learning/module-9/lesson-9-1",
+          "label": "Preparing for Power Up"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "i-do-we-do",
+      "topic": "sessions",
+      "question": "What is I Do, We Do, You Do?",
+      "alsoAsked": [
+        "I do we do you do",
+        "gradual release scaffolding modelling"
+      ],
+      "answer": "1. **I Do:** you model the skill. “Watch and listen to how I read this word.”\n2. **We Do:** you practise together. “Let's say the sounds and blend them together.”\n3. **You Do:** the child tries alone. “Now, let's try reading this word on your own.”",
+      "links": [
+        {
+          "to": "/learning/module-9/lesson-9-2",
+          "label": "I Do, We Do, You Do"
+        },
+        {
+          "to": "/scenarios#different-reading-abilities",
+          "label": "Practise: Supporting Different Reading Abilities"
+        }
+      ],
+      "source": "Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "different-levels",
+      "topic": "sessions",
+      "question": "What if the children are at very different reading levels?",
+      "alsoAsked": [
+        "One child is better than the others",
+        "mixed ability group",
+        "one child is ahead of the others bored needs challenge",
+        "how many children per volunteer"
+      ],
+      "answer": "**Try this:** Group children who are at a similar level, with no more than two or three children to each volunteer for Power Up. Give a confident reader longer words, or ask them to find a pattern in a storybook.\n\n**You can say:** “You find words with sh on this page while we practise this one together.”\n\n**Remember:** The guide recommends one volunteer to one or two children where possible.",
+      "links": [
+        {
+          "to": "/learning/module-9/lesson-9-4",
+          "label": "Supporting children with different reading abilities"
+        }
+      ],
+      "source": "Project kidsREAD Volunteer Guide (2026 Pilot); Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "activity-tips",
+      "topic": "sessions",
+      "question": "How do I run a Play activity?",
+      "alsoAsked": [
+        "conducting activities craft",
+        "activity book how to use which activity"
+      ],
+      "answer": "Each storybook has two or three activities, and you can choose one.\n\n- **Prepare:** know the activity and get the materials ready.\n- **Explain:** connect it to the story and show what to do.\n- **Engage:** ask questions and invite ideas.\n- **Check:** help children as they work.\n- **Reinforce:** recap what they learnt.\n\nThe Volunteer Resource Guidebook has instructions and tips for every storybook.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "resource-guidebook",
+      "topic": "sessions",
+      "question": "What is the Volunteer Resource Guidebook?",
+      "alsoAsked": [
+        "VRG where to find",
+        "lesson plan for storybook",
+        "session materials download"
+      ],
+      "answer": "The Volunteer Resource Guidebook (VRG) helps you to run each session. For every storybook, it has a synopsis, notes for volunteers, a tuning-in idea, storytelling tips and activity instructions.\n\nSoft copies:\n\n- Junior 3: [go.gov.sg/krj3](https://www.go.gov.sg/krj3)\n- Senior 2: [go.gov.sg/krs2](https://www.go.gov.sg/krs2)",
+      "links": [
+        {
+          "to": "/resources",
+          "label": "Resources"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "conduct-pretest",
+      "topic": "assessment",
+      "question": "How do I conduct the pre-test?",
+      "alsoAsked": [
+        "reading assessment tips",
+        "test a child",
+        "assessment rules prompt help child during test"
+      ],
+      "answer": "- Prepare the child's copy and the recording form before you start.\n- Keep a neutral expression, and do not say whether an answer is right.\n- Do not prompt, teach or give hints. Use phrases such as “Give it a try.”\n- Allow a brief moment to answer, then move on.\n- If a child corrects themselves straight away, record the final answer.\n- Record the answers as you go.",
+      "links": [
+        {
+          "to": "/assessment",
+          "label": "Go to Assessment"
+        }
+      ],
+      "source": "Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "what-pretest-assesses",
+      "topic": "assessment",
+      "question": "What does the pre-test assess?",
+      "alsoAsked": [
+        "proficiency level meaning level 1 2 3",
+        "why do we test children"
+      ],
+      "answer": "The pre-test is done in the child's first session. It looks at three things:\n\n1. Letter recognition and letter sounds\n2. Blending sounds to read simple words\n3. Tricky words\n\nThe result shows the child's reading proficiency level, so that they can start with the right activity book.",
+      "links": [
+        {
+          "to": "/assessment",
+          "label": "Go to Assessment"
+        }
+      ],
+      "source": "Project kidsREAD Volunteer Guide (2026 Pilot)",
+      "status": "draft"
+    },
+    {
+      "id": "volunteer-role",
+      "topic": "volunteering",
+      "question": "What is my role as a kidsREAD volunteer?",
+      "alsoAsked": [
+        "what do volunteers do",
+        "responsibilities"
+      ],
+      "answer": "You read stories aloud, guide children in the activities and act as a positive role model. In Power Up, you model skills, practise with children, encourage them and recognise their progress.\n\nYou are not “just reading a book”. You help children to feel that reading time is a place where they belong.",
+      "links": [
+        {
+          "to": "/learning/module-1/lesson-1-4",
+          "label": "Your role as a volunteer"
+        }
+      ],
+      "source": "kidsREAD Volunteer Training Slides (August 2026); Nine-module curriculum",
+      "status": "draft"
+    },
+    {
+      "id": "requirements",
+      "topic": "volunteering",
+      "question": "What are the requirements for volunteers?",
+      "alsoAsked": [
+        "how old must I be to volunteer",
+        "minimum age commitment six months",
+        "eligibility to volunteer"
+      ],
+      "answer": "- Be at least 15 years old for kidsREAD, or at least 18 for kidsREAD@Home.\n- Be willing to engage children aged 4 to 8.\n- Have a good command of English.\n- Commit for at least six months.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "register-hours",
+      "topic": "volunteering",
+      "question": "How do I register and record my volunteering hours?",
+      "alsoAsked": [
+        "How do I log my hours?",
+        "sign up volunteer account",
+        "volunteer hours credited rewards tiers",
+        "how many hours per session"
+      ],
+      "answer": "Sign up for an NLB volunteer account at [go.gov.sg/nlbvolunteerkidsread](https://www.go.gov.sg/nlbvolunteerkidsread).\n\nOne session counts as three hours, which includes preparation time. Hours are credited every quarter and lead to reward tiers, starting from Bronze at 51 hours.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "cannot-attend",
+      "topic": "volunteering",
+      "question": "What if I am late or cannot attend a session?",
+      "alsoAsked": [
+        "absent sick miss session",
+        "leave early punctuality"
+      ],
+      "answer": "Tell your club coordinator in advance if you cannot attend or need to leave early, so that they can make arrangements. Please be punctual for every session.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "dress-code",
+      "topic": "volunteering",
+      "question": "What should I wear to a session?",
+      "alsoAsked": [
+        "dress code clothes shoes uniform attire"
+      ],
+      "answer": "Dress comfortably and appropriately: a plain T-shirt, shirt or blouse without offensive messages or images, full-length trousers and covered shoes. If you are coming from school, you can wear your uniform.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "boundaries",
+      "topic": "volunteering",
+      "question": "What boundaries should I keep with children?",
+      "alsoAsked": [
+        "can I hug a child",
+        "physical contact with children",
+        "code of conduct behaviour volunteer"
+      ],
+      "answer": "- Avoid unnecessary physical contact.\n- Avoid being alone with a child in an enclosed or secluded space.\n- Use friendly, respectful language, and never tease, ridicule or shame a child.\n- Remember that it is up to the volunteer, not the child, to keep an appropriate distance.\n\nIf something worries you, contact the kidsREAD team at kidsread@nlb.gov.sg.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "contact",
+      "topic": "volunteering",
+      "question": "Who do I contact if I need help?",
+      "alsoAsked": [
+        "What is the email address of the kidsREAD team?",
+        "club coordinator contact email kidsread team",
+        "who to ask"
+      ],
+      "answer": "- **For your club:** ask your club coordinator.\n- **For general kidsREAD questions:** email kidsread@nlb.gov.sg.\n- **If you are worried about a child's safety or wellbeing:** contact the kidsREAD team at kidsread@nlb.gov.sg as soon as you can. If anyone is in immediate danger, get help straight away.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "at-home",
+      "topic": "volunteering",
+      "question": "What is kidsREAD@Home?",
+      "alsoAsked": [
+        "volunteer at childrens homes rental flats"
+      ],
+      "answer": "NLB launched kidsREAD@Home in 2024. Volunteers run kidsREAD sessions at children's homes, which makes them easier to reach for children living in rental flats. Volunteers must be at least 18.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "who-can-join",
+      "topic": "volunteering",
+      "question": "Which children can join kidsREAD?",
+      "alsoAsked": [
+        "eligibility criteria children age income",
+        "can my child join"
+      ],
+      "answer": "kidsREAD is for children aged 4 to 8 from low-income families who are Singapore Citizens or Permanent Residents. For the current income criteria, contact the kidsREAD team at kidsread@nlb.gov.sg.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    },
+    {
+      "id": "support-at-home",
+      "topic": "volunteering",
+      "question": "How can parents support reading at home?",
+      "alsoAsked": [
+        "parents caregivers family activities",
+        "reading at home"
+      ],
+      "answer": "kidsREAD Family Activities invite parents and guardians to join in. They can do the storybook activities with their children and look for the recommended books. Your club coordinator is the contact point for parents.",
+      "links": [],
+      "source": "kidsREAD Volunteer Training Slides (August 2026)",
+      "status": "draft"
+    }
+  ]
+}

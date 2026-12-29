@@ -1,0 +1,190 @@
+{
+  "guidance": [
+    {
+      "id": "tip-letter-held",
+      "explanation": "The letter {spelling} represents one sound that you can hold for a moment.",
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Holding the sound helps the child hear how it joins the next one.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+    },
+    {
+      "id": "tip-letter-short",
+      "explanation": "The letter {spelling} represents one short sound.",
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+    },
+    {
+      "id": "tip-letter-b-d",
+      "explanation": "The letter {spelling} represents one short sound.",
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word. Keep the sound short and light.",
+      "mistake": "Children may confuse b and d because they look similar. Place the two letters side by side, compare their shapes and say each sound."
+    },
+    {
+      "id": "tip-letter-vowel",
+      "explanation": "The letter {spelling} is a vowel. In short words such as these, it represents its short sound.",
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word.",
+      "mistake": "Children may say the name of the letter. Acknowledge the name, then model the short sound."
+    },
+    {
+      "id": "tip-letter-c-k",
+      "explanation": "The letters c and k can represent the same sound, so they are taught together.",
+      "guide": "Show both letters and say the one sound they share. Then connect each letter to a familiar word.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+    },
+    {
+      "id": "tip-letter-x",
+      "explanation": "The letter x commonly represents two sounds said together: /k/ and /s/.",
+      "guide": "Say the end of box slowly, so that the child can hear both sounds.",
+      "mistake": "Children may count x as one sound because it is one letter. Say the word slowly and count what you hear."
+    },
+    {
+      "id": "tip-letter-y",
+      "explanation": "At the start of a word, the letter y represents its consonant sound. Senior children also learn other sounds for y.",
+      "guide": "Show the letter, model its sound and invite the child to say it with you. Then connect it to a familiar word.",
+      "mistake": "Children may add “uh” to the sound. Model it cleanly, with nothing added, and invite them to copy you."
+    },
+    {
+      "id": "tip-vc",
+      "explanation": "A VC word is a vowel followed by a consonant. It has two sounds to blend.",
+      "guide": "Point to each letter from left to right. Say the first sound, then slide into the second.",
+      "mistake": "Children may say the two sounds without joining them. Model bringing the sounds closer together, then blend with the child."
+    },
+    {
+      "id": "tip-cvc",
+      "explanation": "A CVC word is a consonant, a vowel and a consonant. It has three sounds to blend.",
+      "guide": "Point to each letter from left to right. If three sounds are difficult, blend the first two, then add the last one.",
+      "mistake": "Children may forget the first sound before they reach the last. Go back and blend in smaller steps."
+    },
+    {
+      "id": "tip-l-blend",
+      "explanation": "{spelling} is an L-blend: a consonant followed by l. Each consonant keeps its own sound.",
+      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word.",
+      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again."
+    },
+    {
+      "id": "tip-r-blend",
+      "explanation": "{spelling} is an R-blend: a consonant followed by r. Each consonant keeps its own sound.",
+      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word.",
+      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again."
+    },
+    {
+      "id": "tip-s-blend",
+      "explanation": "{spelling} is an S-blend: it begins with s. Each consonant keeps its own sound.",
+      "guide": "Say the two consonant sounds one after the other, then blend them with the rest of the word.",
+      "mistake": "Children may leave out one of the consonants. Point to the letter that was missed, say both sounds and blend the word again."
+    },
+    {
+      "id": "tip-end-blend",
+      "explanation": "{spelling} is an end-blend: two consonants at the end of a word. Each consonant keeps its own sound.",
+      "guide": "Blend the start of the word first, then add the last two sounds one after the other.",
+      "mistake": "Children may leave out one of the final consonants. Point to the letter that was missed and blend the word again."
+    },
+    {
+      "id": "tip-digraph",
+      "explanation": "The letters {spelling} work together to represent one sound. This is known as a digraph.",
+      "guide": "Encourage children to recognise {spelling} as one sound before blending it with the remaining sounds in the word.",
+      "mistake": "Children may attempt to pronounce the letters separately. Model the {spelling} sound again before guiding them to blend the word."
+    },
+    {
+      "id": "tip-digraph-sh",
+      "explanation": "The letters s and h work together to represent one sound. This is known as a digraph.",
+      "guide": "Encourage children to recognise sh as one sound before blending it with the remaining sounds in the word.",
+      "mistake": "Children may attempt to pronounce s and h separately. Model the sh sound again before guiding them to blend the word."
+    },
+    {
+      "id": "tip-digraph-oo",
+      "explanation": "The letters oo work together to represent one sound. The spelling has a long sound, as in moon, and a short sound, as in book.",
+      "guide": "Encourage children to recognise oo as one sound. If the first sound does not make a word they know, try the other one.",
+      "mistake": "Children may use only one of the two sounds. Place moon and book side by side and compare them."
+    },
+    {
+      "id": "tip-digraph-th",
+      "explanation": "The letters t and h work together to represent one sound. It is unvoiced in thin and voiced in this.",
+      "guide": "Rest a hand on your throat and say both sounds. You can feel a buzz only when the sound is voiced.",
+      "mistake": "Children may attempt to pronounce t and h separately, or use one th sound for every word. Model both sounds and compare thin with this."
+    },
+    {
+      "id": "tip-qu",
+      "explanation": "The spelling qu is taught with the digraphs, but it commonly represents two sounds: /k/ and /w/.",
+      "guide": "Point to both letters together and say the two sounds quickly, then blend them with the rest of the word.",
+      "mistake": "Children may say only /k/. Say the start of quiz slowly, so that they can hear both sounds."
+    },
+    {
+      "id": "tip-ea",
+      "explanation": "In these words, the letters ea work together to represent the long e sound.",
+      "guide": "Point to both letters together and say the sound before blending the word.",
+      "mistake": "Children may say the letters e and a separately. Cover the rest of the word, say one sound for ea, then blend again."
+    },
+    {
+      "id": "tip-ph",
+      "explanation": "The letters ph work together to represent the /f/ sound.",
+      "guide": "Point to both letters together and say /f/ before blending the word.",
+      "mistake": "Children may say the sounds for p and h separately. Remind them that these two letters work together."
+    },
+    {
+      "id": "tip-igh",
+      "explanation": "The letters igh work together to represent the long i sound. Three letters that represent one sound are known as a trigraph.",
+      "guide": "Point to all three letters together and say one sound before blending the word.",
+      "mistake": "Children may try to sound out g and h. Cover the other letters and show that igh makes one sound."
+    },
+    {
+      "id": "tip-ck",
+      "explanation": "The letters ck commonly represent the /k/ sound immediately after a short vowel at the end of a one-syllable word.",
+      "guide": "When a child is unsure how to spell the final /k/, ask: “Is there a short vowel just before it?”",
+      "mistake": "Children may use ck after another consonant, as in “milck”. Show that ck comes straight after the short vowel."
+    },
+    {
+      "id": "tip-floss",
+      "explanation": "The final consonants f, l, s and z are often doubled after a short vowel in one-syllable words. The doubled letters represent one sound. This is a common convention, with exceptions such as bus and yes.",
+      "guide": "Ask three questions: Is it a one-syllable word? Does it end in f, l, s or z? Is there a short vowel just before it?",
+      "mistake": "Children may write only one final letter, as in “puf”. Guide them through the three questions, so that they can work it out."
+    },
+    {
+      "id": "tip-magic-e",
+      "explanation": "A final silent e often changes the vowel sound before it, from short to long. There are exceptions, such as have and give.",
+      "guide": "Show a pair such as cap and cape. Read both words, then ask what changed.",
+      "mistake": "Children may read cape as “cap”, or say the final e aloud. Cover and uncover the e to compare the two words."
+    },
+    {
+      "id": "tip-ai-ay",
+      "explanation": "ai and ay are alternative spellings of the long a sound. ai is often found within words, while ay is often found at the end.",
+      "guide": "Compare the words side by side. Point to the letters that represent the sound, say it, then blend the word.",
+      "mistake": "Children may write “plai” for play. Praise them for hearing the sound, then show that ay is often used at the end."
+    },
+    {
+      "id": "tip-oi-oy",
+      "explanation": "oi and oy are alternative spellings of the same sound. oi is often found within words, while oy is often found at the end.",
+      "guide": "Compare the words side by side. Point to the letters that represent the sound, say it, then blend the word.",
+      "mistake": "Children may write “toi” for toy. Praise them for hearing the sound, then show that oy is often used at the end."
+    },
+    {
+      "id": "tip-er-ir-ur",
+      "explanation": "er, ir and ur can represent the same sound.",
+      "guide": "Compare the words side by side. Point to the letters that represent the sound, say it, then blend the word.",
+      "mistake": "Children may sound out the r separately. Point to both letters together and say one sound."
+    },
+    {
+      "id": "tip-or-al-au-aw",
+      "explanation": "or, al, au and aw are four spelling patterns. Use the example words to introduce each one, and follow the approved recordings.",
+      "guide": "Compare the words side by side. Point to the letters that represent the sound, say it, then blend the word.",
+      "mistake": "Children may sound out each letter, such as the l in walk. Point to the whole pattern before blending the word."
+    },
+    {
+      "id": "tip-ew",
+      "explanation": "The spelling ew has two common pronunciations: the long oo sound, as in grew, and /yoo/, as in few.",
+      "guide": "Encourage the child to try one sound and blend the word. If it does not make a word they know, ask: “Do you remember another sound these letters can make?”",
+      "mistake": "Children may use one sound for every word. Praise the attempt, then try the other sound together."
+    },
+    {
+      "id": "tip-ow",
+      "explanation": "The spelling ow has two pronunciations: one as in snow, and one as in cow.",
+      "guide": "Encourage the child to try one sound and blend the word. If it does not make a word they know, ask: “Do you remember another sound these letters can make?”",
+      "mistake": "Children may read snow with the ow sound in cow. Praise them for recognising ow, then try the other sound together."
+    },
+    {
+      "id": "tip-y-four",
+      "explanation": "The letter y can represent four sounds: its consonant sound, the long e sound, the long i sound and the short i sound.",
+      "guide": "Encourage the child to try one sound and blend the word. If it does not make a word they know, ask: “Do you remember another sound this letter can make?”",
+      "mistake": "Children may use the consonant sound for every y. Look at where y comes in the word, then try another sound."
+    }
+  ]
+}

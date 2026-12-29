@@ -346,8 +346,8 @@ function AssessmentResult({ result, metadata, navigate }) {
               const [sectionName, ...rest] = comp.split(' — ');
               const guidance = rest.join(' — ');
               return (
-                <div key={i} className="flex items-start gap-3 p-4 rounded-xl bg-accent/10">
-                  <span className="w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">
+                <div key={i} className="flex items-start gap-3 p-4 rounded-xl bg-primary/10">
+                  <span className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm shrink-0 mt-0.5">
                     {i + 1}
                   </span>
                   <div>

@@ -1,0 +1,3051 @@
+{
+  "levels": [
+    {
+      "id": "junior",
+      "title": "Junior"
+    },
+    {
+      "id": "senior",
+      "title": "Senior"
+    }
+  ],
+  "categories": [
+    {
+      "id": "letters",
+      "title": "Single-letter sounds",
+      "level": "junior"
+    },
+    {
+      "id": "blending",
+      "title": "Blending",
+      "level": "junior"
+    },
+    {
+      "id": "blends",
+      "title": "Consonant blends",
+      "level": "junior"
+    },
+    {
+      "id": "digraphs",
+      "title": "Digraphs",
+      "level": "junior"
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced phonics patterns and rules",
+      "level": "senior"
+    },
+    {
+      "id": "alternative-spellings",
+      "title": "Alternative spellings",
+      "level": "senior"
+    },
+    {
+      "id": "alternative-sounds",
+      "title": "Alternative sounds",
+      "level": "senior"
+    }
+  ],
+  "groups": [
+    {
+      "id": "letters-1",
+      "title": "Letter-Sound Group 1",
+      "category": "letters"
+    },
+    {
+      "id": "letters-2",
+      "title": "Letter-Sound Group 2",
+      "category": "letters"
+    },
+    {
+      "id": "letters-3",
+      "title": "Letter-Sound Group 3",
+      "category": "letters"
+    },
+    {
+      "id": "letters-4",
+      "title": "Letter-Sound Group 4",
+      "category": "letters"
+    },
+    {
+      "id": "vc",
+      "title": "VC words",
+      "category": "blending"
+    },
+    {
+      "id": "cvc",
+      "title": "CVC words",
+      "category": "blending"
+    },
+    {
+      "id": "l-blends",
+      "title": "L-blends",
+      "category": "blends"
+    },
+    {
+      "id": "r-blends",
+      "title": "R-blends",
+      "category": "blends"
+    },
+    {
+      "id": "s-blends",
+      "title": "S-blends",
+      "category": "blends"
+    },
+    {
+      "id": "end-blends",
+      "title": "End-blends",
+      "category": "blends"
+    },
+    {
+      "id": "digraphs-1",
+      "title": "Digraph Group 1",
+      "category": "digraphs"
+    },
+    {
+      "id": "digraphs-2",
+      "title": "Digraph Group 2",
+      "category": "digraphs"
+    },
+    {
+      "id": "digraphs-3",
+      "title": "Digraph Group 3",
+      "category": "digraphs"
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced patterns and rules",
+      "category": "advanced"
+    },
+    {
+      "id": "alternative-spellings",
+      "title": "Same sound, different spellings",
+      "category": "alternative-spellings"
+    },
+    {
+      "id": "alternative-sounds",
+      "title": "Same spelling, different sounds",
+      "category": "alternative-sounds"
+    }
+  ],
+  "entries": [
+    {
+      "id": "s",
+      "title": "s",
+      "category": "letters",
+      "group": "letters-1",
+      "parts": [
+        {
+          "id": "s",
+          "spelling": "s",
+          "patterns": [
+            "s"
+          ],
+          "recordingId": "sound-s",
+          "wordIds": [
+            "word-sun",
+            "word-sat",
+            "word-sock"
+          ]
+        }
+      ],
+      "exampleWordId": "word-sun",
+      "videoId": "letter-sounds-group-1",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "a",
+      "title": "a",
+      "category": "letters",
+      "group": "letters-1",
+      "parts": [
+        {
+          "id": "a",
+          "spelling": "a",
+          "patterns": [
+            "a"
+          ],
+          "recordingId": "sound-a",
+          "wordIds": [
+            "word-ant",
+            "word-at",
+            "word-sat"
+          ]
+        }
+      ],
+      "exampleWordId": "word-ant",
+      "videoId": "letter-sounds-group-1",
+      "guidanceId": "tip-letter-vowel",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "vowel",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "t",
+      "title": "t",
+      "category": "letters",
+      "group": "letters-1",
+      "parts": [
+        {
+          "id": "t",
+          "spelling": "t",
+          "patterns": [
+            "t"
+          ],
+          "recordingId": "sound-t",
+          "wordIds": [
+            "word-tap",
+            "word-tent"
+          ]
+        }
+      ],
+      "exampleWordId": "word-tap",
+      "videoId": "letter-sounds-group-1",
+      "guidanceId": "tip-letter-short",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "i",
+      "title": "i",
+      "category": "letters",
+      "group": "letters-1",
+      "parts": [
+        {
+          "id": "i",
+          "spelling": "i",
+          "patterns": [
+            "i"
+          ],
+          "recordingId": "sound-i",
+          "wordIds": [
+            "word-ink",
+            "word-in",
+            "word-pin"
+          ]
+        }
+      ],
+      "exampleWordId": "word-ink",
+      "videoId": "letter-sounds-group-1",
+      "guidanceId": "tip-letter-vowel",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "vowel",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "p",
+      "title": "p",
+      "category": "letters",
+      "group": "letters-1",
+      "parts": [
+        {
+          "id": "p",
+          "spelling": "p",
+          "patterns": [
+            "p"
+          ],
+          "recordingId": "sound-p",
+          "wordIds": [
+            "word-pan",
+            "word-pin",
+            "word-pick"
+          ]
+        }
+      ],
+      "exampleWordId": "word-pan",
+      "videoId": "letter-sounds-group-1",
+      "guidanceId": "tip-letter-short",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "n",
+      "title": "n",
+      "category": "letters",
+      "group": "letters-1",
+      "parts": [
+        {
+          "id": "n",
+          "spelling": "n",
+          "patterns": [
+            "n"
+          ],
+          "recordingId": "sound-n",
+          "wordIds": [
+            "word-net",
+            "word-neck",
+            "word-nest"
+          ]
+        }
+      ],
+      "exampleWordId": "word-net",
+      "videoId": "letter-sounds-group-1",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-1"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "c-k",
+      "title": "c / k",
+      "category": "letters",
+      "group": "letters-2",
+      "parts": [
+        {
+          "id": "c-k",
+          "spelling": "c / k",
+          "patterns": [
+            "c",
+            "k"
+          ],
+          "recordingId": "sound-k",
+          "wordIds": [
+            "word-cat",
+            "word-kit",
+            "word-cup"
+          ]
+        }
+      ],
+      "exampleWordId": "word-cat",
+      "videoId": "letter-sounds-group-2",
+      "guidanceId": "tip-letter-c-k",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "e",
+      "title": "e",
+      "category": "letters",
+      "group": "letters-2",
+      "parts": [
+        {
+          "id": "e",
+          "spelling": "e",
+          "patterns": [
+            "e"
+          ],
+          "recordingId": "sound-e",
+          "wordIds": [
+            "word-egg",
+            "word-hen",
+            "word-leg"
+          ]
+        }
+      ],
+      "exampleWordId": "word-egg",
+      "videoId": "letter-sounds-group-2",
+      "guidanceId": "tip-letter-vowel",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "vowel",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "h",
+      "title": "h",
+      "category": "letters",
+      "group": "letters-2",
+      "parts": [
+        {
+          "id": "h",
+          "spelling": "h",
+          "patterns": [
+            "h"
+          ],
+          "recordingId": "sound-h",
+          "wordIds": [
+            "word-hat",
+            "word-hen",
+            "word-hop"
+          ]
+        }
+      ],
+      "exampleWordId": "word-hat",
+      "videoId": "letter-sounds-group-2",
+      "guidanceId": "tip-letter-short",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "r",
+      "title": "r",
+      "category": "letters",
+      "group": "letters-2",
+      "parts": [
+        {
+          "id": "r",
+          "spelling": "r",
+          "patterns": [
+            "r"
+          ],
+          "recordingId": "sound-r",
+          "wordIds": [
+            "word-rat"
+          ]
+        }
+      ],
+      "exampleWordId": "word-rat",
+      "videoId": "letter-sounds-group-2",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "m",
+      "title": "m",
+      "category": "letters",
+      "group": "letters-2",
+      "parts": [
+        {
+          "id": "m",
+          "spelling": "m",
+          "patterns": [
+            "m"
+          ],
+          "recordingId": "sound-m",
+          "wordIds": [
+            "word-mat",
+            "word-miss",
+            "word-milk"
+          ]
+        }
+      ],
+      "exampleWordId": "word-mat",
+      "videoId": "letter-sounds-group-2",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "d",
+      "title": "d",
+      "category": "letters",
+      "group": "letters-2",
+      "parts": [
+        {
+          "id": "d",
+          "spelling": "d",
+          "patterns": [
+            "d"
+          ],
+          "recordingId": "sound-d",
+          "wordIds": [
+            "word-dog",
+            "word-duck",
+            "word-desk"
+          ]
+        }
+      ],
+      "exampleWordId": "word-dog",
+      "videoId": "letter-sounds-group-2",
+      "guidanceId": "tip-letter-b-d",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-2"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "g",
+      "title": "g",
+      "category": "letters",
+      "group": "letters-3",
+      "parts": [
+        {
+          "id": "g",
+          "spelling": "g",
+          "patterns": [
+            "g"
+          ],
+          "recordingId": "sound-g",
+          "wordIds": [
+            "word-goat"
+          ]
+        }
+      ],
+      "exampleWordId": "word-goat",
+      "videoId": "letter-sounds-group-3",
+      "guidanceId": "tip-letter-short",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "o",
+      "title": "o",
+      "category": "letters",
+      "group": "letters-3",
+      "parts": [
+        {
+          "id": "o",
+          "spelling": "o",
+          "patterns": [
+            "o"
+          ],
+          "recordingId": "sound-o",
+          "wordIds": [
+            "word-octopus",
+            "word-dog",
+            "word-hop"
+          ]
+        }
+      ],
+      "exampleWordId": "word-octopus",
+      "videoId": "letter-sounds-group-3",
+      "guidanceId": "tip-letter-vowel",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "vowel",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "u",
+      "title": "u",
+      "category": "letters",
+      "group": "letters-3",
+      "parts": [
+        {
+          "id": "u",
+          "spelling": "u",
+          "patterns": [
+            "u"
+          ],
+          "recordingId": "sound-u",
+          "wordIds": [
+            "word-umbrella",
+            "word-up",
+            "word-cup"
+          ]
+        }
+      ],
+      "exampleWordId": "word-umbrella",
+      "videoId": "letter-sounds-group-3",
+      "guidanceId": "tip-letter-vowel",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "vowel",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "l",
+      "title": "l",
+      "category": "letters",
+      "group": "letters-3",
+      "parts": [
+        {
+          "id": "l",
+          "spelling": "l",
+          "patterns": [
+            "l"
+          ],
+          "recordingId": "sound-l",
+          "wordIds": [
+            "word-leg",
+            "word-lamp",
+            "word-lift"
+          ]
+        }
+      ],
+      "exampleWordId": "word-leg",
+      "videoId": "letter-sounds-group-3",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "f",
+      "title": "f",
+      "category": "letters",
+      "group": "letters-3",
+      "parts": [
+        {
+          "id": "f",
+          "spelling": "f",
+          "patterns": [
+            "f"
+          ],
+          "recordingId": "sound-f",
+          "wordIds": [
+            "word-fan",
+            "word-fizz"
+          ]
+        }
+      ],
+      "exampleWordId": "word-fan",
+      "videoId": "letter-sounds-group-3",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "b",
+      "title": "b",
+      "category": "letters",
+      "group": "letters-3",
+      "parts": [
+        {
+          "id": "b",
+          "spelling": "b",
+          "patterns": [
+            "b"
+          ],
+          "recordingId": "sound-b",
+          "wordIds": [
+            "word-bat",
+            "word-back",
+            "word-bell"
+          ]
+        }
+      ],
+      "exampleWordId": "word-bat",
+      "videoId": "letter-sounds-group-3",
+      "guidanceId": "tip-letter-b-d",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-3"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "j",
+      "title": "j",
+      "category": "letters",
+      "group": "letters-4",
+      "parts": [
+        {
+          "id": "j",
+          "spelling": "j",
+          "patterns": [
+            "j"
+          ],
+          "recordingId": "sound-j",
+          "wordIds": [
+            "word-jam"
+          ]
+        }
+      ],
+      "exampleWordId": "word-jam",
+      "videoId": "letter-sounds-group-4",
+      "guidanceId": "tip-letter-short",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "z",
+      "title": "z",
+      "category": "letters",
+      "group": "letters-4",
+      "parts": [
+        {
+          "id": "z",
+          "spelling": "z",
+          "patterns": [
+            "z"
+          ],
+          "recordingId": "sound-z",
+          "wordIds": [
+            "word-zip"
+          ]
+        }
+      ],
+      "exampleWordId": "word-zip",
+      "videoId": "letter-sounds-group-4",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "w",
+      "title": "w",
+      "category": "letters",
+      "group": "letters-4",
+      "parts": [
+        {
+          "id": "w",
+          "spelling": "w",
+          "patterns": [
+            "w"
+          ],
+          "recordingId": "sound-w",
+          "wordIds": [
+            "word-web"
+          ]
+        }
+      ],
+      "exampleWordId": "word-web",
+      "videoId": "letter-sounds-group-4",
+      "guidanceId": "tip-letter-short",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "v",
+      "title": "v",
+      "category": "letters",
+      "group": "letters-4",
+      "parts": [
+        {
+          "id": "v",
+          "spelling": "v",
+          "patterns": [
+            "v"
+          ],
+          "recordingId": "sound-v",
+          "wordIds": [
+            "word-van"
+          ]
+        }
+      ],
+      "exampleWordId": "word-van",
+      "videoId": "letter-sounds-group-4",
+      "guidanceId": "tip-letter-held",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "y",
+      "title": "y",
+      "category": "letters",
+      "group": "letters-4",
+      "parts": [
+        {
+          "id": "y",
+          "spelling": "y",
+          "patterns": [
+            "y"
+          ],
+          "recordingId": "sound-y",
+          "wordIds": [
+            "word-yes",
+            "word-yellow"
+          ]
+        }
+      ],
+      "exampleWordId": "word-yes",
+      "videoId": "letter-sounds-group-4",
+      "guidanceId": "tip-letter-y",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "x",
+      "title": "x",
+      "category": "letters",
+      "group": "letters-4",
+      "parts": [
+        {
+          "id": "x",
+          "spelling": "x",
+          "patterns": [
+            "x"
+          ],
+          "recordingId": "sound-x",
+          "wordIds": [
+            "word-box"
+          ]
+        }
+      ],
+      "exampleWordId": "word-box",
+      "videoId": "letter-sounds-group-4",
+      "guidanceId": "tip-letter-x",
+      "lesson": {
+        "moduleId": "module-3",
+        "screenId": "lesson-3-4"
+      },
+      "concepts": [
+        "letter sound",
+        "letter",
+        "phoneme",
+        "consonant"
+      ]
+    },
+    {
+      "id": "vc",
+      "title": "VC words",
+      "category": "blending",
+      "group": "vc",
+      "parts": [
+        {
+          "id": "vc",
+          "spelling": "",
+          "patterns": [],
+          "label": "example word: at",
+          "recordingId": "word-at",
+          "wordIds": [
+            "word-at",
+            "word-in",
+            "word-it",
+            "word-am",
+            "word-an",
+            "word-up"
+          ]
+        }
+      ],
+      "exampleWordId": "word-at",
+      "videoId": "blending-two",
+      "guidanceId": "tip-vc",
+      "lesson": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-2"
+      },
+      "concepts": [
+        "blending",
+        "decoding",
+        "vowel-consonant",
+        "two sounds"
+      ]
+    },
+    {
+      "id": "cvc",
+      "title": "CVC words",
+      "category": "blending",
+      "group": "cvc",
+      "parts": [
+        {
+          "id": "cvc",
+          "spelling": "",
+          "patterns": [],
+          "label": "example word: sat",
+          "recordingId": "word-sat",
+          "wordIds": [
+            "word-sat",
+            "word-pin",
+            "word-cat",
+            "word-dog",
+            "word-hen",
+            "word-cup"
+          ]
+        }
+      ],
+      "exampleWordId": "word-sat",
+      "videoId": "blending-three",
+      "guidanceId": "tip-cvc",
+      "lesson": {
+        "moduleId": "module-4",
+        "screenId": "lesson-4-3"
+      },
+      "concepts": [
+        "blending",
+        "decoding",
+        "consonant-vowel-consonant",
+        "three sounds"
+      ]
+    },
+    {
+      "id": "bl",
+      "title": "bl",
+      "category": "blends",
+      "group": "l-blends",
+      "parts": [
+        {
+          "id": "bl",
+          "spelling": "bl",
+          "patterns": [
+            "bl"
+          ],
+          "recordingId": "sound-bl",
+          "wordIds": [
+            "word-black"
+          ]
+        }
+      ],
+      "exampleWordId": "word-black",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-l-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-3"
+      },
+      "concepts": [
+        "consonant blend",
+        "L-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "cl",
+      "title": "cl",
+      "category": "blends",
+      "group": "l-blends",
+      "parts": [
+        {
+          "id": "cl",
+          "spelling": "cl",
+          "patterns": [
+            "cl"
+          ],
+          "recordingId": "sound-cl",
+          "wordIds": [
+            "word-clap",
+            "word-cliff"
+          ]
+        }
+      ],
+      "exampleWordId": "word-clap",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-l-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-3"
+      },
+      "concepts": [
+        "consonant blend",
+        "L-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "fl",
+      "title": "fl",
+      "category": "blends",
+      "group": "l-blends",
+      "parts": [
+        {
+          "id": "fl",
+          "spelling": "fl",
+          "patterns": [
+            "fl"
+          ],
+          "recordingId": "sound-fl",
+          "wordIds": [
+            "word-flag"
+          ]
+        }
+      ],
+      "exampleWordId": "word-flag",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-l-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-3"
+      },
+      "concepts": [
+        "consonant blend",
+        "L-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "gl",
+      "title": "gl",
+      "category": "blends",
+      "group": "l-blends",
+      "parts": [
+        {
+          "id": "gl",
+          "spelling": "gl",
+          "patterns": [
+            "gl"
+          ],
+          "recordingId": "sound-gl",
+          "wordIds": [
+            "word-glad"
+          ]
+        }
+      ],
+      "exampleWordId": "word-glad",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-l-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-3"
+      },
+      "concepts": [
+        "consonant blend",
+        "L-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "pl",
+      "title": "pl",
+      "category": "blends",
+      "group": "l-blends",
+      "parts": [
+        {
+          "id": "pl",
+          "spelling": "pl",
+          "patterns": [
+            "pl"
+          ],
+          "recordingId": "sound-pl",
+          "wordIds": [
+            "word-plug"
+          ]
+        }
+      ],
+      "exampleWordId": "word-plug",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-l-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-3"
+      },
+      "concepts": [
+        "consonant blend",
+        "L-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sl",
+      "title": "sl",
+      "category": "blends",
+      "group": "l-blends",
+      "parts": [
+        {
+          "id": "sl",
+          "spelling": "sl",
+          "patterns": [
+            "sl"
+          ],
+          "recordingId": "sound-sl",
+          "wordIds": [
+            "word-slip"
+          ]
+        }
+      ],
+      "exampleWordId": "word-slip",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-l-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-3"
+      },
+      "concepts": [
+        "consonant blend",
+        "L-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "br",
+      "title": "br",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "br",
+          "spelling": "br",
+          "patterns": [
+            "br"
+          ],
+          "recordingId": "sound-br",
+          "wordIds": [
+            "word-brim"
+          ]
+        }
+      ],
+      "exampleWordId": "word-brim",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "cr",
+      "title": "cr",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "cr",
+          "spelling": "cr",
+          "patterns": [
+            "cr"
+          ],
+          "recordingId": "sound-cr",
+          "wordIds": [
+            "word-crab"
+          ]
+        }
+      ],
+      "exampleWordId": "word-crab",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "dr",
+      "title": "dr",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "dr",
+          "spelling": "dr",
+          "patterns": [
+            "dr"
+          ],
+          "recordingId": "sound-dr",
+          "wordIds": [
+            "word-drum"
+          ]
+        }
+      ],
+      "exampleWordId": "word-drum",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "fr",
+      "title": "fr",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "fr",
+          "spelling": "fr",
+          "patterns": [
+            "fr"
+          ],
+          "recordingId": "sound-fr",
+          "wordIds": [
+            "word-frog"
+          ]
+        }
+      ],
+      "exampleWordId": "word-frog",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "gr",
+      "title": "gr",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "gr",
+          "spelling": "gr",
+          "patterns": [
+            "gr"
+          ],
+          "recordingId": "sound-gr",
+          "wordIds": [
+            "word-grin"
+          ]
+        }
+      ],
+      "exampleWordId": "word-grin",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "pr",
+      "title": "pr",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "pr",
+          "spelling": "pr",
+          "patterns": [
+            "pr"
+          ],
+          "recordingId": "sound-pr",
+          "wordIds": [
+            "word-press"
+          ]
+        }
+      ],
+      "exampleWordId": "word-press",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "tr",
+      "title": "tr",
+      "category": "blends",
+      "group": "r-blends",
+      "parts": [
+        {
+          "id": "tr",
+          "spelling": "tr",
+          "patterns": [
+            "tr"
+          ],
+          "recordingId": "sound-tr",
+          "wordIds": [
+            "word-trip"
+          ]
+        }
+      ],
+      "exampleWordId": "word-trip",
+      "videoId": "teaching-l-r-blends",
+      "guidanceId": "tip-r-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-4"
+      },
+      "concepts": [
+        "consonant blend",
+        "R-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sc",
+      "title": "sc",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "sc",
+          "spelling": "sc",
+          "patterns": [
+            "sc"
+          ],
+          "recordingId": "sound-sc",
+          "wordIds": [
+            "word-scan"
+          ]
+        }
+      ],
+      "exampleWordId": "word-scan",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sk",
+      "title": "sk",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "sk",
+          "spelling": "sk",
+          "patterns": [
+            "sk"
+          ],
+          "recordingId": "sound-sk",
+          "wordIds": [
+            "word-skip"
+          ]
+        }
+      ],
+      "exampleWordId": "word-skip",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sm",
+      "title": "sm",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "sm",
+          "spelling": "sm",
+          "patterns": [
+            "sm"
+          ],
+          "recordingId": "sound-sm",
+          "wordIds": [
+            "word-smell"
+          ]
+        }
+      ],
+      "exampleWordId": "word-smell",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sn",
+      "title": "sn",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "sn",
+          "spelling": "sn",
+          "patterns": [
+            "sn"
+          ],
+          "recordingId": "sound-sn",
+          "wordIds": [
+            "word-snap"
+          ]
+        }
+      ],
+      "exampleWordId": "word-snap",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sp",
+      "title": "sp",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "sp",
+          "spelling": "sp",
+          "patterns": [
+            "sp"
+          ],
+          "recordingId": "sound-sp",
+          "wordIds": [
+            "word-spin"
+          ]
+        }
+      ],
+      "exampleWordId": "word-spin",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "st",
+      "title": "st",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "st",
+          "spelling": "st",
+          "patterns": [
+            "st"
+          ],
+          "recordingId": "sound-st",
+          "wordIds": [
+            "word-stop"
+          ]
+        }
+      ],
+      "exampleWordId": "word-stop",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sw",
+      "title": "sw",
+      "category": "blends",
+      "group": "s-blends",
+      "parts": [
+        {
+          "id": "sw",
+          "spelling": "sw",
+          "patterns": [
+            "sw"
+          ],
+          "recordingId": "sound-sw",
+          "wordIds": [
+            "word-swim"
+          ]
+        }
+      ],
+      "exampleWordId": "word-swim",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-s-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-5"
+      },
+      "concepts": [
+        "consonant blend",
+        "S-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "nd",
+      "title": "nd",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "nd",
+          "spelling": "nd",
+          "patterns": [
+            "nd"
+          ],
+          "recordingId": "sound-nd",
+          "wordIds": [
+            "word-hand"
+          ]
+        }
+      ],
+      "exampleWordId": "word-hand",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "nt",
+      "title": "nt",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "nt",
+          "spelling": "nt",
+          "patterns": [
+            "nt"
+          ],
+          "recordingId": "sound-nt",
+          "wordIds": [
+            "word-tent"
+          ]
+        }
+      ],
+      "exampleWordId": "word-tent",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "mp",
+      "title": "mp",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "mp",
+          "spelling": "mp",
+          "patterns": [
+            "mp"
+          ],
+          "recordingId": "sound-mp",
+          "wordIds": [
+            "word-lamp"
+          ]
+        }
+      ],
+      "exampleWordId": "word-lamp",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "st-end",
+      "title": "st",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "st-end",
+          "spelling": "st",
+          "patterns": [
+            "st"
+          ],
+          "label": "at the end of a word",
+          "recordingId": "sound-st",
+          "wordIds": [
+            "word-nest"
+          ]
+        }
+      ],
+      "exampleWordId": "word-nest",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "ft",
+      "title": "ft",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "ft",
+          "spelling": "ft",
+          "patterns": [
+            "ft"
+          ],
+          "recordingId": "sound-ft",
+          "wordIds": [
+            "word-lift"
+          ]
+        }
+      ],
+      "exampleWordId": "word-lift",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "sk-end",
+      "title": "sk",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "sk-end",
+          "spelling": "sk",
+          "patterns": [
+            "sk"
+          ],
+          "label": "at the end of a word",
+          "recordingId": "sound-sk",
+          "wordIds": [
+            "word-desk"
+          ]
+        }
+      ],
+      "exampleWordId": "word-desk",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "lk",
+      "title": "lk",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "lk",
+          "spelling": "lk",
+          "patterns": [
+            "lk"
+          ],
+          "recordingId": "sound-lk",
+          "wordIds": [
+            "word-milk"
+          ]
+        }
+      ],
+      "exampleWordId": "word-milk",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "ld",
+      "title": "ld",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "ld",
+          "spelling": "ld",
+          "patterns": [
+            "ld"
+          ],
+          "recordingId": "sound-ld",
+          "wordIds": [
+            "word-cold"
+          ]
+        }
+      ],
+      "exampleWordId": "word-cold",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "lt",
+      "title": "lt",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "lt",
+          "spelling": "lt",
+          "patterns": [
+            "lt"
+          ],
+          "recordingId": "sound-lt",
+          "wordIds": [
+            "word-belt"
+          ]
+        }
+      ],
+      "exampleWordId": "word-belt",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "lp",
+      "title": "lp",
+      "category": "blends",
+      "group": "end-blends",
+      "parts": [
+        {
+          "id": "lp",
+          "spelling": "lp",
+          "patterns": [
+            "lp"
+          ],
+          "recordingId": "sound-lp",
+          "wordIds": [
+            "word-help"
+          ]
+        }
+      ],
+      "exampleWordId": "word-help",
+      "videoId": "teaching-s-end-blends",
+      "guidanceId": "tip-end-blend",
+      "lesson": {
+        "moduleId": "module-5",
+        "screenId": "lesson-5-6"
+      },
+      "concepts": [
+        "consonant blend",
+        "End-blend",
+        "blending"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "ai",
+      "category": "digraphs",
+      "group": "digraphs-1",
+      "parts": [
+        {
+          "id": "ai",
+          "spelling": "ai",
+          "patterns": [
+            "ai"
+          ],
+          "recordingId": "sound-ai",
+          "wordIds": [
+            "word-rain",
+            "word-tail"
+          ]
+        }
+      ],
+      "exampleWordId": "word-rain",
+      "videoId": "digraph-sounds-group-1",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "oa",
+      "title": "oa",
+      "category": "digraphs",
+      "group": "digraphs-1",
+      "parts": [
+        {
+          "id": "oa",
+          "spelling": "oa",
+          "patterns": [
+            "oa"
+          ],
+          "recordingId": "sound-oa",
+          "wordIds": [
+            "word-boat",
+            "word-coat"
+          ]
+        }
+      ],
+      "exampleWordId": "word-boat",
+      "videoId": "digraph-sounds-group-1",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ie",
+      "title": "ie",
+      "category": "digraphs",
+      "group": "digraphs-1",
+      "parts": [
+        {
+          "id": "ie",
+          "spelling": "ie",
+          "patterns": [
+            "ie"
+          ],
+          "recordingId": "sound-ie",
+          "wordIds": [
+            "word-pie",
+            "word-tie"
+          ]
+        }
+      ],
+      "exampleWordId": "word-pie",
+      "videoId": "digraph-sounds-group-1",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ee",
+      "title": "ee",
+      "category": "digraphs",
+      "group": "digraphs-1",
+      "parts": [
+        {
+          "id": "ee",
+          "spelling": "ee",
+          "patterns": [
+            "ee"
+          ],
+          "recordingId": "sound-ee",
+          "wordIds": [
+            "word-feet",
+            "word-seed"
+          ]
+        }
+      ],
+      "exampleWordId": "word-feet",
+      "videoId": "digraph-sounds-group-1",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "or",
+      "title": "or",
+      "category": "digraphs",
+      "group": "digraphs-1",
+      "parts": [
+        {
+          "id": "or",
+          "spelling": "or",
+          "patterns": [
+            "or"
+          ],
+          "recordingId": "sound-or",
+          "wordIds": [
+            "word-fork",
+            "word-short"
+          ]
+        }
+      ],
+      "exampleWordId": "word-fork",
+      "videoId": "digraph-sounds-group-1",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-2"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ng",
+      "title": "ng",
+      "category": "digraphs",
+      "group": "digraphs-2",
+      "parts": [
+        {
+          "id": "ng",
+          "spelling": "ng",
+          "patterns": [
+            "ng"
+          ],
+          "recordingId": "sound-ng",
+          "wordIds": [
+            "word-ring",
+            "word-sing"
+          ]
+        }
+      ],
+      "exampleWordId": "word-ring",
+      "videoId": "digraph-sounds-group-2",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "oo",
+      "title": "oo",
+      "category": "digraphs",
+      "group": "digraphs-2",
+      "parts": [
+        {
+          "id": "oo-long",
+          "spelling": "oo",
+          "patterns": [
+            "oo"
+          ],
+          "label": "long sound",
+          "recordingId": "sound-oo-long",
+          "wordIds": [
+            "word-moon",
+            "word-food"
+          ]
+        },
+        {
+          "id": "oo-short",
+          "spelling": "oo",
+          "patterns": [
+            "oo"
+          ],
+          "label": "short sound",
+          "recordingId": "sound-oo-short",
+          "wordIds": [
+            "word-book",
+            "word-foot"
+          ]
+        }
+      ],
+      "exampleWordId": "word-moon",
+      "videoId": "digraph-sounds-group-2",
+      "guidanceId": "tip-digraph-oo",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ch",
+      "title": "ch",
+      "category": "digraphs",
+      "group": "digraphs-2",
+      "parts": [
+        {
+          "id": "ch",
+          "spelling": "ch",
+          "patterns": [
+            "ch"
+          ],
+          "recordingId": "sound-ch",
+          "wordIds": [
+            "word-chip",
+            "word-chop"
+          ]
+        }
+      ],
+      "exampleWordId": "word-chip",
+      "videoId": "digraph-sounds-group-2",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "sh",
+      "title": "sh",
+      "category": "digraphs",
+      "group": "digraphs-2",
+      "parts": [
+        {
+          "id": "sh",
+          "spelling": "sh",
+          "patterns": [
+            "sh"
+          ],
+          "recordingId": "sound-sh",
+          "wordIds": [
+            "word-ship",
+            "word-shop",
+            "word-fish",
+            "word-shell"
+          ]
+        }
+      ],
+      "exampleWordId": "word-ship",
+      "videoId": "digraph-sounds-group-2",
+      "guidanceId": "tip-digraph-sh",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "th",
+      "title": "th",
+      "category": "digraphs",
+      "group": "digraphs-2",
+      "parts": [
+        {
+          "id": "th-unvoiced",
+          "spelling": "th",
+          "patterns": [
+            "th"
+          ],
+          "label": "unvoiced",
+          "recordingId": "sound-th-unvoiced",
+          "wordIds": [
+            "word-thin",
+            "word-bath"
+          ]
+        },
+        {
+          "id": "th-voiced",
+          "spelling": "th",
+          "patterns": [
+            "th"
+          ],
+          "label": "voiced",
+          "recordingId": "sound-th-voiced",
+          "wordIds": [
+            "word-this",
+            "word-that"
+          ]
+        }
+      ],
+      "exampleWordId": "word-thin",
+      "videoId": "digraph-sounds-group-2",
+      "guidanceId": "tip-digraph-th",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-3"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "qu",
+      "title": "qu",
+      "category": "digraphs",
+      "group": "digraphs-3",
+      "parts": [
+        {
+          "id": "qu",
+          "spelling": "qu",
+          "patterns": [
+            "qu"
+          ],
+          "recordingId": "sound-qu",
+          "wordIds": [
+            "word-quit",
+            "word-quiz"
+          ]
+        }
+      ],
+      "exampleWordId": "word-quit",
+      "videoId": "digraph-sounds-group-3",
+      "guidanceId": "tip-qu",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-4"
+      },
+      "concepts": [
+        "digraph group",
+        "two sounds"
+      ]
+    },
+    {
+      "id": "oi",
+      "title": "oi",
+      "category": "digraphs",
+      "group": "digraphs-3",
+      "parts": [
+        {
+          "id": "oi",
+          "spelling": "oi",
+          "patterns": [
+            "oi"
+          ],
+          "recordingId": "sound-oi",
+          "wordIds": [
+            "word-coin",
+            "word-boil"
+          ]
+        }
+      ],
+      "exampleWordId": "word-coin",
+      "videoId": "digraph-sounds-group-3",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-4"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ue",
+      "title": "ue",
+      "category": "digraphs",
+      "group": "digraphs-3",
+      "parts": [
+        {
+          "id": "ue",
+          "spelling": "ue",
+          "patterns": [
+            "ue"
+          ],
+          "recordingId": "sound-ue",
+          "wordIds": [
+            "word-blue",
+            "word-cue"
+          ]
+        }
+      ],
+      "exampleWordId": "word-blue",
+      "videoId": "digraph-sounds-group-3",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-4"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "er",
+      "title": "er",
+      "category": "digraphs",
+      "group": "digraphs-3",
+      "parts": [
+        {
+          "id": "er",
+          "spelling": "er",
+          "patterns": [
+            "er"
+          ],
+          "recordingId": "sound-er",
+          "wordIds": [
+            "word-her",
+            "word-fern"
+          ]
+        }
+      ],
+      "exampleWordId": "word-her",
+      "videoId": "digraph-sounds-group-3",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-4"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ar",
+      "title": "ar",
+      "category": "digraphs",
+      "group": "digraphs-3",
+      "parts": [
+        {
+          "id": "ar",
+          "spelling": "ar",
+          "patterns": [
+            "ar"
+          ],
+          "recordingId": "sound-ar",
+          "wordIds": [
+            "word-car",
+            "word-farm"
+          ]
+        }
+      ],
+      "exampleWordId": "word-car",
+      "videoId": "digraph-sounds-group-3",
+      "guidanceId": "tip-digraph",
+      "lesson": {
+        "moduleId": "module-6",
+        "screenId": "lesson-6-4"
+      },
+      "concepts": [
+        "digraph",
+        "two letters one sound"
+      ]
+    },
+    {
+      "id": "ea",
+      "title": "ea",
+      "category": "advanced",
+      "group": "advanced",
+      "parts": [
+        {
+          "id": "ea",
+          "spelling": "ea",
+          "patterns": [
+            "ea"
+          ],
+          "label": "long e sound",
+          "recordingId": "sound-ee",
+          "wordIds": [
+            "word-leaf",
+            "word-meat",
+            "word-seat",
+            "word-team"
+          ]
+        }
+      ],
+      "exampleWordId": "word-leaf",
+      "videoId": "reading-ea",
+      "guidanceId": "tip-ea",
+      "lesson": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-1"
+      },
+      "concepts": [
+        "long vowel",
+        "long e",
+        "vowel digraph"
+      ]
+    },
+    {
+      "id": "ph",
+      "title": "ph",
+      "category": "advanced",
+      "group": "advanced",
+      "parts": [
+        {
+          "id": "ph",
+          "spelling": "ph",
+          "patterns": [
+            "ph"
+          ],
+          "label": "/f/ sound",
+          "recordingId": "sound-f",
+          "wordIds": [
+            "word-phone",
+            "word-photo",
+            "word-graph"
+          ]
+        }
+      ],
+      "exampleWordId": "word-phone",
+      "videoId": "reading-ph",
+      "guidanceId": "tip-ph",
+      "lesson": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-2"
+      },
+      "concepts": [
+        "digraph",
+        "f sound"
+      ]
+    },
+    {
+      "id": "igh",
+      "title": "igh",
+      "category": "advanced",
+      "group": "advanced",
+      "parts": [
+        {
+          "id": "igh",
+          "spelling": "igh",
+          "patterns": [
+            "igh"
+          ],
+          "label": "long i sound",
+          "recordingId": "sound-ie",
+          "wordIds": [
+            "word-night",
+            "word-light",
+            "word-right"
+          ]
+        }
+      ],
+      "exampleWordId": "word-night",
+      "videoId": "reading-igh",
+      "guidanceId": "tip-igh",
+      "lesson": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-3"
+      },
+      "concepts": [
+        "trigraph",
+        "long vowel",
+        "long i"
+      ]
+    },
+    {
+      "id": "ck",
+      "title": "ck",
+      "category": "advanced",
+      "group": "advanced",
+      "parts": [
+        {
+          "id": "ck",
+          "spelling": "ck",
+          "patterns": [
+            "ck"
+          ],
+          "label": "/k/ sound",
+          "recordingId": "sound-k",
+          "wordIds": [
+            "word-duck",
+            "word-back",
+            "word-pick",
+            "word-sock",
+            "word-neck"
+          ]
+        }
+      ],
+      "exampleWordId": "word-duck",
+      "videoId": "ck-rule",
+      "guidanceId": "tip-ck",
+      "lesson": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-4"
+      },
+      "concepts": [
+        "ck spelling rule",
+        "spelling rule",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "floss",
+      "title": "FLOSS rule",
+      "category": "advanced",
+      "group": "advanced",
+      "parts": [
+        {
+          "id": "ff",
+          "spelling": "ff",
+          "patterns": [
+            "ff"
+          ],
+          "recordingId": "sound-f",
+          "wordIds": [
+            "word-puff",
+            "word-cliff"
+          ]
+        },
+        {
+          "id": "ll",
+          "spelling": "ll",
+          "patterns": [
+            "ll"
+          ],
+          "recordingId": "sound-l",
+          "wordIds": [
+            "word-bell",
+            "word-hill"
+          ]
+        },
+        {
+          "id": "ss",
+          "spelling": "ss",
+          "patterns": [
+            "ss"
+          ],
+          "recordingId": "sound-s",
+          "wordIds": [
+            "word-miss",
+            "word-dress"
+          ]
+        },
+        {
+          "id": "zz",
+          "spelling": "zz",
+          "patterns": [
+            "zz"
+          ],
+          "recordingId": "sound-z",
+          "wordIds": [
+            "word-buzz",
+            "word-fizz"
+          ]
+        }
+      ],
+      "exampleWordId": "word-puff",
+      "videoId": "floss-rule",
+      "guidanceId": "tip-floss",
+      "lesson": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-5"
+      },
+      "concepts": [
+        "floss",
+        "spelling rule",
+        "double letters",
+        "short vowel"
+      ]
+    },
+    {
+      "id": "magic-e",
+      "title": "Magic e",
+      "category": "advanced",
+      "group": "advanced",
+      "parts": [
+        {
+          "id": "a_e",
+          "spelling": "a_e",
+          "patterns": [
+            "a_e"
+          ],
+          "label": "long a sound",
+          "recordingId": "sound-ai",
+          "wordIds": [
+            "word-cape"
+          ]
+        },
+        {
+          "id": "i_e",
+          "spelling": "i_e",
+          "patterns": [
+            "i_e"
+          ],
+          "label": "long i sound",
+          "recordingId": "sound-ie",
+          "wordIds": [
+            "word-kite"
+          ]
+        },
+        {
+          "id": "o_e",
+          "spelling": "o_e",
+          "patterns": [
+            "o_e"
+          ],
+          "label": "long o sound",
+          "recordingId": "sound-oa",
+          "wordIds": [
+            "word-hope"
+          ]
+        },
+        {
+          "id": "u_e",
+          "spelling": "u_e",
+          "patterns": [
+            "u_e"
+          ],
+          "label": "long u sound",
+          "recordingId": "sound-yoo",
+          "wordIds": [
+            "word-cube"
+          ]
+        }
+      ],
+      "exampleWordId": "word-cape",
+      "videoId": "magic-e",
+      "guidanceId": "tip-magic-e",
+      "lesson": {
+        "moduleId": "module-7",
+        "screenId": "lesson-7-6"
+      },
+      "concepts": [
+        "silent e",
+        "split digraph",
+        "long vowel"
+      ]
+    },
+    {
+      "id": "ai-ay",
+      "title": "ai / ay",
+      "category": "alternative-spellings",
+      "group": "alternative-spellings",
+      "parts": [
+        {
+          "id": "ai-ay",
+          "spelling": "ai / ay",
+          "patterns": [
+            "ai",
+            "ay"
+          ],
+          "label": "long a sound",
+          "recordingId": "sound-ai",
+          "wordIds": [
+            "word-rain",
+            "word-train",
+            "word-tail",
+            "word-day",
+            "word-play",
+            "word-stay"
+          ]
+        }
+      ],
+      "exampleWordId": "word-rain",
+      "videoId": "alt-ai-ay",
+      "guidanceId": "tip-ai-ay",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-2"
+      },
+      "concepts": [
+        "same sound different spellings",
+        "long a sound"
+      ]
+    },
+    {
+      "id": "oi-oy",
+      "title": "oi / oy",
+      "category": "alternative-spellings",
+      "group": "alternative-spellings",
+      "parts": [
+        {
+          "id": "oi-oy",
+          "spelling": "oi / oy",
+          "patterns": [
+            "oi",
+            "oy"
+          ],
+          "recordingId": "sound-oi",
+          "wordIds": [
+            "word-coin",
+            "word-boil",
+            "word-soil",
+            "word-boy",
+            "word-toy",
+            "word-joy"
+          ]
+        }
+      ],
+      "exampleWordId": "word-coin",
+      "videoId": "alt-oi-oy",
+      "guidanceId": "tip-oi-oy",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-3"
+      },
+      "concepts": [
+        "same sound different spellings"
+      ]
+    },
+    {
+      "id": "er-ir-ur",
+      "title": "er / ir / ur",
+      "category": "alternative-spellings",
+      "group": "alternative-spellings",
+      "parts": [
+        {
+          "id": "er-ir-ur",
+          "spelling": "er / ir / ur",
+          "patterns": [
+            "er",
+            "ir",
+            "ur"
+          ],
+          "recordingId": "sound-er",
+          "wordIds": [
+            "word-her",
+            "word-fern",
+            "word-bird",
+            "word-girl",
+            "word-turn",
+            "word-burn"
+          ]
+        }
+      ],
+      "exampleWordId": "word-her",
+      "videoId": "alt-er-ir-ur",
+      "guidanceId": "tip-er-ir-ur",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-4"
+      },
+      "concepts": [
+        "same sound different spellings"
+      ]
+    },
+    {
+      "id": "or-al-au-aw",
+      "title": "or / al / au / aw",
+      "category": "alternative-spellings",
+      "group": "alternative-spellings",
+      "parts": [
+        {
+          "id": "or-alt",
+          "spelling": "or",
+          "patterns": [
+            "or"
+          ],
+          "recordingId": "sound-or",
+          "wordIds": [
+            "word-fork",
+            "word-short"
+          ]
+        },
+        {
+          "id": "al",
+          "spelling": "al",
+          "patterns": [
+            "al"
+          ],
+          "recordingId": "sound-al",
+          "wordIds": [
+            "word-walk",
+            "word-talk"
+          ]
+        },
+        {
+          "id": "au",
+          "spelling": "au",
+          "patterns": [
+            "au"
+          ],
+          "recordingId": "sound-au",
+          "wordIds": [
+            "word-haul",
+            "word-paul"
+          ]
+        },
+        {
+          "id": "aw",
+          "spelling": "aw",
+          "patterns": [
+            "aw"
+          ],
+          "recordingId": "sound-aw",
+          "wordIds": [
+            "word-saw",
+            "word-draw"
+          ]
+        }
+      ],
+      "exampleWordId": "word-fork",
+      "videoId": "alt-or-al-au-aw",
+      "guidanceId": "tip-or-al-au-aw",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-5"
+      },
+      "concepts": [
+        "alternative spelling patterns"
+      ]
+    },
+    {
+      "id": "ew",
+      "title": "ew",
+      "category": "alternative-sounds",
+      "group": "alternative-sounds",
+      "parts": [
+        {
+          "id": "ew-oo",
+          "spelling": "ew",
+          "patterns": [
+            "ew"
+          ],
+          "label": "long oo sound",
+          "recordingId": "sound-oo-long",
+          "wordIds": [
+            "word-grew",
+            "word-flew",
+            "word-chew"
+          ]
+        },
+        {
+          "id": "ew-yoo",
+          "spelling": "ew",
+          "patterns": [
+            "ew"
+          ],
+          "label": "/yoo/ sound",
+          "recordingId": "sound-yoo",
+          "wordIds": [
+            "word-few",
+            "word-pew"
+          ]
+        }
+      ],
+      "exampleWordId": "word-grew",
+      "videoId": "two-sounds-ew",
+      "guidanceId": "tip-ew",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-6"
+      },
+      "concepts": [
+        "two sounds",
+        "same spelling different sounds"
+      ]
+    },
+    {
+      "id": "ow",
+      "title": "ow",
+      "category": "alternative-sounds",
+      "group": "alternative-sounds",
+      "parts": [
+        {
+          "id": "ow-snow",
+          "spelling": "ow",
+          "patterns": [
+            "ow"
+          ],
+          "label": "as in snow",
+          "recordingId": "sound-oa",
+          "wordIds": [
+            "word-snow",
+            "word-grow",
+            "word-show"
+          ]
+        },
+        {
+          "id": "ow-cow",
+          "spelling": "ow",
+          "patterns": [
+            "ow"
+          ],
+          "label": "as in cow",
+          "recordingId": "sound-ow-cow",
+          "wordIds": [
+            "word-cow",
+            "word-now",
+            "word-brown"
+          ]
+        }
+      ],
+      "exampleWordId": "word-snow",
+      "videoId": "two-sounds-ow",
+      "guidanceId": "tip-ow",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-7"
+      },
+      "concepts": [
+        "two sounds",
+        "same spelling different sounds"
+      ]
+    },
+    {
+      "id": "y-four",
+      "title": "y",
+      "category": "alternative-sounds",
+      "group": "alternative-sounds",
+      "parts": [
+        {
+          "id": "y-consonant",
+          "spelling": "y",
+          "patterns": [
+            "y"
+          ],
+          "label": "consonant sound",
+          "recordingId": "sound-y",
+          "wordIds": [
+            "word-yes",
+            "word-yellow"
+          ]
+        },
+        {
+          "id": "y-long-e",
+          "spelling": "y",
+          "patterns": [
+            "y"
+          ],
+          "label": "long e sound",
+          "recordingId": "sound-ee",
+          "wordIds": [
+            "word-happy",
+            "word-funny"
+          ]
+        },
+        {
+          "id": "y-long-i",
+          "spelling": "y",
+          "patterns": [
+            "y"
+          ],
+          "label": "long i sound",
+          "recordingId": "sound-ie",
+          "wordIds": [
+            "word-my",
+            "word-fly"
+          ]
+        },
+        {
+          "id": "y-short-i",
+          "spelling": "y",
+          "patterns": [
+            "y"
+          ],
+          "label": "short i sound",
+          "recordingId": "sound-i",
+          "wordIds": [
+            "word-gym",
+            "word-myth"
+          ]
+        }
+      ],
+      "exampleWordId": "word-yes",
+      "videoId": "four-sounds-y",
+      "guidanceId": "tip-y-four",
+      "lesson": {
+        "moduleId": "module-8",
+        "screenId": "lesson-8-8"
+      },
+      "concepts": [
+        "four sounds",
+        "same spelling different sounds"
+      ]
+    }
+  ]
+}

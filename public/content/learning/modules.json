@@ -1,0 +1,1435 @@
+{
+  "version": 2,
+  "course": {
+    "title": "Supporting Children to Become Confident Readers",
+    "welcome": "Welcome to the kidsREAD Volunteer Learning Hub!",
+    "introduction": [
+      "As a kidsREAD volunteer, you play an important role in nurturing children's love for reading and helping them develop the skills and confidence to become independent readers.",
+      "Through these nine self-paced learning modules, you will develop an understanding of phonics, learn how to model reading skills accurately and explore practical strategies to support children during Power Up activities.",
+      "No prior experience in teaching phonics is required. Each module includes explanations, video demonstrations, interactive activities and opportunities to practise what you have learnt."
+    ],
+    "outcomes": [
+      "Understand the progressive learning pathway of the Junior and Senior kidsREAD curriculum.",
+      "Recognise and pronounce the letter sounds and phonics patterns covered in the curriculum.",
+      "Model blending and decoding strategies accurately.",
+      "Guide children in reading words of increasing complexity.",
+      "Identify common reading difficulties and provide appropriate support.",
+      "Facilitate engaging Power Up activities that build children's reading confidence and independence."
+    ],
+    "completion": {
+      "title": "Congratulations on completing the kidsREAD volunteer e-learning course!",
+      "body": [
+        "You have taken an important step towards supporting children in becoming confident and independent readers.",
+        "Continue to revisit the learning resources as you prepare for your kidsREAD sessions. We look forward to seeing you put your learning into practice.",
+        "Together, we can support children's reading journeys."
+      ]
+    }
+  },
+  "tracks": [
+    {
+      "id": "foundational",
+      "title": "Foundational learning",
+      "description": "For every volunteer. These modules cover the Junior curriculum."
+    },
+    {
+      "id": "senior",
+      "title": "Senior curriculum",
+      "description": "Advanced patterns, alternative spellings and alternative sounds."
+    },
+    {
+      "id": "practice",
+      "title": "Putting it into practice",
+      "description": "For volunteers with Junior or Senior children."
+    }
+  ],
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Welcome to kidsREAD",
+      "description": "Learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys.",
+      "minutes": 5,
+      "track": "foundational",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Every child learns to read at a different pace. As a kidsREAD volunteer, you can help children develop positive reading experiences, strengthen their reading skills and build the confidence to read independently.\n\nIn this module, you will learn about the kidsREAD programme, its curriculum and your role in supporting children's reading journeys."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Understand the purpose of kidsREAD.",
+            "Understand the three components of the enhanced kidsREAD curriculum.",
+            "Recognise the intended learning outcomes for Junior and Senior children.",
+            "Understand the role of volunteers in supporting children's reading development."
+          ]
+        },
+        {
+          "id": "lesson-1-1",
+          "type": "lesson",
+          "title": "Lesson 1.1: About kidsREAD",
+          "body": "kidsREAD is a nationwide reading programme that nurtures a love for reading among children aged 4 to 8 from low-income families."
+        },
+        {
+          "id": "lesson-1-2",
+          "type": "lesson",
+          "title": "Lesson 1.2: Read, Play, Power Up",
+          "body": "The enhanced kidsREAD curriculum has three components. Select each card to find out what it does.",
+          "activityIds": [
+            "components"
+          ]
+        },
+        {
+          "id": "video-welcome",
+          "type": "video",
+          "title": "Video: Welcome to kidsREAD",
+          "videoIds": [
+            "welcome"
+          ]
+        },
+        {
+          "id": "lesson-1-3",
+          "type": "lesson",
+          "title": "Lesson 1.3: Understanding the learning pathway",
+          "body": "Children build their reading skills step by step.\n\n## Junior (ages 4–6)\n\n- Single-letter sounds and basic blending\n- Consonant blends\n- Digraphs\n\n**Intended outcome:** Develop confidence in recognising sounds, blending and reading simple words.\n\n## Senior (ages 7–8)\n\n- Foundational phonics consolidation\n- Advanced phonics patterns and rules\n- Alternative spellings and sounds\n\n**Intended outcome:** Develop greater accuracy and confidence in decoding unfamiliar words.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Letter sounds and basic blending",
+                "text": "Junior"
+              },
+              {
+                "title": "Consonant blends",
+                "text": "Junior"
+              },
+              {
+                "title": "Digraphs",
+                "text": "Junior"
+              },
+              {
+                "title": "Foundational consolidation",
+                "text": "Senior"
+              },
+              {
+                "title": "Advanced patterns and rules",
+                "text": "Senior"
+              },
+              {
+                "title": "Alternative spellings and sounds",
+                "text": "Senior"
+              }
+            ],
+            "caption": "The learning pathway from Junior to Senior."
+          }
+        },
+        {
+          "id": "lesson-1-4",
+          "type": "lesson",
+          "title": "Lesson 1.4: Your role as a volunteer",
+          "body": "You help children grow as readers in four ways.\n\n- **Model the skill.** Show children what it looks and sounds like before asking them to try.\n- **Provide guided practice.** Work through it together, and step back as they become more confident.\n- **Encourage.** Notice effort, and make it safe to try again.\n- **Recognise individual progress.** Children learn at different paces. Compare a child with where they started, not with other children."
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m1-match",
+            "m1-pathway"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m1-purpose",
+            "m1-powerup",
+            "m1-senior",
+            "m1-role"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "kidsREAD nurtures a love for reading among children aged 4 to 8. Its three components are **Read**, **Play** and **Power Up**.\n\nJunior children build confidence with sounds, blending and simple words. Senior children work towards decoding unfamiliar words accurately.\n\nYour role is to model, guide, encourage and recognise each child's progress."
+        }
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Understanding Phonics",
+      "description": "Explore the foundational concepts that underpin the Power Up curriculum.",
+      "minutes": 8,
+      "track": "foundational",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Have you ever wondered how children progress from recognising individual letters to reading unfamiliar words?\n\nPhonics helps children understand the relationship between written letters and spoken sounds. Understanding these relationships allows children to work out how to read words independently.\n\nIn this module, you will explore the foundational concepts that underpin the Power Up curriculum."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Understand the relationship between letters and sounds.",
+            "Differentiate between letter names and letter sounds.",
+            "Understand key phonics terminology.",
+            "Recognise the importance of accurate sound pronunciation."
+          ]
+        },
+        {
+          "id": "lesson-2-1",
+          "type": "lesson",
+          "title": "Lesson 2.1: What is phonics?",
+          "body": "Phonics teaches children that written letters represent spoken sounds. Once children recognise the sounds, they can combine them to read a word, even one they have never seen before.\n\nIn the word **sat**, each letter represents one sound. A child who knows the three sounds can join them and read the word.",
+          "visual": {
+            "type": "words",
+            "caption": "Each dot shows one sound.",
+            "wordIds": [
+              "word-sat"
+            ]
+          }
+        },
+        {
+          "id": "lesson-2-2",
+          "type": "lesson",
+          "title": "Lesson 2.2: Key phonics terminology",
+          "body": "You will meet these terms throughout the course. Select each card to read its meaning.",
+          "activityIds": [
+            "terms"
+          ]
+        },
+        {
+          "id": "lesson-2-3",
+          "type": "lesson",
+          "title": "Lesson 2.3: Letter names versus letter sounds",
+          "body": "Every letter has a **name** and represents at least one **sound**.\n\n- The name of the letter **s** is “ess”. Its sound is /s/, as at the start of **sun**.\n- The name of the letter **m** is “em”. Its sound is /m/, as at the start of **mat**.\n\nWhen you guide children to blend, use letter sounds. The sounds /s/ /a/ /t/ join together to make **sat**. The letter names “ess”, “ay”, “tee” do not."
+        },
+        {
+          "id": "lesson-2-4",
+          "type": "lesson",
+          "title": "Lesson 2.4: Pronouncing sounds accurately",
+          "body": "A **pure sound** is a letter sound said cleanly, with nothing added.\n\nIt is easy to add an unnecessary “uh” without noticing, so that /m/ becomes “muh” and /t/ becomes “tuh”. This can make blending difficult: “muh-a-tuh” does not sound like **mat**, but /m/ /a/ /t/ does.\n\n- Hold sounds that can be stretched, such as /m/ and /s/.\n- Keep sounds that cannot be stretched, such as /t/ and /p/, short and light.",
+          "videoIds": [
+            "pronounce-accurately"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m2-terms",
+            "m2-names",
+            "m2-listen"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m2-phoneme",
+            "m2-digraph",
+            "m2-why-sounds",
+            "m2-listen-m",
+            "m2-sort",
+            "m2-uh"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "Phonics connects written letters with spoken sounds, so that children can work words out for themselves.\n\nUse letter **sounds**, not names, when blending. Say pure sounds, without an added “uh”."
+        }
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Single-Letter Sounds",
+      "description": "Learn the single-letter sounds in the kidsREAD curriculum and how to help children remember them.",
+      "minutes": 15,
+      "track": "foundational",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Recognising and recalling letter sounds is an important foundation for learning to read.\n\nIn this module, you will learn the single-letter sounds introduced in the kidsREAD curriculum and explore ways to help children recognise, pronounce and remember them."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Recognise all single-letter sounds covered in the kidsREAD curriculum.",
+            "Model letter sounds accurately.",
+            "Guide children in developing letter-sound recognition and recall.",
+            "Reinforce previously introduced sounds through revision."
+          ]
+        },
+        {
+          "id": "lesson-3-1",
+          "type": "lesson",
+          "title": "Lesson 3.1: Letter-Sound Group 1",
+          "body": "In this group, children learn **s, a, t, i, p, n**.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "videoIds": [
+            "letter-sounds-group-1"
+          ],
+          "activityIds": [
+            "flash-letters-1",
+            "revise-letters-1"
+          ]
+        },
+        {
+          "id": "lesson-3-2",
+          "type": "lesson",
+          "title": "Lesson 3.2: Letter-Sound Group 2",
+          "body": "In this group, children learn **c/k, e, h, r, m, d**. The letters **c** and **k** can represent the same sound, so they are taught together.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "videoIds": [
+            "letter-sounds-group-2"
+          ],
+          "activityIds": [
+            "flash-letters-2",
+            "revise-letters-2"
+          ]
+        },
+        {
+          "id": "lesson-3-3",
+          "type": "lesson",
+          "title": "Lesson 3.3: Letter-Sound Group 3",
+          "body": "In this group, children learn **g, o, u, l, f, b**.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "videoIds": [
+            "letter-sounds-group-3"
+          ],
+          "activityIds": [
+            "flash-letters-3",
+            "revise-letters-3"
+          ]
+        },
+        {
+          "id": "lesson-3-4",
+          "type": "lesson",
+          "title": "Lesson 3.4: Letter-Sound Group 4",
+          "body": "In this group, children learn **j, z, w, v, y, x**. The letter **x** commonly represents the sound sequence /k/ and /s/, as at the end of **box**.\n\nWatch the video, then play the sound on each card and say it aloud.",
+          "videoIds": [
+            "letter-sounds-group-4"
+          ],
+          "activityIds": [
+            "flash-letters-4",
+            "revise-letters-4"
+          ]
+        },
+        {
+          "id": "lesson-3-5",
+          "type": "lesson",
+          "title": "Lesson 3.5: Helping children recognise and recall sounds",
+          "body": "Use the same five steps each time you introduce or revise a sound.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Show the letter",
+                "text": "Hold up the card or point to the letter."
+              },
+              {
+                "title": "Model its sound",
+                "text": "Say the pure sound clearly."
+              },
+              {
+                "title": "Invite the child to repeat",
+                "text": "“Your turn. Can you say it with me?”"
+              },
+              {
+                "title": "Connect it to a familiar word",
+                "text": "“/s/ is at the start of sun.”"
+              },
+              {
+                "title": "Revisit the sound",
+                "text": "Come back to it through games and activities."
+              }
+            ]
+          },
+          "videoIds": [
+            "letter-recall"
+          ]
+        },
+        {
+          "id": "lesson-3-6",
+          "type": "lesson",
+          "title": "Lesson 3.6: Addressing common difficulties",
+          "body": "Children often need extra help with letter sounds. Select each card for a way to respond.",
+          "activityIds": [
+            "m3-difficulties"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m3-words",
+            "m3-all"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m3-a1",
+            "m3-a2",
+            "m3-a3",
+            "m3-a4",
+            "m3-x",
+            "m3-ck",
+            "m3-forget"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "You have met all four Letter-Sound Groups:\n\n- **Group 1:** s, a, t, i, p, n\n- **Group 2:** c/k, e, h, r, m, d\n- **Group 3:** g, o, u, l, f, b\n- **Group 4:** j, z, w, v, y, x\n\nShow the letter, model its sound, invite the child to repeat it, connect it to a word and revisit it often."
+        }
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Blending and Segmenting",
+      "description": "Guide children in blending sounds and breaking words into their individual sounds.",
+      "minutes": 12,
+      "track": "foundational",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Recognising individual sounds is only the beginning. Children also need to learn how to combine these sounds to read words.\n\nIn this module, you will learn how to guide children in blending sounds and breaking words into their individual sounds."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Understand blending and segmenting.",
+            "Model blending using VC and CVC words.",
+            "Guide children from recognising individual sounds to reading simple words.",
+            "Support children who experience difficulty blending."
+          ]
+        },
+        {
+          "id": "lesson-4-1",
+          "type": "lesson",
+          "title": "Lesson 4.1: Understanding blending",
+          "body": "Blending means combining individual sounds to read a word. Say each sound in order, then bring the sounds together.\n\n/s/ /a/ /t/ → **sat**",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-sat"
+            ]
+          }
+        },
+        {
+          "id": "lesson-4-2",
+          "type": "lesson",
+          "title": "Lesson 4.2: Blending VC words",
+          "body": "A vowel-consonant (VC) word has two sounds, so it is a gentle place to begin. Say the first sound, then slide into the second.",
+          "videoIds": [
+            "blending-two"
+          ],
+          "activityIds": [
+            "blend-vc"
+          ]
+        },
+        {
+          "id": "lesson-4-3",
+          "type": "lesson",
+          "title": "Lesson 4.3: Blending CVC words",
+          "body": "A consonant-vowel-consonant (CVC) word has three sounds. Keep the first sound in mind as you move through the vowel to the last sound.",
+          "videoIds": [
+            "blending-three"
+          ],
+          "activityIds": [
+            "blend-cvc"
+          ]
+        },
+        {
+          "id": "lesson-4-4",
+          "type": "lesson",
+          "title": "Lesson 4.4: How to guide children in blending",
+          "body": "Follow these steps, and give a little less help each time.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Point from left to right",
+                "text": "Move your finger under each letter."
+              },
+              {
+                "title": "Say each sound",
+                "text": "Encourage the child to pronounce each one."
+              },
+              {
+                "title": "Bring the sounds closer",
+                "text": "Model saying them with smaller gaps."
+              },
+              {
+                "title": "Blend the word",
+                "text": "Guide the child to join the sounds and say the word."
+              },
+              {
+                "title": "Reduce your support",
+                "text": "Step back gradually as the child becomes more confident."
+              }
+            ]
+          }
+        },
+        {
+          "id": "lesson-4-5",
+          "type": "lesson",
+          "title": "Lesson 4.5: Understanding segmenting",
+          "body": "Segmenting is the reverse of blending. You start with a spoken word and break it into its individual sounds.\n\n**cat** → /k/ /a/ /t/\n\nThree ways to make the sounds easier to notice:\n\n- **Sound boxes:** use one box for each sound.\n- **Counters:** push one counter forward for each sound.\n- **Finger tapping:** tap one finger for each sound.",
+          "visual": {
+            "type": "words",
+            "caption": "Three sound boxes for cat.",
+            "wordIds": [
+              "word-cat"
+            ]
+          },
+          "videoIds": [
+            "segmenting"
+          ],
+          "activityIds": [
+            "m4-boxes"
+          ]
+        },
+        {
+          "id": "lesson-4-6",
+          "type": "lesson",
+          "title": "Lesson 4.6: Addressing common blending difficulties",
+          "body": "Select each card for a way to help.",
+          "videoIds": [
+            "struggles-to-blend"
+          ],
+          "activityIds": [
+            "m4-difficulties"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m4-count",
+            "m4-scenarios"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m4-blend",
+            "m4-vc",
+            "m4-seg",
+            "m4-audio",
+            "m4-forgets"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "**Blending** combines sounds to read a word. **Segmenting** breaks a spoken word into its sounds.\n\nBegin with VC words, then move to CVC words. Point from left to right, model bringing the sounds closer together and reduce your support as the child becomes more confident."
+        }
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Consonant Blends",
+      "description": "Help children read adjacent consonant sounds without leaving any out.",
+      "minutes": 10,
+      "track": "foundational",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Once children become familiar with blending simple words, they can begin reading words containing consonant blends.\n\nIn this module, you will learn how to help children recognise and blend adjacent consonant sounds without leaving out individual sounds."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Understand what consonant blends are.",
+            "Recognise the four consonant blend categories in the kidsREAD curriculum.",
+            "Model blending words containing four or more letters.",
+            "Reinforce previously introduced letter sounds and blending skills."
+          ]
+        },
+        {
+          "id": "lesson-5-1",
+          "type": "lesson",
+          "title": "Lesson 5.1: Revisiting foundational skills",
+          "body": "Warm up with single-letter sounds, then blend some VC and CVC words.",
+          "activityIds": [
+            "m5-revise-sounds",
+            "m5-revise-blend"
+          ]
+        },
+        {
+          "id": "lesson-5-2",
+          "type": "lesson",
+          "title": "Lesson 5.2: What are consonant blends?",
+          "body": "A consonant blend is two or more consonants next to each other that **keep their individual sounds**.\n\nIn **frog**, you can hear both /f/ and /r/. The word has four sounds.",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-frog"
+            ]
+          },
+          "videoIds": [
+            "intro-blends"
+          ]
+        },
+        {
+          "id": "lesson-5-3",
+          "type": "lesson",
+          "title": "Lesson 5.3: L-blends",
+          "body": "In an L-blend, a consonant is followed by **l**: bl, cl, fl, gl, pl, sl.\n\nBlend each word, making sure that both consonants can be heard.",
+          "activityIds": [
+            "blend-l"
+          ]
+        },
+        {
+          "id": "lesson-5-4",
+          "type": "lesson",
+          "title": "Lesson 5.4: R-blends",
+          "body": "In an R-blend, a consonant is followed by **r**: br, cr, dr, fr, gr, pr, tr.",
+          "videoIds": [
+            "teaching-l-r-blends"
+          ],
+          "activityIds": [
+            "blend-r"
+          ]
+        },
+        {
+          "id": "lesson-5-5",
+          "type": "lesson",
+          "title": "Lesson 5.5: S-blends",
+          "body": "An S-blend begins with **s**: sc, sk, sm, sn, sp, st, sw.",
+          "activityIds": [
+            "blend-s"
+          ]
+        },
+        {
+          "id": "lesson-5-6",
+          "type": "lesson",
+          "title": "Lesson 5.6: End-blends",
+          "body": "An end-blend comes at the end of a word: nd, nt, mp, st, ft, sk, lk, ld, lt, lp.",
+          "videoIds": [
+            "teaching-s-end-blends"
+          ],
+          "activityIds": [
+            "blend-end"
+          ]
+        },
+        {
+          "id": "lesson-5-7",
+          "type": "lesson",
+          "title": "Lesson 5.7: Supporting children in blending consonant blends",
+          "body": "Start from a word the child can already read, then add one consonant.\n\n- lip → **slip**\n- top → **stop**\n- fog → **frog**\n- pan → **pant**\n\nIf a child leaves out a consonant, point to the letter that was missed. Say the two consonant sounds one after the other, then blend the whole word together.",
+          "videoIds": [
+            "longer-words"
+          ],
+          "activityIds": [
+            "m5-build"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m5-highlight",
+            "m5-sort",
+            "m5-count",
+            "m5-omitted"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m5-what",
+            "m5-sort-q",
+            "m5-end",
+            "m5-frog",
+            "m5-audio",
+            "m5-support"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "In a consonant blend, each consonant keeps its own sound. The four categories are **L-blends**, **R-blends**, **S-blends** and **end-blends**.\n\nBuild on words that children already know, and point to any sound that is left out."
+        }
+      ]
+    },
+    {
+      "id": "module-6",
+      "number": 6,
+      "title": "Digraphs",
+      "description": "Learn the Junior digraph groups and how to guide children in blending words that contain them.",
+      "minutes": 15,
+      "track": "foundational",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Some sounds are represented by more than one letter. Recognising these letter combinations helps children read increasingly complex words.\n\nIn this module, you will learn the digraphs introduced in the kidsREAD curriculum and how to guide children in blending words containing these patterns."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Understand what digraphs are.",
+            "Differentiate between consonant blends and digraphs.",
+            "Recognise and pronounce all letter combinations covered in the Junior digraph groups.",
+            "Guide children in blending words containing digraphs."
+          ]
+        },
+        {
+          "id": "lesson-6-1",
+          "type": "lesson",
+          "title": "Lesson 6.1: Understanding digraphs",
+          "body": "A digraph is **two letters representing one sound**: sh in **ship**, ch in **chip** and ai in **rain**.\n\nA consonant blend is different, because each letter keeps its own sound.\n\n- **st** in stop: two letters representing two sounds.\n- **sh** in ship: two letters representing one sound.",
+          "visual": {
+            "type": "words",
+            "caption": "Both words have four letters, but they do not have the same number of sounds.",
+            "wordIds": [
+              "word-stop",
+              "word-ship"
+            ]
+          },
+          "videoIds": [
+            "blends-versus-digraphs"
+          ]
+        },
+        {
+          "id": "lesson-6-2",
+          "type": "lesson",
+          "title": "Lesson 6.2: Digraph Group 1",
+          "body": "This group introduces **ai**, **oa**, **ie**, **ee** and **or**.\n\nWatch the video, listen to each card, then blend the words.",
+          "videoIds": [
+            "digraph-sounds-group-1"
+          ],
+          "activityIds": [
+            "flash-digraphs-1",
+            "blend-digraphs-1",
+            "revise-digraphs-1"
+          ]
+        },
+        {
+          "id": "lesson-6-3",
+          "type": "lesson",
+          "title": "Lesson 6.3: Digraph Group 2",
+          "body": "This group introduces **ng**, **oo**, **ch**, **sh** and **th**. Two of these spellings have two sounds:\n\n- **oo** has a long sound, as in moon, and a short sound, as in book.\n- **th** is unvoiced in thin and voiced in this. Rest a hand on your throat: you can feel a buzz only when it is voiced.\n\nWatch the video, listen to each card, then blend the words.",
+          "videoIds": [
+            "digraph-sounds-group-2"
+          ],
+          "activityIds": [
+            "flash-digraphs-2",
+            "blend-digraphs-2",
+            "revise-digraphs-2"
+          ]
+        },
+        {
+          "id": "lesson-6-4",
+          "type": "lesson",
+          "title": "Lesson 6.4: Digraph Group 3",
+          "body": "This group introduces **qu**, **oi**, **ue**, **er** and **ar**.\n\nThe spelling **qu** is taught in this group, but it commonly represents two sounds: /k/ and /w/.\n\nWatch the video, listen to each card, then blend the words.",
+          "videoIds": [
+            "digraph-sounds-group-3"
+          ],
+          "activityIds": [
+            "flash-digraphs-3",
+            "blend-digraphs-3",
+            "revise-digraphs-3"
+          ]
+        },
+        {
+          "id": "lesson-6-5",
+          "type": "lesson",
+          "title": "Lesson 6.5: Blending words containing digraphs",
+          "body": "Find the letter combination **before** you blend. Point to both letters together and say one sound.\n\n- sh – i – p → **ship**\n- r – ai – n → **rain**\n- ch – i – p → **chip**\n- b – oa – t → **boat**",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-ship",
+              "word-rain",
+              "word-chip",
+              "word-boat"
+            ]
+          },
+          "videoIds": [
+            "blending-digraphs"
+          ]
+        },
+        {
+          "id": "lesson-6-6",
+          "type": "lesson",
+          "title": "Lesson 6.6: Addressing common difficulties",
+          "body": "Select each card for a way to help.",
+          "activityIds": [
+            "m6-difficulties"
+          ]
+        },
+        {
+          "id": "lesson-6-7",
+          "type": "lesson",
+          "title": "Lesson 6.7: Foundational phonics consolidation",
+          "body": "This revision brings together single-letter sounds, VC and CVC words, consonant blends and digraphs, with words that become gradually more complex.\n\nIt also prepares volunteers who will be supporting the Senior curriculum.",
+          "activityIds": [
+            "m6-cons-sounds",
+            "m6-cons-blend"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m6-highlight",
+            "m6-sort",
+            "m6-count",
+            "m6-blend"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m6-what",
+            "m6-sort-q",
+            "m6-g1",
+            "m6-g2",
+            "m6-g3",
+            "m6-short",
+            "m6-audio",
+            "m6-separate"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "A **digraph** is two letters representing one sound. In a consonant blend, each letter keeps its own sound.\n\n- **Group 1:** ai, oa, ie, ee, or\n- **Group 2:** ng, oo (long and short), ch, sh, th (unvoiced and voiced)\n- **Group 3:** qu, oi, ue, er, ar\n\nLook for the letter combination first, then blend."
+        }
+      ]
+    },
+    {
+      "id": "module-7",
+      "number": 7,
+      "title": "Advanced Phonics Patterns and Rules",
+      "description": "Learn the advanced phonics patterns and rules introduced in the Senior curriculum.",
+      "minutes": 15,
+      "track": "senior",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "As children become more confident in applying foundational phonics skills, they can begin exploring more complex spelling patterns and conventions.\n\nIn this module, you will learn the advanced phonics patterns and rules introduced in the Senior kidsREAD curriculum."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Recognise and model advanced phonics patterns.",
+            "Understand common spelling conventions.",
+            "Guide children in decoding words containing these patterns.",
+            "Support children in applying these conventions when reading and spelling."
+          ]
+        },
+        {
+          "id": "lesson-7-1",
+          "type": "lesson",
+          "title": "Lesson 7.1: The ea pattern",
+          "body": "In words such as **leaf**, **meat**, **seat** and **team**, the letters **ea** represent the long e sound.\n\nPoint to both letters together, say the sound, then blend the word.",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-leaf"
+            ]
+          },
+          "videoIds": [
+            "reading-ea"
+          ],
+          "activityIds": [
+            "flash-ea",
+            "blend-ea"
+          ]
+        },
+        {
+          "id": "lesson-7-2",
+          "type": "lesson",
+          "title": "Lesson 7.2: The ph pattern",
+          "body": "The letters **ph** represent the /f/ sound, as in **phone**, **photo** and **graph**.",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-graph"
+            ]
+          },
+          "videoIds": [
+            "reading-ph"
+          ],
+          "activityIds": [
+            "flash-ph",
+            "blend-ph"
+          ]
+        },
+        {
+          "id": "lesson-7-3",
+          "type": "lesson",
+          "title": "Lesson 7.3: The igh pattern",
+          "body": "**igh** is a **trigraph**: three letters representing one sound. In **night**, **light** and **right**, it represents the long i sound.",
+          "visual": {
+            "type": "words",
+            "caption": "Five letters, but only three sounds.",
+            "wordIds": [
+              "word-night"
+            ]
+          },
+          "videoIds": [
+            "reading-igh"
+          ],
+          "activityIds": [
+            "flash-igh",
+            "blend-igh"
+          ]
+        },
+        {
+          "id": "lesson-7-4",
+          "type": "lesson",
+          "title": "Lesson 7.4: The ck spelling rule",
+          "body": "**ck** commonly represents the /k/ sound **immediately after a short vowel at the end of a one-syllable word**, as in duck, back, pick, sock and neck.\n\nWhen a child is unsure how to spell the /k/ at the end of a word, ask: “Is there a short vowel just before it?”",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-duck"
+            ]
+          },
+          "videoIds": [
+            "ck-rule"
+          ],
+          "activityIds": [
+            "build-ck",
+            "spell-ck"
+          ]
+        },
+        {
+          "id": "lesson-7-5",
+          "type": "lesson",
+          "title": "Lesson 7.5: The FLOSS rule",
+          "body": "The final consonants **f**, **l**, **s** and **z** are often doubled after a short vowel in one-syllable words.\n\n- **ff:** puff, cliff\n- **ll:** bell, hill\n- **ss:** miss, dress\n- **zz:** buzz, fizz\n\nIn these words, the doubled letters represent **one** consonant sound.\n\nThis is a common spelling convention, not a rule without exceptions. Words such as **bus** and **yes** do not follow it.",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-bell"
+            ]
+          },
+          "videoIds": [
+            "floss-rule"
+          ],
+          "activityIds": [
+            "sort-floss"
+          ]
+        },
+        {
+          "id": "lesson-7-6",
+          "type": "lesson",
+          "title": "Lesson 7.6: Magic e",
+          "body": "A final silent **e** often changes the vowel sound before it. The short vowel in **cap** becomes a long vowel in **cape**.\n\nAdd and remove the final e to see and hear the difference.",
+          "videoIds": [
+            "magic-e"
+          ],
+          "activityIds": [
+            "magic-e"
+          ]
+        },
+        {
+          "id": "lesson-7-7",
+          "type": "lesson",
+          "title": "Lesson 7.7: Applying advanced phonics patterns",
+          "body": "Now bring all six patterns and conventions together. Before you blend, look for the pattern in each word.",
+          "activityIds": [
+            "apply-advanced"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m7-highlight",
+            "m7-match",
+            "m7-spell",
+            "m7-compare",
+            "m7-unfamiliar"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m7-ea",
+            "m7-ph",
+            "m7-igh",
+            "m7-ck",
+            "m7-floss",
+            "m7-magic",
+            "m7-sort-q",
+            "m7-audio",
+            "m7-give"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "You have explored six advanced patterns and conventions:\n\n- **ea** represents the long e sound in words such as leaf.\n- **ph** represents the /f/ sound.\n- **igh** is a trigraph representing the long i sound.\n- **ck** commonly follows a short vowel at the end of a one-syllable word.\n- **FLOSS:** f, l, s and z are often doubled after a short vowel.\n- **Magic e** often changes the vowel sound before it.\n\nThese are helpful conventions, and some words are exceptions."
+        }
+      ]
+    },
+    {
+      "id": "module-8",
+      "number": 8,
+      "title": "Alternative Spellings and Sounds",
+      "description": "Explore sounds with more than one spelling, and spellings with more than one sound.",
+      "minutes": 18,
+      "track": "senior",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The English language contains sounds that can be represented by different spelling patterns. Some letters and letter combinations can also represent more than one sound.\n\nUnderstanding these variations helps children become more flexible and confident when reading unfamiliar words."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Recognise alternative spellings for the same sound.",
+            "Recognise alternative sounds represented by the same spelling.",
+            "Model the pronunciation of each pattern accurately.",
+            "Guide children in applying alternative sounds when decoding unfamiliar words."
+          ]
+        },
+        {
+          "id": "lesson-8-1",
+          "type": "lesson",
+          "title": "Lesson 8.1: Understanding alternative spellings and sounds",
+          "body": "There are two ideas to tell apart.\n\n- **Same sound, different spellings.** In **rain** and **play**, the long a sound is spelt ai and ay.\n- **Same spelling, different sounds.** In **snow** and **cow**, the letters ow represent two different sounds.",
+          "visual": {
+            "type": "words",
+            "wordIds": [
+              "word-rain",
+              "word-play",
+              "word-snow",
+              "word-cow"
+            ]
+          }
+        },
+        {
+          "id": "lesson-8-2",
+          "type": "lesson",
+          "title": "Lesson 8.2: ai and ay",
+          "body": "**ai** and **ay** are alternative spellings of the long a sound.\n\n- **ai:** rain, train, tail\n- **ay:** day, play, stay\n\n**ai** is often found within words, while **ay** is often found at the end.",
+          "videoIds": [
+            "alt-ai-ay"
+          ],
+          "activityIds": [
+            "flash-ai-ay",
+            "sort-ai-ay"
+          ]
+        },
+        {
+          "id": "lesson-8-3",
+          "type": "lesson",
+          "title": "Lesson 8.3: oi and oy",
+          "body": "**oi** and **oy** are alternative spellings of the same sound.\n\n- **oi:** coin, boil, soil\n- **oy:** boy, toy, joy\n\n**oi** is often found within words, while **oy** is often found at the end.",
+          "videoIds": [
+            "alt-oi-oy"
+          ],
+          "activityIds": [
+            "flash-oi-oy",
+            "sort-oi-oy"
+          ]
+        },
+        {
+          "id": "lesson-8-4",
+          "type": "lesson",
+          "title": "Lesson 8.4: er, ir and ur",
+          "body": "These three spellings can represent the same sound.\n\n- **er:** her, fern\n- **ir:** bird, girl\n- **ur:** turn, burn",
+          "videoIds": [
+            "alt-er-ir-ur"
+          ],
+          "activityIds": [
+            "flash-er-ir-ur",
+            "sort-er-ir-ur"
+          ]
+        },
+        {
+          "id": "lesson-8-5",
+          "type": "lesson",
+          "title": "Lesson 8.5: or, al, au and aw",
+          "body": "Use these example words to introduce the four spelling patterns.\n\n- **or:** fork, short\n- **al:** walk, talk\n- **au:** haul, Paul\n- **aw:** saw, draw\n\nFollow the approved recordings when you model these words.",
+          "videoIds": [
+            "alt-or-al-au-aw"
+          ],
+          "activityIds": [
+            "flash-or-al-au-aw",
+            "sort-or-al-au-aw"
+          ]
+        },
+        {
+          "id": "lesson-8-6",
+          "type": "lesson",
+          "title": "Lesson 8.6: Two sounds of ew",
+          "body": "The spelling **ew** has two common pronunciations.\n\n- **Long oo sound:** grew, flew, chew\n- **/yoo/ sound:** few, pew",
+          "videoIds": [
+            "two-sounds-ew"
+          ],
+          "activityIds": [
+            "flash-ew",
+            "sort-ew"
+          ]
+        },
+        {
+          "id": "lesson-8-7",
+          "type": "lesson",
+          "title": "Lesson 8.7: Two sounds of ow",
+          "body": "The spelling **ow** has two pronunciations.\n\n- **As in snow:** snow, grow, show\n- **As in cow:** cow, now, brown",
+          "videoIds": [
+            "two-sounds-ow"
+          ],
+          "activityIds": [
+            "flash-ow",
+            "sort-ow"
+          ]
+        },
+        {
+          "id": "lesson-8-8",
+          "type": "lesson",
+          "title": "Lesson 8.8: Four sounds of y",
+          "body": "The letter **y** can represent four sounds.\n\n- **Consonant sound:** yes, yellow\n- **Long e sound:** happy, funny\n- **Long i sound:** my, fly\n- **Short i sound:** gym, myth",
+          "videoIds": [
+            "four-sounds-y"
+          ],
+          "activityIds": [
+            "flash-y-four",
+            "sort-y"
+          ]
+        },
+        {
+          "id": "lesson-8-9",
+          "type": "lesson",
+          "title": "Lesson 8.9: Supporting flexible decoding",
+          "body": "Sometimes a child's first attempt does not make a word they recognise. Encourage them to try another sound for the same letters.\n\n**Example:** A child reads **snow** using the ow sound in **cow**. The volunteer responds:\n\n> “You've recognised the letters ow. Do you remember another sound these letters can make? Let's try that sound and blend the word again.”",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Recognise what is right",
+                "text": "“You've recognised the letters ow.”"
+              },
+              {
+                "title": "Prompt another sound",
+                "text": "“Do you remember another sound these letters can make?”"
+              },
+              {
+                "title": "Blend again",
+                "text": "“Let's try that sound and blend the word again.”"
+              }
+            ]
+          },
+          "videoIds": [
+            "decode-unfamiliar"
+          ]
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m8-match",
+            "m8-same-spelling",
+            "m8-unfamiliar",
+            "m8-scenarios"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m8-ay",
+            "m8-oy",
+            "m8-er-q",
+            "m8-aw",
+            "m8-ew",
+            "m8-ow-q",
+            "m8-y",
+            "m8-audio",
+            "m8-check"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "You have explored seven categories.\n\n**Same sound, different spellings:** ai/ay, oi/oy, er/ir/ur and or/al/au/aw.\n\n**Same spelling, different sounds:** two sounds of ew, two sounds of ow and four sounds of y.\n\nWhen a first attempt does not make a recognisable word, encourage the child to try another sound and blend again."
+        }
+      ]
+    },
+    {
+      "id": "module-9",
+      "number": 9,
+      "title": "Putting It into Practice",
+      "description": "Bring your learning together with practical strategies for Power Up activities.",
+      "minutes": 12,
+      "track": "practice",
+      "required": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "Understanding phonics is an important first step. Knowing how to guide children in applying these skills is equally important.\n\nIn this final module, you will bring together what you have learnt and explore practical strategies for supporting children during Power Up activities."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "Prepare effectively for Power Up activities.",
+            "Model reading skills using clear and simple instructions.",
+            "Provide appropriate guidance based on children's reading abilities.",
+            "Respond constructively to common reading difficulties.",
+            "Encourage children to become confident and independent readers."
+          ]
+        },
+        {
+          "id": "lesson-9-1",
+          "type": "lesson",
+          "title": "Lesson 9.1: Preparing for Power Up",
+          "body": "A little preparation helps you to feel confident and gives children clear support. Before each session:\n\n- Review the session's learning objectives.\n- Revisit the target sounds and spelling patterns.\n- Practise the example words aloud.\n- Familiarise yourself with the activity instructions and materials.",
+          "videoIds": [
+            "preparing"
+          ]
+        },
+        {
+          "id": "lesson-9-2",
+          "type": "lesson",
+          "title": "Lesson 9.2: I Do, We Do, You Do",
+          "body": "This three-step approach moves gradually from your support to the child's independence.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "I Do",
+                "text": "The volunteer models the skill. “Watch and listen to how I read this word.”"
+              },
+              {
+                "title": "We Do",
+                "text": "The volunteer and child practise together. “Let's say the sounds and blend them together.”"
+              },
+              {
+                "title": "You Do",
+                "text": "The child attempts the skill independently. “Now, let's try reading this word on your own.”"
+              }
+            ]
+          },
+          "videoIds": [
+            "i-we-you"
+          ]
+        },
+        {
+          "id": "lesson-9-3",
+          "type": "lesson",
+          "title": "Lesson 9.3: Providing helpful feedback",
+          "body": "Good feedback acknowledges effort, corrects errors constructively and encourages the child to try again.\n\nYou could say:\n\n- “Let's look at the sounds again.”\n- “Take your time. We can work through it together.”\n- “What sounds do you recognise in this word?”\n- “Well done! You remembered all the sounds and blended them together.”"
+        },
+        {
+          "id": "lesson-9-4",
+          "type": "lesson",
+          "title": "Lesson 9.4: Supporting children with different reading abilities",
+          "body": "Children in the same group may need different kinds of help. Select each card for a strategy.",
+          "videoIds": [
+            "different-abilities"
+          ],
+          "activityIds": [
+            "m9-strategies"
+          ]
+        },
+        {
+          "id": "lesson-9-5",
+          "type": "lesson",
+          "title": "Lesson 9.5: Connecting Power Up to storybooks",
+          "body": "Storybooks are a natural place to meet familiar sounds and patterns. Keep the joy of the story first.\n\n- Before or after reading, invite children to find a word with a sound they know.\n- Choose one or two words, not every word on the page.\n- Avoid stopping in the middle of an exciting moment.\n\nFor example, after the story you might say: “We learnt sh today. Can you find a word with sh on this page?”",
+          "videoIds": [
+            "storybooks"
+          ]
+        },
+        {
+          "id": "lesson-9-6",
+          "type": "lesson",
+          "title": "Lesson 9.6: Power Up in action",
+          "body": "The two videos show a complete Power Up activity, one for Junior and one for Senior. Look for each of these parts.",
+          "visual": {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "Revise",
+                "text": "Return to skills introduced before."
+              },
+              {
+                "title": "Introduce",
+                "text": "Share the target reading skill."
+              },
+              {
+                "title": "Model",
+                "text": "Show how it is done."
+              },
+              {
+                "title": "Guide",
+                "text": "Practise together."
+              },
+              {
+                "title": "Independent attempts",
+                "text": "Let children try on their own."
+              },
+              {
+                "title": "Differentiated support",
+                "text": "Adjust your help for each child."
+              },
+              {
+                "title": "Positive encouragement",
+                "text": "Notice effort and progress throughout."
+              }
+            ]
+          },
+          "videoIds": [
+            "in-action-junior",
+            "in-action-senior"
+          ]
+        },
+        {
+          "id": "lesson-9-7",
+          "type": "lesson",
+          "title": "Lesson 9.7: Scenario-based practice",
+          "body": "Read each situation, then choose the most appropriate response.",
+          "activityIds": [
+            "m9-junior",
+            "m9-senior"
+          ]
+        },
+        {
+          "id": "lesson-9-8",
+          "type": "lesson",
+          "title": "Lesson 9.8: Preparing for the in-person workshop",
+          "body": "Before the workshop, revisit any sounds or concepts that still feel unfamiliar. The Sound Library is a quick way to do this.\n\nThe workshop will give you opportunities for hands-on practice, micro-teaching and applying the strategies covered in these modules."
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityIds": [
+            "m9-effective",
+            "m9-match",
+            "m9-checklist"
+          ]
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "m9-ido",
+            "m9-prep",
+            "m9-sort-q",
+            "m9-audio",
+            "m9-story"
+          ]
+        },
+        {
+          "id": "final-assessment",
+          "type": "check",
+          "title": "Final course assessment",
+          "body": "These 20 questions cover the whole course. If an answer is not right yet, follow the link to revisit the lesson, then try again.",
+          "questionIds": [
+            "f1",
+            "f2",
+            "f3",
+            "f4",
+            "f5",
+            "f6",
+            "f7",
+            "f8",
+            "f9",
+            "f10",
+            "f11",
+            "f12",
+            "f13",
+            "f14",
+            "f15",
+            "f16",
+            "f17",
+            "f18",
+            "f19",
+            "f20"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Module summary",
+          "body": "You are ready to put your learning into practice.\n\n- Prepare the objectives, sounds, words and materials.\n- Use **I Do, We Do, You Do**.\n- Give feedback that acknowledges effort and shows the next step.\n- Adjust your support to each child.\n- Keep storybooks joyful.\n\nYour next step is the in-person workshop."
+        }
+      ]
+    }
+  ]
+}

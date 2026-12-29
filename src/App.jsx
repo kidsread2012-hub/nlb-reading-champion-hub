@@ -6,8 +6,16 @@ import PageNotFound from './lib/PageNotFound';
 import { AuthProvider, useAuth } from '@/lib/AuthContext';
 import ScrollToTop from './components/ScrollToTop';
 import Layout from '@/components/Layout';
-import Dashboard from '@/pages/Dashboard';
-import Learning from '@/pages/Learning';
+import HubProvider from '@/components/hub/HubProvider';
+import Home from '@/pages/Home';
+import MyLearning from '@/pages/MyLearning';
+import ModulePlayer from '@/pages/ModulePlayer';
+import CourseComplete from '@/pages/CourseComplete';
+import SoundLibrary from '@/pages/SoundLibrary';
+import VideoLibrary from '@/pages/VideoLibrary';
+import MyProgress from '@/pages/MyProgress';
+import Scenarios from '@/pages/Scenarios';
+import SoundDetail from '@/pages/SoundDetail';
 import Resources from '@/pages/Resources';
 import Assessment from '@/pages/Assessment';
 import Coach from '@/pages/Coach';
@@ -29,11 +37,20 @@ const AuthenticatedApp = () => {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route path="/" element={<Dashboard />} />
-        <Route path="/learning" element={<Learning />} />
+        <Route element={<HubProvider />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/learning" element={<MyLearning />} />
+          <Route path="/learning/complete" element={<CourseComplete />} />
+          <Route path="/learning/:moduleId/:screenId?" element={<ModulePlayer />} />
+          <Route path="/sounds" element={<SoundLibrary />} />
+          <Route path="/sounds/:entryId" element={<SoundDetail />} />
+          <Route path="/scenarios" element={<Scenarios />} />
+          <Route path="/coach" element={<Coach />} />
+          <Route path="/videos" element={<VideoLibrary />} />
+          <Route path="/progress" element={<MyProgress />} />
+        </Route>
         <Route path="/resources" element={<Resources />} />
         <Route path="/assessment" element={<Assessment />} />
-        <Route path="/coach" element={<Coach />} />
       </Route>
       <Route path="*" element={<PageNotFound />} />
     </Routes>
