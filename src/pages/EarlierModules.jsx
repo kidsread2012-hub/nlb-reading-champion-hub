@@ -4,10 +4,13 @@ import { Loader2 } from 'lucide-react';
 import { SEGMENTS } from '@/data/segments';
 import SegmentSection from '@/components/learning/SegmentSection';
 import ModuleReader from '@/components/learning/ModuleReader';
+import BadgesCard from '@/components/learning/BadgesCard';
+import { useGamification } from '@/hooks/useGamification';
 import { content, getModuleProgressMap, setModuleStatus } from '@/services';
 
-export default function Learning() {
+export default function EarlierModules() {
   const location = useLocation();
+  const { stats: quizStats } = useGamification();
   const [modules, setModules] = useState([]);
   const [progress, setProgress] = useState({});
   const [loading, setLoading] = useState(true);
@@ -104,7 +107,7 @@ export default function Learning() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-8 pb-24 md:pb-8">
       <div className="mb-10">
-        <h1 className="text-3xl md:text-4xl font-bold mb-2 tracking-tight">Self-Paced Learning</h1>
+        <h1 className="text-3xl md:text-4xl font-bold mb-2 tracking-tight">Earlier modules</h1>
         <p className="text-base md:text-lg text-muted-foreground">
           {modules.length} modules across two segments · {completedCount} completed so far.
         </p>
@@ -119,6 +122,8 @@ export default function Learning() {
           onStart={handleStartModule}
         />
       ))}
+
+      <BadgesCard stats={quizStats} totalModules={modules.length} completedModules={completedCount} />
     </div>
   );
 }

@@ -1,0 +1,292 @@
+{
+  "activities": {
+    "sample-flashcards": {
+      "type": "flashcards",
+      "sample": true,
+      "title": "Hear the letter sounds",
+      "sounds": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "p",
+        "n"
+      ]
+    },
+    "sample-blend-short": {
+      "type": "blending",
+      "sample": true,
+      "title": "Blend VC and CVC words",
+      "words": [
+        {
+          "word": "in",
+          "pattern": "VC word",
+          "graphemes": [
+            "i",
+            "n"
+          ]
+        },
+        {
+          "word": "on",
+          "pattern": "VC word",
+          "graphemes": [
+            "o",
+            "n"
+          ]
+        },
+        {
+          "word": "sat",
+          "pattern": "CVC word",
+          "graphemes": [
+            "s",
+            "a",
+            "t"
+          ]
+        },
+        {
+          "word": "pin",
+          "pattern": "CVC word",
+          "graphemes": [
+            "p",
+            "i",
+            "n"
+          ]
+        },
+        {
+          "word": "dog",
+          "pattern": "CVC word",
+          "graphemes": [
+            "d",
+            "o",
+            "g"
+          ]
+        }
+      ]
+    },
+    "sample-sound-count": {
+      "type": "sound-count",
+      "sample": true,
+      "title": "How many sounds can you hear?",
+      "words": [
+        {
+          "word": "cat",
+          "graphemes": [
+            "c",
+            "a",
+            "t"
+          ]
+        },
+        {
+          "word": "ship",
+          "graphemes": [
+            "sh",
+            "i",
+            "p"
+          ]
+        },
+        {
+          "word": "stop",
+          "graphemes": [
+            "s",
+            "t",
+            "o",
+            "p"
+          ]
+        },
+        {
+          "word": "night",
+          "graphemes": [
+            "n",
+            "igh",
+            "t"
+          ]
+        },
+        {
+          "word": "fox",
+          "graphemes": [
+            "f",
+            "o",
+            "x"
+          ]
+        }
+      ]
+    },
+    "sample-blend-longer": {
+      "type": "blending",
+      "sample": true,
+      "title": "Blend consonant blends and digraphs",
+      "words": [
+        {
+          "word": "flag",
+          "pattern": "Consonant blend",
+          "graphemes": [
+            "f",
+            "l",
+            "a",
+            "g"
+          ]
+        },
+        {
+          "word": "jump",
+          "pattern": "Consonant blend",
+          "graphemes": [
+            "j",
+            "u",
+            "m",
+            "p"
+          ]
+        },
+        {
+          "word": "ship",
+          "pattern": "Digraph",
+          "graphemes": [
+            "sh",
+            "i",
+            "p"
+          ]
+        },
+        {
+          "word": "duck",
+          "pattern": "Digraph",
+          "graphemes": [
+            "d",
+            "u",
+            "ck"
+          ]
+        },
+        {
+          "word": "ring",
+          "pattern": "Digraph",
+          "graphemes": [
+            "r",
+            "i",
+            "ng"
+          ]
+        }
+      ]
+    },
+    "sample-magic-e": {
+      "type": "magic-e",
+      "sample": true,
+      "title": "What does the final e change?",
+      "pairs": [
+        {
+          "base": "cap",
+          "withE": "cape",
+          "vowel": "a"
+        },
+        {
+          "base": "hop",
+          "withE": "hope",
+          "vowel": "o"
+        },
+        {
+          "base": "kit",
+          "withE": "kite",
+          "vowel": "i"
+        },
+        {
+          "base": "cub",
+          "withE": "cube",
+          "vowel": "u"
+        }
+      ]
+    },
+    "sample-scenario": {
+      "type": "scenario",
+      "sample": true,
+      "title": "Choose a response",
+      "questionIds": [
+        "placeholder-scenario"
+      ]
+    },
+    "sample-blend-advanced": {
+      "type": "blending",
+      "sample": true,
+      "title": "Blend advanced spelling patterns",
+      "words": [
+        {
+          "word": "rain",
+          "pattern": "Vowel digraph",
+          "graphemes": [
+            "r",
+            "ai",
+            "n"
+          ]
+        },
+        {
+          "word": "boat",
+          "pattern": "Vowel digraph",
+          "graphemes": [
+            "b",
+            "oa",
+            "t"
+          ]
+        },
+        {
+          "word": "light",
+          "pattern": "Trigraph",
+          "graphemes": [
+            "l",
+            "igh",
+            "t"
+          ]
+        },
+        {
+          "word": "chair",
+          "pattern": "Digraph and trigraph",
+          "graphemes": [
+            "ch",
+            "air"
+          ]
+        }
+      ]
+    },
+    "sample-word-sort": {
+      "type": "word-sort",
+      "sample": true,
+      "title": "Sort by spelling pattern",
+      "instruction": "These words share a vowel sound. Sort them by how that sound is spelt.",
+      "categories": [
+        {
+          "id": "ai",
+          "label": "ai"
+        },
+        {
+          "id": "ay",
+          "label": "ay"
+        },
+        {
+          "id": "a_e",
+          "label": "a_e"
+        }
+      ],
+      "words": [
+        {
+          "word": "rain",
+          "category": "ai"
+        },
+        {
+          "word": "play",
+          "category": "ay"
+        },
+        {
+          "word": "cape",
+          "category": "a_e"
+        },
+        {
+          "word": "day",
+          "category": "ay"
+        },
+        {
+          "word": "tail",
+          "category": "ai"
+        },
+        {
+          "word": "tape",
+          "category": "a_e"
+        }
+      ]
+    }
+  }
+}

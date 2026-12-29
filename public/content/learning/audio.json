@@ -1,0 +1,31 @@
+{
+  "sounds": {
+    "s": "/audio/S.mp3",
+    "a": "/audio/A.mp3",
+    "t": "/audio/T.mp3",
+    "i": "/audio/I.mp3",
+    "p": "/audio/P.mp3",
+    "n": "/audio/N.mp3",
+    "c": "/audio/ck.mp3",
+    "k": "/audio/ck.mp3",
+    "e": "/audio/E.mp3",
+    "h": "/audio/H.mp3",
+    "r": "/audio/R.mp3",
+    "m": "/audio/M.mp3",
+    "d": "/audio/D.mp3",
+    "g": "/audio/G.mp3",
+    "o": "/audio/O.mp3",
+    "u": "/audio/U.mp3",
+    "l": "/audio/L.mp3",
+    "f": "/audio/F.mp3",
+    "b": "/audio/B.mp3",
+    "j": "/audio/J.mp3",
+    "v": "/audio/V.mp3",
+    "w": "/audio/W.mp3",
+    "x": "/audio/X.mp3",
+    "y": "/audio/Y.mp3",
+    "z": "/audio/Z.mp3",
+    "ck": "/audio/ck.mp3"
+  },
+  "words": {}
+}

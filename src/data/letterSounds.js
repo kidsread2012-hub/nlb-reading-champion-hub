@@ -1,7 +1,6 @@
 // Letter-sound reference data.
-// Maps each letter/digraph to its phoneme text (for browser TTS fallback) and
-// an audio clip URL (British-English pronunciation).
-// The LetterSoundCard prefers audioUrl when present and falls back to SpeechSynthesis (en-GB).
+// Maps each letter/digraph to its phoneme text and an audio clip URL
+// (British-English pronunciation). Sounds are only ever played from recordings.
 
 export const LETTER_SOUND_DATA = {
   s: { phoneme: 'sss', audioUrl: '/audio/S.mp3' },

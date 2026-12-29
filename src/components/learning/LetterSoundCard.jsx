@@ -1,11 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { Volume2 } from 'lucide-react';
 import { LETTER_SOUND_DATA } from '@/data/letterSounds';
-import { onPlayingChange, playAudio, playTTS, stopAll, getPlayingLetter } from '@/lib/letterAudioManager';
+import { onPlayingChange, playAudio, stopAll, getPlayingLetter } from '@/lib/letterAudioManager';
 
 export default function LetterSoundCard({ letter, word }) {
   const audioKey = letter.includes('/') ? letter.replace('/', '').toLowerCase() : letter.toLowerCase();
   const [playing, setPlaying] = useState(() => getPlayingLetter() === audioKey);
+  const [failed, setFailed] = useState(false);
   const data = LETTER_SOUND_DATA[audioKey] || {};
 
   useEffect(() => {
@@ -20,17 +21,14 @@ export default function LetterSoundCard({ letter, word }) {
       stopAll();
       return;
     }
-    if (data.audioUrl) {
-      playAudio(data.audioUrl, audioKey, () => playTTS(data.phoneme || letter, audioKey));
-    } else {
-      playTTS(data.phoneme || letter, audioKey);
-    }
+    playAudio(data.audioUrl, audioKey, () => setFailed(true));
   };
 
   return (
     <button
       type="button"
       onClick={play}
+      disabled={!data.audioUrl}
       aria-label={`Play the ${letter} sound, as in ${word}`}
       className={`relative flex flex-col items-center justify-center gap-1.5 rounded-2xl border-2 p-4 md:p-5 transition-all duration-200 select-none cursor-pointer
         ${playing
@@ -51,6 +49,9 @@ export default function LetterSoundCard({ letter, word }) {
         {letter}
       </span>
       <span className="text-base md:text-lg text-muted-foreground">{word}</span>
+      {(failed || !data.audioUrl) && (
+        <span className="text-xs text-muted-foreground">Recording unavailable</span>
+      )}
     </button>
   );
 }

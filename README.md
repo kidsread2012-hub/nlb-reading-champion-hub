@@ -1,4 +1,4 @@
-# NLB Reading Champion Hub
+# kidsREAD Volunteer Learning Hub
 
 An all-in-one training platform for NLB kidsREAD reading volunteers: self-paced
 learning modules, a student assessment tool, and a personalised AI coach.
@@ -13,7 +13,8 @@ can be hosted on Vercel or on any host that runs Node.js.
 
 | What                              | Where                                   |
 | --------------------------------- | --------------------------------------- |
-| Learning modules (text, quizzes)  | `content/modules.json`                  |
+| Learning Hub content (nine modules, sounds, videos) | `public/content/learning/*.json` (see below) |
+| Earlier modules (text, quizzes)   | `content/modules.json`                  |
 | Clubs (assessment club picker)    | `content/clubs.json`                    |
 | AI Coach knowledge base           | `content/coach-knowledge.json`          |
 | Letter-sound audio clips          | `public/audio/*.mp3` (mapped in `src/data/letterSounds.js`) |
@@ -23,9 +24,41 @@ can be hosted on Vercel or on any host that runs Node.js.
 | AI server code                    | `server/ai.js`                          |
 | Volunteer progress, chat history  | Stored in each volunteer's browser (`src/services/localProgress.js`) |
 
-To change a module, edit `content/modules.json` and push to GitHub; the host
+To change an earlier module, edit `content/modules.json` and push to GitHub; the host
 rebuilds the site automatically. Modules are shown in `order`; `content` is
 Markdown, and `checkpoints` become the pop quizzes.
+
+---
+
+## Editing the Learning Hub content
+
+The site reads these files each time it opens, so they can be changed on the
+host without rebuilding. On Vercel, push the change to GitHub.
+
+| File in `public/content/learning/` | Holds |
+| ---------------------------------- | ----- |
+| `modules.json`    | The nine modules and their screens |
+| `activities.json` | Flashcards, blending, sound counting, Magic e, word sorting, scenarios |
+| `questions.json`  | Knowledge check questions, answers and feedback |
+| `sounds.json`     | Sound Library entries, levels, stages and categories |
+| `videos.json`     | Video details. `source: null` shows a labelled placeholder |
+| `audio.json`      | Recording for each sound (by sound id) and each word |
+
+**The module text, scenarios and many labels are placeholders.** They wait for
+the approved curriculum. When adding it:
+
+- Remove `placeholder`, `sample` and `provisional` flags as each item is replaced.
+- Screens can be `intro`, `objectives`, `lesson`, `visual`, `video`, `practice`,
+  `check` or `summary`. A module can have several of each. `body` is Markdown.
+- `graphemes` splits a word by sound, so "ship" is `["sh", "i", "p"]`.
+- Put recordings in `public/audio/` and add their address to `audio.json`. The
+  app never generates pronunciation; a missing recording says so on screen.
+- A supplied video uses `{ "type": "file", "url": "…" }` or
+  `{ "type": "youtube", "id": "…" }`. `captions` is the address of a WebVTT file.
+- Raise `version` in `modules.json` once the real modules are in. Everyone's
+  Learning Hub progress then starts afresh, so tests are not counted.
+
+Run `npm run check:content` after editing to catch broken links and typing slips.
 
 ---
 

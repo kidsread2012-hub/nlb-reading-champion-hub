@@ -19,8 +19,8 @@ export const SEGMENTS = [
     accent: 'orange',
     accentHex: '#EA580C',
     leftEdge: 'border-l-4 border-l-orange-500',
-    iconChipBg: 'bg-orange-100',
-    iconChipColor: 'text-orange-600',
+    iconChipBg: 'bg-orange-100 dark:bg-orange-950',
+    iconChipColor: 'text-orange-700 dark:text-orange-400',
   },
   {
     id: 'storytelling',
@@ -37,7 +37,7 @@ export const SEGMENTS = [
     accent: 'red',
     accentHex: '#DC2626',
     leftEdge: 'border-l-4 border-l-red-600',
-    iconChipBg: 'bg-red-100',
-    iconChipColor: 'text-red-600',
+    iconChipBg: 'bg-red-100 dark:bg-red-950',
+    iconChipColor: 'text-red-600 dark:text-red-400',
   },
 ];

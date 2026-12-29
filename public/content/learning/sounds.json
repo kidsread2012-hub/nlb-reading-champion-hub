@@ -1,0 +1,697 @@
+{
+  "provisional": true,
+  "levels": [
+    {
+      "id": "junior",
+      "title": "Junior"
+    },
+    {
+      "id": "senior",
+      "title": "Senior"
+    }
+  ],
+  "stages": [
+    {
+      "id": "group-1",
+      "title": "Letter group 1"
+    },
+    {
+      "id": "group-2",
+      "title": "Letter group 2"
+    },
+    {
+      "id": "group-3",
+      "title": "Letter group 3"
+    },
+    {
+      "id": "group-4",
+      "title": "Remaining letters"
+    },
+    {
+      "id": "to-confirm",
+      "title": "Stage to be confirmed"
+    }
+  ],
+  "categories": [
+    {
+      "id": "letter-sounds",
+      "title": "Letter sounds"
+    },
+    {
+      "id": "consonant-blends",
+      "title": "Consonant blends"
+    },
+    {
+      "id": "digraphs",
+      "title": "Digraphs"
+    },
+    {
+      "id": "advanced-patterns",
+      "title": "Advanced patterns"
+    },
+    {
+      "id": "alternative-spellings",
+      "title": "Alternative spellings"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "s",
+      "grapheme": "s",
+      "words": [
+        "snake",
+        "sat"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-1",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "a",
+      "grapheme": "a",
+      "words": [
+        "ant",
+        "pat"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-1",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "t",
+      "grapheme": "t",
+      "words": [
+        "tennis",
+        "sat"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-1",
+      "level": "junior",
+      "tip": "Keep the sound short and crisp.",
+      "videoId": null
+    },
+    {
+      "id": "i",
+      "grapheme": "i",
+      "words": [
+        "ink",
+        "pin"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-1",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "p",
+      "grapheme": "p",
+      "words": [
+        "puff",
+        "pin"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-1",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "n",
+      "grapheme": "n",
+      "words": [
+        "net",
+        "pin"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-1",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "c",
+      "grapheme": "c",
+      "words": [
+        "cat",
+        "cup"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": "c and k share the same sound. Show children that \"cat\" and \"kite\" start the same way.",
+      "videoId": null
+    },
+    {
+      "id": "k",
+      "grapheme": "k",
+      "words": [
+        "kit",
+        "kite"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": "c and k share the same sound. Keep it quick and crisp.",
+      "videoId": null
+    },
+    {
+      "id": "e",
+      "grapheme": "e",
+      "words": [
+        "egg",
+        "hen"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "h",
+      "grapheme": "h",
+      "words": [
+        "hop",
+        "hid"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "r",
+      "grapheme": "r",
+      "words": [
+        "rag",
+        "red"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "m",
+      "grapheme": "m",
+      "words": [
+        "meal",
+        "map"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "d",
+      "grapheme": "d",
+      "words": [
+        "drum",
+        "hid"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-2",
+      "level": "junior",
+      "tip": "Keep the sound short and crisp.",
+      "videoId": null
+    },
+    {
+      "id": "g",
+      "grapheme": "g",
+      "words": [
+        "gurgle",
+        "dog"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-3",
+      "level": "junior",
+      "tip": "Keep the sound short and crisp.",
+      "videoId": null
+    },
+    {
+      "id": "o",
+      "grapheme": "o",
+      "words": [
+        "on",
+        "log"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-3",
+      "level": "junior",
+      "tip": "The vowel sound here is short, as in \"orange\".",
+      "videoId": null
+    },
+    {
+      "id": "u",
+      "grapheme": "u",
+      "words": [
+        "umbrella",
+        "tub"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-3",
+      "level": "junior",
+      "tip": "The vowel sound here is short, as in \"umbrella\".",
+      "videoId": null
+    },
+    {
+      "id": "l",
+      "grapheme": "l",
+      "words": [
+        "lollipop",
+        "lip"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-3",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "f",
+      "grapheme": "f",
+      "words": [
+        "fish",
+        "fog"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-3",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "b",
+      "grapheme": "b",
+      "words": [
+        "bat",
+        "tub"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-3",
+      "level": "junior",
+      "tip": "Keep the sound short and crisp.",
+      "videoId": null
+    },
+    {
+      "id": "j",
+      "grapheme": "j",
+      "words": [
+        "jam",
+        "job"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-4",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "v",
+      "grapheme": "v",
+      "words": [
+        "van"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-4",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "w",
+      "grapheme": "w",
+      "words": [
+        "wind",
+        "win"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-4",
+      "level": "junior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "x",
+      "grapheme": "x",
+      "words": [
+        "fox",
+        "box"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-4",
+      "level": "junior",
+      "tip": "x makes a \"ks\" sound, as at the end of \"fox\".",
+      "videoId": null
+    },
+    {
+      "id": "y",
+      "grapheme": "y",
+      "words": [
+        "yoghurt",
+        "yap"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-4",
+      "level": "junior",
+      "tip": "y can be a consonant sound, as in \"yes\", or a vowel sound, as in \"my\". This is the consonant sound.",
+      "videoId": null
+    },
+    {
+      "id": "z",
+      "grapheme": "z",
+      "words": [
+        "buzz",
+        "zap"
+      ],
+      "category": "letter-sounds",
+      "stage": "group-4",
+      "level": "junior",
+      "tip": "Stretch the sound out so that children can hear it clearly.",
+      "videoId": null
+    },
+    {
+      "id": "fl",
+      "grapheme": "fl",
+      "words": [
+        "flag"
+      ],
+      "category": "consonant-blends",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "Slow the word down. When a word is stretched out, each consonant sound becomes easier to hear.",
+      "videoId": null
+    },
+    {
+      "id": "st",
+      "grapheme": "st",
+      "words": [
+        "stop"
+      ],
+      "category": "consonant-blends",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "Slow the word down. When a word is stretched out, each consonant sound becomes easier to hear.",
+      "videoId": null
+    },
+    {
+      "id": "cr",
+      "grapheme": "cr",
+      "words": [
+        "crab"
+      ],
+      "category": "consonant-blends",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "Slow the word down. When a word is stretched out, each consonant sound becomes easier to hear.",
+      "videoId": null
+    },
+    {
+      "id": "lt",
+      "grapheme": "lt",
+      "words": [
+        "belt"
+      ],
+      "category": "consonant-blends",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "Slow the word down. When a word is stretched out, each consonant sound becomes easier to hear.",
+      "videoId": null
+    },
+    {
+      "id": "mp",
+      "grapheme": "mp",
+      "words": [
+        "jump"
+      ],
+      "category": "consonant-blends",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "Slow the word down. When a word is stretched out, each consonant sound becomes easier to hear.",
+      "videoId": null
+    },
+    {
+      "id": "nd",
+      "grapheme": "nd",
+      "words": [
+        "hand"
+      ],
+      "category": "consonant-blends",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "Slow the word down. When a word is stretched out, each consonant sound becomes easier to hear.",
+      "videoId": null
+    },
+    {
+      "id": "sh",
+      "grapheme": "sh",
+      "words": [
+        "ship",
+        "fish"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "ch",
+      "grapheme": "ch",
+      "words": [
+        "chin",
+        "much"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "th",
+      "grapheme": "th",
+      "words": [
+        "thin",
+        "moth"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "ng",
+      "grapheme": "ng",
+      "words": [
+        "ring",
+        "song"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "ai",
+      "grapheme": "ai",
+      "words": [
+        "rain",
+        "tail"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "ee",
+      "grapheme": "ee",
+      "words": [
+        "feet",
+        "tree"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "oa",
+      "grapheme": "oa",
+      "words": [
+        "boat",
+        "coat"
+      ],
+      "category": "digraphs",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "ck",
+      "grapheme": "ck",
+      "words": [
+        "duck",
+        "sock"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "\"ck\" is used only after a short vowel sound in one-syllable words.",
+      "videoId": null
+    },
+    {
+      "id": "ff",
+      "grapheme": "ff",
+      "words": [
+        "cliff"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "In one-syllable words, f, l, s and z are doubled after a short vowel sound.",
+      "videoId": null
+    },
+    {
+      "id": "ll",
+      "grapheme": "ll",
+      "words": [
+        "bell"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "In one-syllable words, f, l, s and z are doubled after a short vowel sound.",
+      "videoId": null
+    },
+    {
+      "id": "ss",
+      "grapheme": "ss",
+      "words": [
+        "moss"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "In one-syllable words, f, l, s and z are doubled after a short vowel sound.",
+      "videoId": null
+    },
+    {
+      "id": "zz",
+      "grapheme": "zz",
+      "words": [
+        "jazz"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "In one-syllable words, f, l, s and z are doubled after a short vowel sound.",
+      "videoId": null
+    },
+    {
+      "id": "a_e",
+      "grapheme": "a_e",
+      "words": [
+        "cape",
+        "tape"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "The silent e reaches back over the consonant and changes the vowel sound from short to long.",
+      "videoId": null
+    },
+    {
+      "id": "i_e",
+      "grapheme": "i_e",
+      "words": [
+        "kite",
+        "pine"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "The silent e reaches back over the consonant and changes the vowel sound from short to long.",
+      "videoId": null
+    },
+    {
+      "id": "o_e",
+      "grapheme": "o_e",
+      "words": [
+        "hope",
+        "note"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "The silent e reaches back over the consonant and changes the vowel sound from short to long.",
+      "videoId": null
+    },
+    {
+      "id": "igh",
+      "grapheme": "igh",
+      "words": [
+        "night",
+        "light"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "air",
+      "grapheme": "air",
+      "words": [
+        "chair",
+        "hair"
+      ],
+      "category": "advanced-patterns",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": null,
+      "videoId": null
+    },
+    {
+      "id": "ee-ea",
+      "grapheme": "ea",
+      "words": [
+        "beach"
+      ],
+      "category": "alternative-spellings",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "The same sound can be spelt in several ways. Reassure children that it is normal to find this tricky.",
+      "videoId": null
+    },
+    {
+      "id": "ee-y",
+      "grapheme": "y",
+      "words": [
+        "puppy",
+        "baby"
+      ],
+      "category": "alternative-spellings",
+      "stage": "to-confirm",
+      "level": "senior",
+      "tip": "The same sound can be spelt in several ways. Reassure children that it is normal to find this tricky.",
+      "videoId": null
+    }
+  ]
+}

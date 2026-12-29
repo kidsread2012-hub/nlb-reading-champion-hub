@@ -8,7 +8,7 @@ export default function ModuleCard({ module, progress, onClick, leftEdge, accent
 
   if (module.coming_soon) {
     return (
-      <Card className="border-dashed border-border bg-muted/30 opacity-80">
+      <Card className="border-dashed border-border bg-muted/30">
         <CardContent className="p-5 md:p-6 flex items-start gap-4">
           <div className="shrink-0 mt-0.5">
             <Clock className="w-5 h-5 text-muted-foreground" />
@@ -26,7 +26,7 @@ export default function ModuleCard({ module, progress, onClick, leftEdge, accent
   }
 
   return (
-    <Card className={`hover:shadow-md transition-all cursor-pointer border-border/60 bg-white shadow-sm ${leftEdge || ''}`} onClick={onClick}>
+    <Card className={`hover:shadow-md transition-all cursor-pointer border-border/60 bg-card shadow-sm ${leftEdge || ''}`} onClick={onClick}>
       <CardContent className="p-5 md:p-6 flex items-start gap-4">
         <div className="shrink-0 mt-0.5">
           {isCompleted ? (

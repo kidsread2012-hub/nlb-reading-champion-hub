@@ -15,3 +15,4 @@
 
 export { content, ai, assessment, files } from './appAdapter';
 export * from './localProgress';
+export * from './hubProgress';

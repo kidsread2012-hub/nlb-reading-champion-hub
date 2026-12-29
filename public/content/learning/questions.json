@@ -1,0 +1,78 @@
+{
+  "questions": {
+    "placeholder-choice": {
+      "type": "multiple-choice",
+      "sample": true,
+      "question": "Placeholder phonics knowledge question.",
+      "options": [
+        {
+          "text": "Placeholder answer A (set as correct)",
+          "correct": true,
+          "feedback": "Placeholder feedback for answer A."
+        },
+        {
+          "text": "Placeholder answer B",
+          "correct": false,
+          "feedback": "Placeholder feedback for answer B."
+        },
+        {
+          "text": "Placeholder answer C",
+          "correct": false,
+          "feedback": "Placeholder feedback for answer C."
+        }
+      ]
+    },
+    "sample-audio-match": {
+      "type": "audio-match",
+      "sample": true,
+      "question": "Which letter matches the sound you hear?",
+      "sound": "s",
+      "options": [
+        {
+          "text": "s",
+          "correct": true,
+          "feedback": "That is the letter you heard."
+        },
+        {
+          "text": "m",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with this letter in the Sound Library."
+        },
+        {
+          "text": "t",
+          "correct": false,
+          "feedback": "Play the recording again and compare it with this letter in the Sound Library."
+        }
+      ]
+    },
+    "sample-word-sort": {
+      "type": "word-sort",
+      "sample": true,
+      "question": "Sort each word by the spelling of its vowel sound.",
+      "activityId": "sample-word-sort"
+    },
+    "placeholder-scenario": {
+      "type": "scenario",
+      "sample": true,
+      "situation": "Placeholder scenario: the approved interaction between a volunteer and a child will appear here.",
+      "question": "How would you respond?",
+      "options": [
+        {
+          "text": "Placeholder response A (set as the supportive response)",
+          "correct": true,
+          "feedback": "Placeholder feedback for response A."
+        },
+        {
+          "text": "Placeholder response B",
+          "correct": false,
+          "feedback": "Placeholder feedback for response B."
+        },
+        {
+          "text": "Placeholder response C",
+          "correct": false,
+          "feedback": "Placeholder feedback for response C."
+        }
+      ]
+    }
+  }
+}

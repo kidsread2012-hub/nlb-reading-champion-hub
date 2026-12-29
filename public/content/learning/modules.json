@@ -1,0 +1,645 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "foundational",
+      "title": "Foundational learning"
+    },
+    {
+      "id": "senior",
+      "title": "Senior curriculum"
+    }
+  ],
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Module 1 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "foundational",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-1-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-flashcards"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Module 2 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "foundational",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-2-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-blend-short"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Module 3 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "foundational",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-3-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-sound-count"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Module 4 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "foundational",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-4-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-blend-longer"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Module 5 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "foundational",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-5-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-magic-e"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-6",
+      "number": 6,
+      "title": "Module 6 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "foundational",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-6-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-scenario"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-7",
+      "number": 7,
+      "title": "Module 7 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "senior",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-7-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-blend-advanced"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-8",
+      "number": 8,
+      "title": "Module 8 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "senior",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-8-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-word-sort"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    },
+    {
+      "id": "module-9",
+      "number": 9,
+      "title": "Module 9 title to come",
+      "description": "Placeholder: the description will come from the approved curriculum.",
+      "minutes": null,
+      "track": "senior",
+      "required": true,
+      "placeholder": true,
+      "screens": [
+        {
+          "id": "intro",
+          "type": "intro",
+          "title": "Introduction",
+          "body": "The module introduction will appear here."
+        },
+        {
+          "id": "objectives",
+          "type": "objectives",
+          "title": "Learning objectives",
+          "items": [
+            "First learning objective",
+            "Second learning objective",
+            "Third learning objective"
+          ]
+        },
+        {
+          "id": "lesson",
+          "type": "lesson",
+          "title": "Lesson",
+          "body": "Bite-sized instructional content will appear here."
+        },
+        {
+          "id": "visual",
+          "type": "visual",
+          "title": "Visual example",
+          "body": "A caption for the visual example will appear here.",
+          "image": null
+        },
+        {
+          "id": "video",
+          "type": "video",
+          "title": "Video demonstration",
+          "videoId": "module-9-demo"
+        },
+        {
+          "id": "practice",
+          "type": "practice",
+          "title": "Practice",
+          "activityId": "sample-scenario"
+        },
+        {
+          "id": "check",
+          "type": "check",
+          "title": "Knowledge check",
+          "questionIds": [
+            "placeholder-choice",
+            "sample-audio-match",
+            "sample-word-sort",
+            "placeholder-scenario"
+          ]
+        },
+        {
+          "id": "summary",
+          "type": "summary",
+          "title": "Summary",
+          "body": "The module summary will appear here."
+        }
+      ]
+    }
+  ]
+}

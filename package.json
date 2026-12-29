@@ -9,6 +9,7 @@
     "start": "node server/standalone.js",
     "lint": "eslint . --quiet",
     "lint:fix": "eslint . --fix",
+    "check:content": "node scripts/check-content.mjs",
     "typecheck": "tsc -p ./jsconfig.json",
     "preview": "npm run build && npm start"
   },

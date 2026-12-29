@@ -1,0 +1,180 @@
+{
+  "videos": [
+    {
+      "id": "letter-sounds-guide",
+      "moduleId": null,
+      "title": "Letter sounds pronunciation guide",
+      "description": "A clear, British-English guide to all 42 letter sounds.",
+      "source": {
+        "type": "youtube",
+        "id": "v_w93Ig4E3o",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "auditory-blending",
+      "moduleId": null,
+      "title": "Auditory blending demonstration",
+      "description": "Listen for the word when the sounds are spoken separately.",
+      "source": {
+        "type": "youtube",
+        "id": "zdzR9LrUsks",
+        "start": 39,
+        "end": 60
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "arm-blending",
+      "moduleId": null,
+      "title": "Arm blending",
+      "description": "A reading idea: blending words and sounds on the arm.",
+      "source": {
+        "type": "youtube",
+        "id": "PUbSngVC92Y",
+        "start": null,
+        "end": null
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "drive-through-blending",
+      "moduleId": null,
+      "title": "Drive-through blending",
+      "description": "Practising early decoding skills with a toy car.",
+      "source": {
+        "type": "youtube",
+        "id": "0cHVWMPuBYY",
+        "start": 0,
+        "end": 23
+      },
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-1-demo",
+      "moduleId": "module-1",
+      "title": "Module 1 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-2-demo",
+      "moduleId": "module-2",
+      "title": "Module 2 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-3-demo",
+      "moduleId": "module-3",
+      "title": "Module 3 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-4-demo",
+      "moduleId": "module-4",
+      "title": "Module 4 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-5-demo",
+      "moduleId": "module-5",
+      "title": "Module 5 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-6-demo",
+      "moduleId": "module-6",
+      "title": "Module 6 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-7-demo",
+      "moduleId": "module-7",
+      "title": "Module 7 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-8-demo",
+      "moduleId": "module-8",
+      "title": "Module 8 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    },
+    {
+      "id": "module-9-demo",
+      "moduleId": "module-9",
+      "title": "Module 9 demonstration video",
+      "description": "Placeholder: the description will be added with the video.",
+      "source": null,
+      "duration": null,
+      "thumbnail": null,
+      "captions": null,
+      "transcript": null,
+      "keyPoints": []
+    }
+  ]
+}

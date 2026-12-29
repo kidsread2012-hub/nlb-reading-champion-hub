@@ -241,7 +241,7 @@ export default function CoachChat() {
               size="sm"
               className="text-muted-foreground hover:text-foreground -ml-2"
               onClick={() =>
-                navigate('/learning', {
+                navigate('/earlier-modules', {
                   state: { reopenModuleId: practiceContext.module_id, segment: practiceContext.segment },
                 })
               }
